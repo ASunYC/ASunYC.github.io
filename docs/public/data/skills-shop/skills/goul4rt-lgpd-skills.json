@@ -3,10 +3,10 @@
   "slug": "goul4rt-lgpd-skills",
   "name": "lgpd-skills",
   "displayName": "goul4rt/lgpd-skills",
-  "description": "Audit and implement LGPD (Brazil data protection) and ECA Digital compliance in code",
-  "stars": 318,
-  "category": "Skills by Binance",
-  "source": "heilcheng",
+  "description": "LGPD privacy audits, consent ledgers and DSAR endpoints",
+  "stars": 321,
+  "category": "Community Skills",
+  "source": "voltagent",
   "url": "https://github.com/goul4rt/lgpd-skills",
   "githubRepo": "goul4rt/lgpd-skills",
   "readme": "# lgpd-skills — LGPD Privacy Engineering Toolkit\n\n> [English](./README.en.md)\n\n> **AI-assisted privacy auditing, implementation and governance for software projects.**\n> Toolkit modular e orquestrado de **Agent Skills** — compatível com **Claude Code, Codex, Gemini CLI, Cursor e OpenCode** — para diagnóstico técnico de código, implementação de controles de engenharia de privacidade e governança de artefatos sob a **Lei nº 13.709/2018 (LGPD)**, normas da **ANPD (até nov/2026)** e **Lei nº 15.211/2025 + Decreto nº 12.880/2026 (ECA Digital)**.\n\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)\n[![CI](https://github.com/goul4rt/lgpd-skills/actions/workflows/ci.yml/badge.svg)](./.github/workflows/ci.yml)\n[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)\n[![LGPD](https://img.shields.io/badge/LGPD-Lei%2013.709%2F2018-blue)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)\n[![ECA Digital](https://img.shields.io/badge/ECA%20Digital-Lei%2015.211%2F2025-blue)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm)\n\n<p align=\"center\"><a href=\"./assets/lgpd-skills-demo.mp4\"><img src=\"./assets/lgpd-skills-demo.gif\" alt=\"Demo: /lgpd-audit acha CPF no log e sem criptografia num app de exemplo, roda as etapas com checkpoint de revisão jurídica, gera os artefatos em .lgpd/ e corrige o código\" width=\"720\"></a></p>\n\n---\n\n> **EN — Quick overview:** **LGPD Privacy Engineering Toolkit** — an Agent Skills bundle (works in Claude Code, Codex, Gemini CLI, Cursor, and OpenCode) for AI-assisted privacy auditing, technical control implementation, and living governance in software repositories. One orchestrator skill (`lgpd-audit`) coordinates 18 specialized sub-skills covering data mapping, legal basis (including Enunciado ANPD 1/2023), DPO/ATPP channels, ROPA, RIPD (with LINDDUN & AI threat modeling), event-sourced consent ledger, DSAR endpoints (standard vs. ATPP SLAs), emergency incident response (Res. 15/2024), field encryption, retention/erasure, vendor DPAs, international transfers (Res. 32/2026 EU/EEA adequacy & Res. 19/2024 SCCs), and ECA Digital (Lei 15.211/2025 + Decreto 12.880/2026). Includes automated normative/schema/code regression tests. MIT licensed.\n\n---\n\n## 📑 Índice\n\n- [O que é (e o que não é)](#-o-que-é-e-o-que-não-é)\n- [Quando usar](#-quando-usar)\n- [Instalação](#-instalação)\n- [Como usar](#-como-usar)\n- [As 19 skills](#-as-19-skills)\n- [Living artifacts em `.lgpd/`](#-living-artifacts-em-lgpd)\n- [Cobertura normativa (revisão nov/2026)](#-cobertura-normativa-revisão-nov2026)\n- [Qualidade e testes automatizados](#-qualidade-e-testes-automatizados)\n- [Disclaimer jurídico](#%EF%B8%8F-disclaimer-jurídico)\n- [Contribuindo](#-contribuindo)\n- [Licença](#-licença)\n\n---\n\n## 🎯 O que é (e o que não é)\n\nO `lgpd-skills` é um **Toolkit de Engenharia de Privacidade** composto por **19 Agent Skills coordenadas**:\n- **1 maestro** (`lgpd-audit`) que detecta emergências de segurança sem burocracia, gerencia dependências entre etapas, mantém estado em `.lgpd/` e pausa em checkpoints obrigatórios;\n- **18 sub-skills especializadas**, executáveis isoladamente ou em pipeline.\n\n### Escopo real: código vs. conformidade organizacional\n\nNenhuma ferramenta que analisa apenas um repositório de código pode \"certificar\" ou garantir que uma organização está em conformidade jurídica plena. Este toolkit adota fronteiras transparentes:\n\n| O que o toolkit FAZ no repositório | O que EXIGE validação humana, jurídica e operacional externa |\n|---|---|\n| Inspeciona schemas, rotas, SDKs, cookies, permissões mobile e IaC para mapear fluxos reais de dados | Comprovar contratos/DPAs efetivamente assinados fora do Git e práticas reais de fornecedores |\n| Implementa código executável e testado (ledger de eventos de consentimento, rotas DSAR, criptografia de campos, *hash chain* serializada) | Auditar processos humanos internos, treinamento de equipes, atendimento informal e cultura operacional |\n| Estrutura rascunhos técnicos vivos em `.lgpd/` (ROPA, RIPD, LIA, runbook de incidente, minuta de política) | Validar escolhas de base legal, balanceamento de legítimo interesse, retenção setorial e textos públicos com o Encarregado e o jurídico |\n| Sinaliza configurações de risco e diferencia exigência legal expressa de boa prática de engenharia | Verificar IAM, segredos, backups e redes diretamente no ambiente de produção em nuvem |\n\n---\n\n## 🧭 Quando usar\n\n| Cenário | Pipeline | Comportamento inicial |\n|---|---|---|\n| **Incidente de segurança ativo ou suspeito** | **Pipeline D (Fast-Path)** | Aciona contenção, preservação de evidências e registro `T+0` **imediatamente**, sem aguardar discovery geral (3 dias úteis — Res. 15/2024) |\n| **Projeto greenfield** (*privacy-by-design*) | **Pipeline A** | Mapa preliminar → base legal → Encarregado/canal ATPP → fornecedores/transferências → controles técnicos → ROPA/RIPD/Política |\n| **Sistema legado em produção** | **Pipeline B** | Discovery reverso do código → matriz de gaps priorizada (P0/P1/P2) → retrofit incremental |\n| **Codebase híbrida** (legado + features novas) | **Pipeline C** | Diagnóstico do legado até fornecedores + controles completos nas novas features |\n\n---\n\n## 📦 Instalação\n\nSegue o padrão aberto **Agent Skills** ([agentskills.io](https://agentskills.io)) com suporte nativo a 5 agentes:\n\n### Qualquer agente (via [skills.sh](https://skills.sh/goul4rt/lgpd-skills))\n```bash\nnpx skills add goul4rt/lgpd-skills\n```\n\n### Claude Code\n```text\n/plugin marketplace add goul4rt/lgpd-skills\n/plugin install lgpd-skills@lgpd-skills\n```\n\n### Codex (CLI / App)\n```bash\ncodex plugin marketplace add goul4rt/lgpd-skills\ncodex plugin add lgpd-skills@lgpd-skills\n```\n\n### Gemini CLI\n```bash\ngemini extensions install https://github.com/goul4rt/lgpd-skills\n```\n\n### Cursor\nRode `/add-plugin` no editor e informe `https://github.com/goul4rt/lgpd-skills`.\n\n### OpenCode\nAdicione ao `opencode.json` (detalhes em [`.opencode/INSTALL.md`](./.opencode/INSTALL.md)):\n```json\n{\n  \"plugin\": [\"lgpd-skills@git+https://github.com/goul4rt/lgpd-skills.git\"]\n}\n```\n> **Nota OpenCode:** ative explicitamente via ferramenta `skill` (ex.: *\"use a skill lgpd-audit\"*).\n\n### Instalação manual\n```bash\ntmp=$(mktemp -d)\ngit clone https://github.com/goul4rt/lgpd-skills.git \"$tmp\"\nmkdir -p ~/.claude/skills\ncp -r \"$tmp\"/skills/lgpd-* ~/.claude/skills/\nrm -rf \"$tmp\"\n```\n\n---\n\n## 🚀 Como usar\n\n### Diagnóstico e governança estruturada\n```text\nVocê: faça um diagnóstico de privacidade e LGPD deste projeto\n\nAgente: [ativa lgpd-audit]\n  → Pergunta cenário (A Greenfield / B Legacy / C Híbrido) e enquadramento ATPP (Res. 2/2022)\n  → [L1] lgpd-legacy-retrofit: inspeciona schemas, rotas, SDKs, cookies e produz .lgpd/discovery.md + .lgpd/gaps.md\n  → ⏸ CHECKPOINT — aguarda validação antes de avançar\n  → [L2] lgpd-data-mapping → [L3] lgpd-legal-basis → [L4] lgpd-dpo-encarregado → ... → ROPA / RIPD / Política\n```\n\n### Incidente ativo (acionamento imediato)\n```text\nVocê: descobrimos um endpoint expondo CPFs e e-mails de clientes agora\n\nAgente: [ativa lgpd-audit → Fast-Path Pipeline D → lgpd-incident-response emergencial]\n  → Registra T+0, guia contenção e preservação forense imediata, avalia Art. 5º da Res. 15/2024\n```\n\n---\n\n## 🗂️ As 19 skills\n\n```text\nlgpd-audit (maestro — triagem imediata de incidente + pipelines A/B/C/D)\n│\n├── lgpd-data-mapping           Inventário de fluxos, schemas, cookies, SDKs, telemetria e papéis jurídicos\n├── lgpd-legal-basis            Base legal por atividade (Arts. 7º/11), LIA e Enunciado ANPD 1/2023 (menores)\n├── lgpd-dpo-encarregado        Designação Res. 18/2024 OU dispensa ATPP baixo risco + canal (Res. 2/2022 Art. 11)\n├── lgpd-ropa                   Registro de Operações (Art. 37) — modelo completo ou simplificado ATPP\n├── lgpd-ripd                   Relatório de Impacto (Art. 38) — teste cumulativo, LINDDUN e riscos de IA\n├── lgpd-consent-schema         Ledger Prisma orientado a eventos (GRANTED/REVOKED/SUPERSEDED/EXPIRED) + triggers SQL\n├── lgpd-dsar                   Direitos do titular (Arts. 18-20) — SLAs padrão vs. ATPP, representantes e canais\n├── lgpd-privacy-policy         Política Art. 9º consolidada a partir do ROPA + CHECKPOINT jurídico\n├── lgpd-incident-response      Res. 15/2024 — contenção T+0, 3d/6d úteis, 12 itens ANPD + registro de 5 anos\n├── lgpd-vendor-audit           Classificação Operador vs. Controlador Independente/Conjunto + tiering de risco\n├── lgpd-dpa                    Checklist contratual de 12 boas práticas (Art. 39 e Art. 42, § 1º, I)\n├── lgpd-international-transfer Adequação UE/EEE (Res. 32/2026) + Cláusulas-Padrão BR (Res. 19/2024 Anexo II)\n├── lgpd-audit-logging          Hash chain serializada (advisory lock + seq), triggers e âncora externa WORM\n├── lgpd-encryption-keys        TLS, storage encryption vs. TDE, AES-256-GCM versionado, blind index HMAC e KMS\n├── lgpd-anonymization          Pseudonimização com vault segregado, k-anonymity, l-diversity e testes de ataque\n├── lgpd-retention-erasure      Prazos legais com documento/marco inicial, tombstones de backup e outbox Art. 18 § 6º\n├── lgpd-eca-digital-minors     Lei 15.211/2025 + Dec. 12.880/2026 + Guia ANPD TI out/2026 (modulado por papel/risco)\n└── lgpd-legacy-retrofit        Discovery reverso de código + matriz priorizada (técnico vs. organizacional)\n```\n\n---\n\n## 📂 Living artifacts em `.lgpd/`\n\nTodos os artefatos produzidos ficam versionados no repositório do projeto auditado:\n\n```text\n.lgpd/\n├── STATUS.md              ← progresso, enquadramento ATPP/padrão e fronteiras da análise\n├── discovery.md           ← evidências técnicas levantadas no código\n├── data-map.md            ← atividades, cookies/SDKs e papel jurídico de cada terceiro\n├── legal-basis.md         ← bases legais + avaliação do melhor interesse (menores)\n├── lia/                   ← Legitimate Interest Assessments (Art. 7º, IX + Art. 10)\n├── encarregado.md         ← designação Res. 18/2024 ou canal obrigatório ATPP\n├── ROPA.md                ← registro consolidado (Art. 37)\n├── RIPD/                  ← relatórios de impacto (alto risco cumulativo ou preventivos)\n├── consent/               ← schema e especificação do ledger de eventos\n├── dsar/                  ← workflow operacional + rotas\n├── security/              ← criptografia, chaves, anonimização e trilha de auditoria\n├── retention.md           ← prazos legais, marcos iniciais, backups e propagação\n├── incidents/             ← runbook + registro interno obrigatório de 5 anos (Res. 15/2024 Art. 10)\n├── policies/              ← minutas e versões históricas da política de privacidade\n├── vendors/               ← fichas de due diligence e DPAs\n├── transfers/             ← avaliações de transferência internacional (Res. 32/2026 e Res. 19/2024)\n├── eca-digital.md         ← aderência modulada à Lei 15.211/2025 e Dec. 12.880/2026\n└── gaps.md                ← plano de remediação separando código e governança externa\n```\n\n---\n\n## 📚 Cobertura normativa (revisão nov/2026)\n\nReferência consolidada em [`skills/lgpd-audit/references/normative-reference.md`](./skills/lgpd-audit/references/normative-reference.md):\n\n- **Lei nº 13.709/2018 (LGPD)**, incluindo **Lei nº 15.352/2026** (ANPD como agência reguladora autônoma)\n- **Resolução CD/ANPD nº 2/2022** — Agentes de Tratamento de Pequeno Porte (teste cumulativo multifatorial de alto risco no Art. 4º, dispensa de Encarregado com canal obrigatório no Art. 11, declaração simplificada em 15 dias e prazos em dobro no Art. 14)\n- **Enunciado CD/ANPD nº 1/2023** — Aplicabilidade das bases dos Arts. 7º e 11 a crianças e adolescentes sob prevalência do melhor interesse\n- **Resolução CD/ANPD nº 4/2023** — Dosimetria e aplicação de sanções administrativas\n- **Resolução CD/ANPD nº 15/2024** — Comunicação de Incidentes de Segurança (3 dias úteis; registro interno por 5 anos no Art. 10)\n- **Resolução CD/ANPD nº 18/2024** — Regulamento do Encarregado pelo Tratamento de Dados Pessoais\n- **Resolução CD/ANPD nº 19/2024** — Transferência Internacional e Cláusulas-Padrão Contratuais brasileiras\n- **Resoluções CD/ANPD nº 30 e 31/2025** — Mapa de Temas Prioritários (2026–2027) e Agenda Regulatória (2025–2026)\n- **Resolução CD/ANPD nº 32/2026 (26/01/2026)** — Decisão de Adequação reconhecendo União Europeia e EEE (Islândia, Liechtenstein e Noruega)\n- **Deliberação CD/ANPD de setembro/2026 (Voto nº 11/2025/DIR-MW)** — Arquivamento da minuta isolada do Guia de Alto Risco para consolidação futura na regulamentação de RIPD\n- **Lei nº 15.211/2025 (ECA Digital)**, **Decreto nº 12.880/2026** e **Guia Orientativo da ANPD para Fornecedores de Produtos ou Serviços de TI (28/10/2026)**\n\n---\n\n## 🧪 Qualidade e testes automatizados\n\nO repositório conta com validação estática, checagem de tipos, validação de schemas Prisma, regressão normativa e testes de cenários executados via GitHub Actions:\n\n```bash\nnpm install\nnpm run check   # frontmatters + links/assets + manifests + regressão normativa + tsc + prisma validate + testes unitários\n```\n\nCobertura automatizada:\n- Frontmatters YAML, limite de tamanho de `description` e integridade de links/assets das 19 skills;\n- Consistência de versões e carregamento dos manifests nos 5 agentes suportados;\n- Validação real de schemas Prisma (`prisma validate`) e extrator `extract-prisma-annotations.sh`;\n- Compilação estrita TypeScript (`tsc --noEmit --strict`) das implementações de referência;\n- Testes de cenários: linhagem e ordenação do *consent ledger*, concorrência paralela e detecção de adulteração na *hash chain*, rotação de chaves e *blind index* na criptografia Prisma, cálculo de SLAs DSAR (padrão vs. ATPP) e regras etárias de menores.\n\n---\n\n## ⚠️ Disclaimer jurídico\n\n**Este projeto é uma ferramenta de engenharia de privacidade e não constitui aconselhamento ou certificação jurídica.** Decisões sobre enquadramento de bases legais, comunicação de incidentes à ANPD, celebração de contratos/DPAs, avaliação de risco residual e publicação de políticas exigem validação pelo **Encarregado (DPO)** e por **advogado(a) especializado(a) em proteção de dados**.\n\n---\n\n## 🤝 Contribuindo\n\nVeja [CONTRIBUTING.md](./CONTRIBUTING.md) para diretrizes de precisão normativa, padrões de código executável e processo de atualização regulatória.\n\n## 📄 Licença\n\n[MIT](./LICENSE) — construído por [goul4rt](https://github.com/goul4rt).\n",
@@ -23,67 +23,67 @@
   "location": null,
   "related": [
     {
-      "slug": "kkkkhazix-aihot",
-      "displayName": "kkkkhazix/aihot",
-      "stars": 22654,
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 483341,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "deanchensj-jiangshan-atlas",
-      "displayName": "deanchensj/jiangshan-atlas",
-      "stars": 9539,
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 335576,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "sawyerhood-dev-browser",
-      "displayName": "sawyerhood/dev-browser",
-      "stars": 6763,
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 329876,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "onehumanbeing-handsy",
-      "displayName": "onehumanbeing/handsy",
-      "stars": 5462,
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 155941,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "ajnart-self-host",
-      "displayName": "ajnart/self-host",
-      "stars": 1606,
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 123061,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "alexgaoth-find-reverse-engineered",
-      "displayName": "alexgaoth/find-reverse-engineered",
-      "stars": 1586,
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 120659,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "roundtable02-tutor-skills",
-      "displayName": "roundtable02/tutor-skills",
-      "stars": 1430,
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 115914,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "chubbyguan-chubbyskills",
-      "displayName": "chubbyguan/chubbyskills",
-      "stars": 1355,
+      "slug": "tt-a1i-archify",
+      "displayName": "tt-a1i/archify",
+      "stars": 101448,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     }
   ],
   "mapLocation": {
-    "id": "virtual-singapore",
-    "label": "Global Skill Market / Singapore / Skills by Binance",
-    "lat": 1.3521,
-    "lon": 103.8198,
+    "id": "virtual-london",
+    "label": "Global Skill Market / London / Community Skills",
+    "lat": 51.5072,
+    "lon": -0.1276,
     "source": "virtual_market"
   }
 }

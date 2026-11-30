@@ -12,7 +12,7 @@
   "readme": "# firecrawl/firecrawl-build-interact\n\nMulti-step Firecrawl browser flows: clicks, form fills, pagination, and auth-aware navigation",
   "readmeHtml": "<h1>firecrawl/firecrawl-build-interact</h1>\n<p>Multi-step Firecrawl browser flows: clicks, form fills, pagination, and auth-aware navigation</p>",
   "skillMd": "",
-  "updatedAt": "2026-11-29T00:24:32.334Z",
+  "updatedAt": "2026-11-30T01:10:24.059Z",
   "author": {
     "login": "firecrawl",
     "name": "Firecrawl",
@@ -31,14 +31,14 @@
     {
       "slug": "firecrawl-firecrawl-alexandria",
       "displayName": "firecrawl/firecrawl-alexandria",
-      "stars": 703,
+      "stars": 704,
       "relation": "source_overlap",
       "evidence": "author:firecrawl"
     },
     {
       "slug": "firecrawl-firecrawl",
       "displayName": "firecrawl/firecrawl",
-      "stars": 181,
+      "stars": 183,
       "relation": "source_overlap",
       "evidence": "author:firecrawl"
     },
@@ -80,7 +80,7 @@
     {
       "slug": "cloudflare-security-audit-skill",
       "displayName": "cloudflare/security-audit-skill",
-      "stars": 79644,
+      "stars": 80093,
       "relation": "shared_tag",
       "evidence": "Official Skills by"
     }

@@ -4,7 +4,7 @@
   "name": "master-skill",
   "displayName": "swaylq/master-skill",
   "description": "从一个具体行业的从业经验中提炼判断方式、决策框架与工具习惯，形成可复用的方法论 skill。",
-  "stars": 224,
+  "stars": 226,
   "category": "Persona Distill Skills",
   "source": "persona-distill",
   "url": "https://github.com/swaylq/master-skill",
@@ -30,9 +30,16 @@
       "evidence": "author:swaylq"
     },
     {
+      "slug": "swaylq-sijiao-skill",
+      "displayName": "swaylq/sijiao-skill",
+      "stars": 21,
+      "relation": "source_overlap",
+      "evidence": "author:swaylq"
+    },
+    {
       "slug": "voidforall-fengshui-skill",
       "displayName": "voidforall/fengshui.skill",
-      "stars": 628,
+      "stars": 629,
       "relation": "shared_tag",
       "evidence": "Persona Distill Skills"
     },
@@ -51,6 +58,13 @@
       "evidence": "Persona Distill Skills"
     },
     {
+      "slug": "lucasbabur-jp-essay",
+      "displayName": "lucasbabur/jp-essay",
+      "stars": 55,
+      "relation": "shared_tag",
+      "evidence": "Persona Distill Skills"
+    },
+    {
       "slug": "youaifuou-karl-marx-skill",
       "displayName": "youaifuou/karl-marx-skill",
       "stars": 45,
@@ -61,20 +75,6 @@
       "slug": "lcmomo-my-anti-distill",
       "displayName": "lcmomo/my-anti-distill",
       "stars": 41,
-      "relation": "shared_tag",
-      "evidence": "Persona Distill Skills"
-    },
-    {
-      "slug": "realteamprinz-brother-skill",
-      "displayName": "realteamprinz/brother-skill",
-      "stars": 20,
-      "relation": "shared_tag",
-      "evidence": "Persona Distill Skills"
-    },
-    {
-      "slug": "cantian-ai-bazi-persona-skill",
-      "displayName": "cantian-ai/bazi-persona-skill",
-      "stars": 17,
       "relation": "shared_tag",
       "evidence": "Persona Distill Skills"
     }

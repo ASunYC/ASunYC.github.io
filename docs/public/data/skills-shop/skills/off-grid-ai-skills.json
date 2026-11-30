@@ -3,10 +3,10 @@
   "slug": "off-grid-ai-skills",
   "name": "skills",
   "displayName": "off-grid-ai/skills",
-  "description": "49 skills for real-app testing, design review, legacy codebases and deploys",
+  "description": "49 skills for testing, design review, refactoring and deploys",
   "stars": 187,
-  "category": "Skills by Binance",
-  "source": "heilcheng",
+  "category": "Community Skills",
+  "source": "voltagent",
   "url": "https://github.com/off-grid-ai/skills",
   "githubRepo": "off-grid-ai/skills",
   "readme": "# Stop babysitting your AI. Make it build, test and ship like a senior team.\n\nThese are the skills I use every day. I built [Off Grid AI](https://github.com/off-grid-ai/OGAM) on my own with them, and it reached 250,000+ downloads on 7 platforms without spending a dollar on ads. Install them and your AI works the way mine does.\n\n[![Off Grid AI, built by one person with these skills: 250,000+ organic downloads on 7 platforms](assets/built-with-these-skills.png)](https://www.wednesday.is/mcp/)\n\n## What these skills do\n\nVibe coding gets you a demo in an afternoon. Then your AI breaks things that already worked, every screen looks like every other AI app, and you're asked to approve 50 changed files you can't read.\n\nEach skill is a short playbook your agent reads before it starts, so it tests every change in your real app and checks it before you see anything. They're free, MIT licensed, and work in Claude Code, Codex, Cursor and 60+ other agents.\n\n- [Review like a senior engineer, without reading code](review)\n- [Your AI stops breaking things that already worked](testing)\n- [Change old code without breaking it](codebase)\n\n![How it works: you ask for a change, your agent maps everything it touches, makes it, checks it, and hands you one page with only the calls that need you](assets/how-it-works.png)\n\nRather not install anything? Add the free [Wednesday MCP](https://www.wednesday.is/mcp/) to Claude, Claude Code, Cursor or Codex. It takes a minute.\n\n## Install in one line\n\nPaste this into your agent:\n\n```text\nInstall the skills from github.com/off-grid-ai/skills\n```\n\nOr run it yourself:\n\n```bash\nnpx skills add off-grid-ai/skills\n```\n\n<details>\n<summary>Other ways: Claude Code plugin, Codex plugin, no Node</summary>\n\n**Claude Code**\n```bash\nclaude plugin marketplace add off-grid-ai/skills\nfor s in off-grid-review off-grid-testing off-grid-codebase; do claude plugin install $s@off-grid-ai; done\n```\n\n**Codex**\n```bash\ncodex plugin marketplace add off-grid-ai/skills\nfor s in off-grid-review off-grid-testing off-grid-codebase; do codex plugin add $s@off-grid-ai; done\n```\n\nEach set is its own plugin, so you can drop any you don't want. Skills call each other across sets, so installing all 3 is the safe choice.\n\n**Any agent, no Node**\n```bash\ncurl -fsSL https://raw.githubusercontent.com/off-grid-ai/skills/main/install.sh | bash\n```\nIt links every skill into each agent it finds on your machine. Run it again to update.\n\n</details>\n\n## Try these first\n\n**[test-like-a-user](testing/skills/test-like-a-user): tests that catch what your users would hit.** It opens the real screen, taps the real button and checks what you'd see. No mocks of your own code, so a green test means it really works.\n\n> *\"/test-like-a-user the checkout flow\"*\n\n**[blast-radius](codebase/skills/blast-radius): know what a change breaks before you make it.** It finds everything that depends on the file or function you're about to touch, scores the risk, and stops for your yes when it's high.\n\n> *\"/blast-radius before I change the auth middleware\"*\n\n**[safe-to-merge](review/skills/safe-to-merge): pull requests that are actually ready.** It audits the diff, answers every review comment, fixes behind the checks and re-reviews until nothing blocking is left.\n\n> *\"/safe-to-merge this PR\"*\n\n## All 15 skills\n\n### [Review like a senior engineer, without reading code](review)\n\nYour AI changes 50 files and you can't tell what broke. Every change gets a pass or fail against one clear bar, and every review comment gets answered and fixed before it merges.\n\n![How review like a senior engineer, without reading code works](assets/sets/review-how-it-works.png)\n\n| Skill | What you get |\n| --- | --- |\n| [**safe-to-merge**](review/skills/safe-to-merge) | Your pull request gets every review comment answered and fixed until it's safe to merge. |\n| [**code-check**](review/skills/code-check) | A pass or fail on every change before it ships, against one clear bar. |\n| [**never-twice**](review/skills/never-twice) | Every review teaches your AI, so the same mistake never comes back. |\n\n### [Your AI stops breaking things that already worked](testing)\n\nYou fix one bug and two old features break. Every change gets tested by tapping through your app like a real user, with no mocks hiding the breakage.\n\n![How your ai stops breaking things that already worked works](assets/sets/testing-how-it-works.png)\n\n| Skill | What you get |\n| --- | --- |\n| [**test-like-a-user**](testing/skills/test-like-a-user) | Tests that open the real screen, tap the real button and check what you'd see. No mocks of your own code. |\n| [**bug-trap**](testing/skills/bug-trap) | Every bug gets a test that fails first, so it can't sneak back in. |\n| [**dont-break-it**](testing/skills/dont-break-it) | Your AI changes, checks and saves code so nothing half-done ships. |\n| [**fix-it-for-real**](testing/skills/fix-it-for-real) | It fixes the cause, not the symptom, and reuses what someone already solved. |\n| [**click-everything**](testing/skills/click-everything) | It clicks through every page of your web app and fixes what breaks. |\n\n### [Change old code without breaking it](codebase)\n\nYou inherit a codebase nobody fully understands, and every change is a guess. Your AI maps it first, shows you what each change will break, and adds tests before it touches anything risky.\n\n| Skill | What you get |\n| --- | --- |\n| [**learn-this-codebase**](codebase/skills/learn-this-codebase) | Ask anything about a codebase you've never seen, and get answers with the file and line. |\n| [**blast-radius**](codebase/skills/blast-radius) | See everything a change will break before it's made. Risky edits wait for your yes. |\n| [**tests-for-old-code**](codebase/skills/tests-for-old-code) | Tests for code that never had any, each one run and passing before you see it. |\n| [**audit-a-module**](codebase/skills/audit-a-module) | Find out whether to refactor, rewrite or leave a module alone, on one screen. |\n| [**stay-in-the-lines**](codebase/skills/stay-in-the-lines) | Your architecture stays the way you drew it, because every change gets checked against your rules. |\n| [**plan-from-scratch**](codebase/skills/plan-from-scratch) | Starting fresh? An architect, a product lead and a security lead plan it, and show you where they disagree. |\n| [**deploy-without-fear**](codebase/skills/deploy-without-fear) | Deploy on any day. It checks before and after, and tells you the moment to roll back. |\n\n## Get all 15\n\n```bash\nnpx skills add off-grid-ai/skills\n```\n\nOr paste \"Install the skills from github.com/off-grid-ai/skills\" into your agent.\n\n## Good to know\n\n- Each skill is a folder with a `SKILL.md`, plain Markdown your agent reads when your request matches it. Nothing runs until you ask.\n- Review pages publish as Claude Artifacts when you have them, and as a local HTML page when you don't.\n- Skills mention each other by name. Install the whole set to get everything working together.\n- The codebase skills started at [Wednesday](https://www.wednesday.is/mcp/) and now need nothing else installed.\n- MIT licensed. Third-party files keep their own licenses (see `NOTICE` files).\n\nMade by [Mac](https://github.com/alichherawalla). Follow me on GitHub for new skills as they ship.\n",
@@ -22,72 +22,72 @@
   },
   "location": {
     "id": "india",
-    "label": "Banglore, India",
+    "label": "India",
     "lat": 20.5937,
     "lon": 78.9629,
     "source": "github_profile"
   },
   "related": [
     {
-      "slug": "kkkkhazix-aihot",
-      "displayName": "kkkkhazix/aihot",
-      "stars": 22654,
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 483341,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "deanchensj-jiangshan-atlas",
-      "displayName": "deanchensj/jiangshan-atlas",
-      "stars": 9539,
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 335576,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "sawyerhood-dev-browser",
-      "displayName": "sawyerhood/dev-browser",
-      "stars": 6763,
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 329876,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "onehumanbeing-handsy",
-      "displayName": "onehumanbeing/handsy",
-      "stars": 5462,
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 155941,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "ajnart-self-host",
-      "displayName": "ajnart/self-host",
-      "stars": 1606,
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 123061,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "alexgaoth-find-reverse-engineered",
-      "displayName": "alexgaoth/find-reverse-engineered",
-      "stars": 1586,
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 120659,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "roundtable02-tutor-skills",
-      "displayName": "roundtable02/tutor-skills",
-      "stars": 1430,
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 115914,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     },
     {
-      "slug": "chubbyguan-chubbyskills",
-      "displayName": "chubbyguan/chubbyskills",
-      "stars": 1355,
+      "slug": "tt-a1i-archify",
+      "displayName": "tt-a1i/archify",
+      "stars": 101448,
       "relation": "shared_tag",
-      "evidence": "Skills by Binance"
+      "evidence": "Community Skills"
     }
   ],
   "mapLocation": {
     "id": "india",
-    "label": "Banglore, India",
+    "label": "India",
     "lat": 20.5937,
     "lon": 78.9629,
     "source": "github_profile"
