@@ -12,7 +12,7 @@
   "readme": "# firecrawl/firecrawl-build-search\n\nIntegrate Firecrawl `/search` for query-first discovery with optional content hydration",
   "readmeHtml": "<h1>firecrawl/firecrawl-build-search</h1>\n<p>Integrate Firecrawl <code>/search</code> for query-first discovery with optional content hydration</p>",
   "skillMd": "",
-  "updatedAt": "2026-12-02T16:04:15.853Z",
+  "updatedAt": "2026-12-03T20:18:51.254Z",
   "author": {
     "login": "firecrawl",
     "name": "Firecrawl",
@@ -31,14 +31,14 @@
     {
       "slug": "firecrawl-firecrawl-alexandria",
       "displayName": "firecrawl/firecrawl-alexandria",
-      "stars": 706,
+      "stars": 709,
       "relation": "source_overlap",
       "evidence": "author:firecrawl"
     },
     {
       "slug": "firecrawl-firecrawl",
       "displayName": "firecrawl/firecrawl",
-      "stars": 186,
+      "stars": 187,
       "relation": "source_overlap",
       "evidence": "author:firecrawl"
     },
@@ -80,7 +80,7 @@
     {
       "slug": "cloudflare-security-audit-skill",
       "displayName": "cloudflare/security-audit-skill",
-      "stars": 81499,
+      "stars": 81969,
       "relation": "shared_tag",
       "evidence": "Official Skills by"
     }
