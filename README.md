@@ -54,7 +54,7 @@ After editing a page, run `npm run build` to catch broken imports or rendering e
 - Skills Book exports discovery data into `docs/public/data/`. The `skills-book:hot-top` script generates the list displayed on Skills Hot.
 - MapNews includes static fallback data at `docs/public/data/map-news/news.json`.
 - To enable supported platform features locally, copy `.env.example` to `.env` and set the relevant `VITE_*` values. The Supabase service role key is for the server-side import script only; never put it in a browser-facing variable.
-- `npm run mapnews:import-submissions` is the separate server-side import command for MapNews submissions.
+- `npm run mapnews:import-submissions` imports MapNews submission JSON files into the `news_submissions` Supabase table. It requires files in `docs/public/data/map-news/submissions/`, `SUPABASE_URL` (or `VITE_SUPABASE_URL`), and `SUPABASE_SERVICE_ROLE_KEY`. The command validates each file and upserts it as pending moderation; it does not publish submissions directly.
 
 The variables in `.env.example` have separate roles:
 
