@@ -4,7 +4,7 @@
   "name": "vexor",
   "displayName": "scarletkc/vexor",
   "description": "Vector-powered CLI for semantic file search with a Claude/Codex skill",
-  "stars": 248,
+  "stars": 250,
   "category": "Community Skills",
   "source": "voltagent",
   "url": "https://github.com/scarletkc/vexor",
@@ -25,56 +25,56 @@
     {
       "slug": "scarletkc-agents",
       "displayName": "scarletkc/agents",
-      "stars": 227,
+      "stars": 232,
       "relation": "source_overlap",
       "evidence": "author:scarletkc"
     },
     {
       "slug": "morluto-rea",
       "displayName": "morluto/rea",
-      "stars": 430773,
+      "stars": 488371,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "mattpocock-skills",
       "displayName": "mattpocock/skills",
-      "stars": 313272,
+      "stars": 338499,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "obra-brainstorming",
       "displayName": "obra/brainstorming",
-      "stars": 312421,
+      "stars": 332148,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
       "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 145213,
-      "relation": "shared_tag",
-      "evidence": "Community Skills"
-    },
-    {
-      "slug": "thedotmack-claude-mem",
-      "displayName": "thedotmack/claude-mem",
-      "stars": 112815,
+      "stars": 158128,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "leonxlnx-taste-skill",
       "displayName": "Leonxlnx/taste-skill",
-      "stars": 110042,
+      "stars": 125132,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 121567,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "panniantong-agent-reach",
       "displayName": "Panniantong/Agent-Reach",
-      "stars": 108796,
+      "stars": 116929,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     }

@@ -12,7 +12,7 @@
   "readme": "# openai/figma-create-new-file\n\nCreate a new blank Figma file or FigJam file",
   "readmeHtml": "<h1>openai/figma-create-new-file</h1>\n<p>Create a new blank Figma file or FigJam file</p>",
   "skillMd": "",
-  "updatedAt": "2026-11-05T00:19:30.661Z",
+  "updatedAt": "2026-12-03T20:18:51.288Z",
   "author": {
     "login": "openai",
     "name": "OpenAI",
@@ -25,13 +25,6 @@
     {
       "slug": "openai-cloudflare-deploy",
       "displayName": "openai/cloudflare-deploy",
-      "stars": 0,
-      "relation": "source_overlap",
-      "evidence": "author:openai"
-    },
-    {
-      "slug": "openai-develop-web-game",
-      "displayName": "openai/develop-web-game",
       "stars": 0,
       "relation": "source_overlap",
       "evidence": "author:openai"
@@ -74,6 +67,13 @@
     {
       "slug": "openai-linear",
       "displayName": "openai/linear",
+      "stars": 0,
+      "relation": "source_overlap",
+      "evidence": "author:openai"
+    },
+    {
+      "slug": "openai-netlify-deploy",
+      "displayName": "openai/netlify-deploy",
       "stars": 0,
       "relation": "source_overlap",
       "evidence": "author:openai"

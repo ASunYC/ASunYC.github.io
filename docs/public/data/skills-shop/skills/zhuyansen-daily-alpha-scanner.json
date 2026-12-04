@@ -4,7 +4,7 @@
   "name": "daily-alpha-scanner",
   "displayName": "zhuyansen/daily-alpha-scanner",
   "description": "Daily on-chain research with OKX OnchainOS: hot tokens, smart money, meme launches, token risk",
-  "stars": 22,
+  "stars": 23,
   "category": "Skills by Binance",
   "source": "heilcheng",
   "url": "https://github.com/zhuyansen/daily-alpha-scanner",
@@ -15,7 +15,7 @@
   "updatedAt": "2026-05-10T08:13:39Z",
   "author": {
     "login": "zhuyansen",
-    "name": "JasonZhu",
+    "name": "Jason Zhu (Yansen Zhu)",
     "avatarUrl": "https://avatars.githubusercontent.com/u/24306647?v=4",
     "profileUrl": "https://github.com/zhuyansen",
     "location": ""
@@ -23,58 +23,58 @@
   "location": null,
   "related": [
     {
+      "slug": "zhuyansen-new-term-radar",
+      "displayName": "zhuyansen/new-term-radar",
+      "stars": 2260,
+      "relation": "source_overlap",
+      "evidence": "author:zhuyansen"
+    },
+    {
       "slug": "zhuyansen-backlink-guard",
       "displayName": "zhuyansen/backlink-guard",
-      "stars": 69,
+      "stars": 78,
       "relation": "source_overlap",
       "evidence": "author:zhuyansen"
     },
     {
       "slug": "kkkkhazix-aihot",
       "displayName": "kkkkhazix/aihot",
-      "stars": 21956,
-      "relation": "shared_tag",
-      "evidence": "Skills by Binance"
-    },
-    {
-      "slug": "sawyerhood-dev-browser",
-      "displayName": "sawyerhood/dev-browser",
-      "stars": 6718,
+      "stars": 22783,
       "relation": "shared_tag",
       "evidence": "Skills by Binance"
     },
     {
       "slug": "deanchensj-jiangshan-atlas",
       "displayName": "deanchensj/jiangshan-atlas",
-      "stars": 4106,
+      "stars": 9936,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "sawyerhood-dev-browser",
+      "displayName": "sawyerhood/dev-browser",
+      "stars": 6763,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "onehumanbeing-handsy",
+      "displayName": "onehumanbeing/handsy",
+      "stars": 5849,
       "relation": "shared_tag",
       "evidence": "Skills by Binance"
     },
     {
       "slug": "ajnart-self-host",
       "displayName": "ajnart/self-host",
-      "stars": 1501,
+      "stars": 1608,
       "relation": "shared_tag",
       "evidence": "Skills by Binance"
     },
     {
       "slug": "roundtable02-tutor-skills",
       "displayName": "roundtable02/tutor-skills",
-      "stars": 1389,
-      "relation": "shared_tag",
-      "evidence": "Skills by Binance"
-    },
-    {
-      "slug": "chubbyguan-chubbyskills",
-      "displayName": "chubbyguan/chubbyskills",
-      "stars": 1303,
-      "relation": "shared_tag",
-      "evidence": "Skills by Binance"
-    },
-    {
-      "slug": "fastcrw-crw",
-      "displayName": "fastcrw/crw",
-      "stars": 1226,
+      "stars": 1443,
       "relation": "shared_tag",
       "evidence": "Skills by Binance"
     }
