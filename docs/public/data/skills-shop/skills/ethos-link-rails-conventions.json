@@ -4,15 +4,15 @@
   "name": "rails-conventions",
   "displayName": "ethos-link/rails-conventions",
   "description": "Rails 8 conventions for consistent production code changes",
-  "stars": 20,
+  "stars": 19,
   "category": "Community Skills",
   "source": "voltagent",
   "url": "https://github.com/ethos-link/rails-conventions",
   "githubRepo": "ethos-link/rails-conventions",
   "readme": "# rails-conventions\n\nRails implementation and review skill. [Skill](SKILL.md) · [MIT license](LICENSE.txt)\n\n## Install\n\nWith Node.js 22.20 or later, run this from your project directory and select your coding agent when prompted.\n\n```bash\nnpx skills add https://github.com/ethos-link/rails-conventions --skill rails-conventions\n```\n\nAdd `--global` to make the skill available across projects for your user account. To name an agent directly, pass `--agent` with its CLI identifier, such as `--agent codex`. See the [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for all options.\n\nRun `npx skills list` from your project to confirm the installation. For a global install, run `npx skills list --global`.\n\n## Upgrade\n\nRun the command that matches how you installed the skill. For a project install, run it from the same project directory.\n\n```bash\n# Project install\nnpx skills update --project rails-conventions\n\n# Global install\nnpx skills update --global rails-conventions\n```\n\n## About EthosLink\n\nEthosLink maintains this skill. The company builds software for small businesses and publishes open-source tools for developers. [About EthosLink](https://www.ethos-link.com/about)\n\n- Reviato helps hotels, restaurants, and other local businesses collect private customer feedback and identify recurring themes in public reviews. [Visit Reviato](https://www.reviato.com/)\n- Nuntio helps small businesses draft social posts, adapt them for each channel, and review and schedule them with their team. [Visit Nuntio](https://www.nuntiohq.com/)\n\n## Validate changes\n\nRun this from a checkout of this repository when editing the skill.\n\n```bash\nruby scripts/validate_skill.rb\n```\n\n## References\n\n- [Rails guides on main](https://github.com/rails/rails/tree/main/guides)\n- [Hotwire](https://hotwired.dev/)\n- [Agent Skills specification](https://agentskills.io)\n- [Open Pstack debugging inspiration](https://github.com/ericlitman/open-pstack/tree/74da651/plugins/pstack/skills)\n",
   "readmeHtml": "<h1>rails-conventions</h1>\n<p>Rails implementation and review skill. [Skill](SKILL.md) · [MIT license](LICENSE.txt)</p>\n<h2>Install</h2>\n<p>With Node.js 22.20 or later, run this from your project directory and select your coding agent when prompted.</p>\n<pre><code>\nnpx skills add https://github.com/ethos-link/rails-conventions --skill rails-conventions\n\n</code></pre>\n<p>Add <code>--global</code> to make the skill available across projects for your user account. To name an agent directly, pass <code>--agent</code> with its CLI identifier, such as <code>--agent codex</code>. See the <a href=\"https://github.com/vercel-labs/skills/blob/main/docs/commands.md\" target=\"_blank\" rel=\"noreferrer\">Skills CLI reference</a> for all options.</p>\n<p>Run <code>npx skills list</code> from your project to confirm the installation. For a global install, run <code>npx skills list --global</code>.</p>\n<h2>Upgrade</h2>\n<p>Run the command that matches how you installed the skill. For a project install, run it from the same project directory.</p>\n<pre><code>\n# Project install\n\nnpx skills update --project rails-conventions\n\n\n\n# Global install\n\nnpx skills update --global rails-conventions\n\n</code></pre>\n<h2>About EthosLink</h2>\n<p>EthosLink maintains this skill. The company builds software for small businesses and publishes open-source tools for developers. <a href=\"https://www.ethos-link.com/about\" target=\"_blank\" rel=\"noreferrer\">About EthosLink</a></p>\n<ul>\n<li>Reviato helps hotels, restaurants, and other local businesses collect private customer feedback and identify recurring themes in public reviews. <a href=\"https://www.reviato.com/\" target=\"_blank\" rel=\"noreferrer\">Visit Reviato</a></li>\n<li>Nuntio helps small businesses draft social posts, adapt them for each channel, and review and schedule them with their team. <a href=\"https://www.nuntiohq.com/\" target=\"_blank\" rel=\"noreferrer\">Visit Nuntio</a></li>\n</ul>\n<h2>Validate changes</h2>\n<p>Run this from a checkout of this repository when editing the skill.</p>\n<pre><code>\nruby scripts/validate_skill.rb\n\n</code></pre>\n<h2>References</h2>\n<ul>\n<li><a href=\"https://github.com/rails/rails/tree/main/guides\" target=\"_blank\" rel=\"noreferrer\">Rails guides on main</a></li>\n<li><a href=\"https://hotwired.dev/\" target=\"_blank\" rel=\"noreferrer\">Hotwire</a></li>\n<li><a href=\"https://agentskills.io\" target=\"_blank\" rel=\"noreferrer\">Agent Skills specification</a></li>\n<li><a href=\"https://github.com/ericlitman/open-pstack/tree/74da651/plugins/pstack/skills\" target=\"_blank\" rel=\"noreferrer\">Open Pstack debugging inspiration</a></li>\n</ul>",
-  "skillMd": "---\nname: rails-conventions\ndescription: Build, debug, and review Rails applications using version-matched framework APIs and local conventions. Use for Rails 8, Active Record, migrations, controllers, Hotwire, Active Job, APIs, security, testing, and performance.\nlicense: MIT\nmetadata:\n  version: 1.2.4\n  ethos_link.company: Ethos Link\n  ethos_link.company_url: https://www.ethos-link.com\n  ethos_link.product: Reviato\n  ethos_link.product_url: https://www.reviato.com\n  ethos_link.maintainer: ethos-link\n  ethos_link.contact_url: https://www.ethos-link.com/contact/\n---\n\n# Rails Conventions\n\n- Read the affected entry points, callers, tests, and runtime configuration. Load [STYLE.md](STYLE.md) for application code. Load only relevant references below.\n- Check Ruby, Rails, gem and JavaScript versions, `config.load_defaults`, and the active adapters. Use installed source or matching release docs for API contracts. Use [Rails main guides](https://github.com/rails/rails/tree/main/guides) to audit this skill and track changes.\n- Reuse the existing owner or a native API when its contract fits. Add infrastructure only for a demonstrated gap. Preserve local naming, public contracts, and configured tools.\n- Run the Rails generator for migrations and the owning installer for generated config, schemas, and binstubs. Edit the output. Report a generator blocker rather than guessing its output.\n- Before adding or extending a system test, apply the [system test admission gate](references/10-testing-strategy.md#system-test-admission-gate). For the final diff, apply the [review gate](references/13-code-quality-gates.md) to changed system tests.\n- Verify the observable change at its real boundary. Re-read the complete task diff, including new files, against its base. Report checks run, gaps, and review findings with reachable paths and consequences.\n\n| Task | Read |\n| --- | --- |\n| Versions, upgrades, native APIs | [Runtime baseline](references/01-baseline-rails-8.md), [Rails API index](references/01a-rails-apis.md) |\n| Domain ownership, naming, architecture | [Structure](references/02-naming-and-structure.md) |\n| Models, invariants, migrations | [Data](references/03-models-and-data.md), [PostgreSQL](references/03a-active-record-postgresql.md) when applicable |\n| Request handling, routing, APIs | [Controllers](references/04-controllers-and-params.md), [routing](references/05-routes-rest-and-resources.md), [API](references/11-api-mode-and-serialization.md) |\n| JavaScript, Turbo, Stimulus, Native | [Hotwire](references/06-hotwire-turbo-stimulus.md) |\n| Jobs and worker topology | [Jobs](references/07-background-jobs-overview.md), then the active adapter |\n| Queries, caching, capacity | [Performance](references/08-performance-caching-and-db.md) |\n| Ethos Link shared production storage, backup or cache migration | [Production storage](references/08a-production-storage.md) |\n| Auth, tenant boundaries, outbound requests | [Security](references/09-security-checklist.md) |\n| Tests, browser verification, captures | [Testing](references/10-testing-strategy.md) |\n| Code review and verification scope | [Review](references/13-code-quality-gates.md) |\n| Webhook intake or delivery | [Webhooks](references/14-webhooks.md) and [security](references/09-security-checklist.md) |\n| Broad changes, documentation, one-off repairs | [Maintenance](references/15-maintenance-and-documentation.md) |\n| Mailers, previews, local delivery | [Mailers](references/16-mailers.md) |\n| Bugs and failed fixes | [Debugging](references/17-debugging-and-verification.md) and [testing](references/10-testing-strategy.md) |\n| Changes to this skill | [Evaluation](references/18-skill-evaluation.md) |\n",
-  "updatedAt": "2026-12-03T18:08:21Z",
+  "skillMd": "---\nname: rails-conventions\ndescription: Build, debug, and review Rails applications using version-matched framework APIs and local conventions. Use for Rails 8, Active Record, migrations, controllers, Hotwire, Active Job, APIs, security, testing, and performance.\nlicense: MIT\nmetadata:\n  version: 1.2.5\n  ethos_link.company: Ethos Link\n  ethos_link.company_url: https://www.ethos-link.com\n  ethos_link.product: Reviato\n  ethos_link.product_url: https://www.reviato.com\n  ethos_link.maintainer: ethos-link\n  ethos_link.contact_url: https://www.ethos-link.com/contact/\n---\n\n# Rails Conventions\n\n- Read the affected entry points, callers, tests, and runtime configuration. Load [STYLE.md](STYLE.md) for application code. Load only relevant references below.\n- Check Ruby, Rails, gem and JavaScript versions, `config.load_defaults`, and the active adapters. Use installed source or matching release docs for API contracts. Use [Rails main guides](https://github.com/rails/rails/tree/main/guides) to audit this skill and track changes.\n- Reuse the existing owner or a native API when its contract fits. Add infrastructure only for a demonstrated gap. Preserve local naming, public contracts, and configured tools.\n- Run the Rails generator for migrations and the owning installer for generated config, schemas, and binstubs. Edit the output. Report a generator blocker rather than guessing its output.\n- Before adding or extending a system test, apply the [system test admission gate](references/10-testing-strategy.md#system-test-admission-gate). For the final diff, apply the [review gate](references/13-code-quality-gates.md) to changed system tests.\n- Verify the observable change at its real boundary. Re-read the complete task diff, including new files, against its base. Report checks run, gaps, and review findings with reachable paths and consequences.\n\n| Task | Read |\n| --- | --- |\n| Versions, upgrades, native APIs | [Runtime baseline](references/01-baseline-rails-8.md), [Rails API index](references/01a-rails-apis.md) |\n| Domain ownership, naming, architecture | [Structure](references/02-naming-and-structure.md) |\n| Models, invariants, migrations | [Data](references/03-models-and-data.md), [PostgreSQL](references/03a-active-record-postgresql.md) when applicable |\n| Request handling, routing, APIs | [Controllers](references/04-controllers-and-params.md), [routing](references/05-routes-rest-and-resources.md), [API](references/11-api-mode-and-serialization.md) |\n| JavaScript, Turbo, Stimulus, Native | [Hotwire](references/06-hotwire-turbo-stimulus.md) |\n| Jobs and worker topology | [Jobs](references/07-background-jobs-overview.md), then the active adapter |\n| Queries, caching, capacity | [Performance](references/08-performance-caching-and-db.md) |\n| Ethos Link shared production storage, backup or cache migration | [Production storage](references/08a-production-storage.md) |\n| Auth, tenant boundaries, outbound requests | [Security](references/09-security-checklist.md) |\n| Tests, browser verification, captures | [Testing](references/10-testing-strategy.md) |\n| Code review and verification scope | [Review](references/13-code-quality-gates.md) |\n| Webhook intake or delivery | [Webhooks](references/14-webhooks.md) and [security](references/09-security-checklist.md) |\n| Broad changes, documentation, one-off repairs | [Maintenance](references/15-maintenance-and-documentation.md) |\n| Mailers, previews, local delivery | [Mailers](references/16-mailers.md) |\n| Bugs and failed fixes | [Debugging](references/17-debugging-and-verification.md) and [testing](references/10-testing-strategy.md) |\n| Changes to this skill | [Evaluation](references/18-skill-evaluation.md) |\n",
+  "updatedAt": "2026-12-03T20:15:57Z",
   "author": {
     "login": "ethos-link",
     "name": "Ethos Link",
@@ -31,56 +31,56 @@
     {
       "slug": "morluto-rea",
       "displayName": "morluto/rea",
-      "stars": 488371,
+      "stars": 489593,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "mattpocock-skills",
       "displayName": "mattpocock/skills",
-      "stars": 338499,
+      "stars": 339540,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "obra-brainstorming",
       "displayName": "obra/brainstorming",
-      "stars": 332148,
+      "stars": 332844,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
       "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 158128,
+      "stars": 158783,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "leonxlnx-taste-skill",
       "displayName": "Leonxlnx/taste-skill",
-      "stars": 125132,
+      "stars": 125624,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "thedotmack-claude-mem",
       "displayName": "thedotmack/claude-mem",
-      "stars": 121567,
+      "stars": 121762,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "panniantong-agent-reach",
       "displayName": "Panniantong/Agent-Reach",
-      "stars": 116929,
+      "stars": 117200,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "tt-a1i-archify",
       "displayName": "tt-a1i/archify",
-      "stars": 102898,
+      "stars": 103375,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     }
