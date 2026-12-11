@@ -4,7 +4,7 @@
   "name": "ui-skills",
   "displayName": "ibelick/ui-skills",
   "description": "Opinionated, evolving constraints to guide agents when building interfaces",
-  "stars": 12020,
+  "stars": 12057,
   "category": "Community Skills",
   "source": "voltagent",
   "url": "https://github.com/ibelick/ui-skills",
@@ -18,78 +18,72 @@
     "name": "Julien Thibeaut",
     "avatarUrl": "https://avatars.githubusercontent.com/u/14288396?v=4",
     "profileUrl": "https://github.com/ibelick",
-    "location": "Paris"
+    "location": ""
   },
-  "location": {
-    "id": "paris",
-    "label": "Paris, France",
-    "lat": 48.8566,
-    "lon": 2.3522,
-    "source": "github_profile"
-  },
+  "location": null,
   "related": [
     {
       "slug": "morluto-rea",
       "displayName": "morluto/rea",
-      "stars": 495051,
+      "stars": 496134,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "mattpocock-skills",
       "displayName": "mattpocock/skills",
-      "stars": 343880,
+      "stars": 344683,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "obra-brainstorming",
       "displayName": "obra/brainstorming",
-      "stars": 335666,
+      "stars": 336167,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
       "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 161874,
+      "stars": 162339,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "leonxlnx-taste-skill",
       "displayName": "Leonxlnx/taste-skill",
-      "stars": 127730,
+      "stars": 128124,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "thedotmack-claude-mem",
       "displayName": "thedotmack/claude-mem",
-      "stars": 122411,
+      "stars": 122545,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "panniantong-agent-reach",
       "displayName": "Panniantong/Agent-Reach",
-      "stars": 119162,
+      "stars": 119496,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "tt-a1i-archify",
       "displayName": "tt-a1i/archify",
-      "stars": 107098,
+      "stars": 107671,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     }
   ],
   "mapLocation": {
-    "id": "paris",
-    "label": "Paris, France",
-    "lat": 48.8566,
-    "lon": 2.3522,
-    "source": "github_profile"
+    "id": "virtual-tokyo",
+    "label": "Global Skill Market / Tokyo / Community Skills",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "source": "virtual_market"
   }
 }
