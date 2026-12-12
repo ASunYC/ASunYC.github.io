@@ -1,0 +1,89 @@
+{
+  "id": "skill:mintdotgg-mint-threejs-skills",
+  "slug": "mintdotgg-mint-threejs-skills",
+  "name": "mint-threejs-skills",
+  "displayName": "mintdotgg/mint-threejs-skills",
+  "description": "Build Three.js apps and games with Mint MCP 3D assets",
+  "stars": 128,
+  "category": "Community Skills",
+  "source": "voltagent",
+  "url": "https://github.com/mintdotgg/mint-threejs-skills",
+  "githubRepo": "mintdotgg/mint-threejs-skills",
+  "readme": "# Mint Three.js Skills\n\n\nMint Three.js Skills helps coding agents build 3D apps and games faster. It is\ndesigned as a companion to [Mint MCP](https://mcp.mint.gg/).\n\nFor placeholder or prototype assets that need no generation, the\n[free CC0 model library](https://mint.gg/free-3d-models?ref=github-mint-threejs-skills)\nhas GLB files with direct download URLs listed in\n[catalog.json](https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/catalog.json). The same library also publishes 5,999+ CC0 [transparent 3D PNG cutouts](https://mint.gg/free-3d-models/png?ref=github-mint-threejs-skills) for UI icons and sprites, plus [free browser 3D tools](https://mint.gg/tools?ref=github-mint-threejs-skills) (GLB viewer, compressor, validator, and embed generator).\n\n<p>\n  <a href=\"https://play.mint.gg/vanguard-protocol\"><img src=\"https://play.mint.gg/experience-assets/vanguard-protocol/social-card.webp\" alt=\"Vanguard Protocol animated character roster\" width=\"24%\"></a>\n  <a href=\"https://play.mint.gg/helios-form\"><img src=\"https://play.mint.gg/experience-assets/helios-form/social-card.webp\" alt=\"Helios Form orbital vehicle showroom\" width=\"24%\"></a>\n  <a href=\"https://play.mint.gg/neon-relic\"><img src=\"https://play.mint.gg/experience-assets/neon-relic/social-card.webp\" alt=\"Neon Relic interactive science-fiction poster gallery\" width=\"24%\"></a>\n  <a href=\"https://play.mint.gg/impossible-places\"><img src=\"https://play.mint.gg/experience-assets/impossible-places/social-card.webp\" alt=\"Impossible Places interactive Gaussian-splat travel magazine\" width=\"24%\"></a>\n</p>\n\n## Get Started\n\n### 1. Install the skills and connect Mint MCP\n\nFrom your project root, run one command. It installs Mint Three.js Skills,\nadds Mint MCP for 3D asset generation, and sets up Codex, Claude Code, and\nCursor together. Requires Node.js 22.20 or later.\n\n```bash\nnpx https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mintgg-setup-0.2.0.tgz\n```\n\nTo set up one coding agent, add `--agent codex`, `--agent claude-code`, or\n`--agent cursor`.\n\nTo install only the skills, for any coding agent:\n\n```bash\nnpx skills add mintdotgg/mint-threejs-skills\n```\n\nThen connect Mint MCP from [mcp.mint.gg](https://mcp.mint.gg/).\n\n### 2. Sign in to Mint\n\nOpen or restart your coding agent in the project and sign in to Mint. The\ninstaller prints the sign-in step for each agent.\n\n### 3. Use Mint Three.js Skills And Mint MCP\n\nFor a general 3D app:\n\n```text\nUse Mint Three.js Skills (mint-threejs-skills) and Mint MCP to build a\nresponsive Three.js product configurator with model variants, material\nselection, annotations, and camera presets.\n```\n\nFor a game:\n\n```text\nUse Mint Three.js Skills (mint-threejs-skills) and Mint MCP to build a polished\nThree.js hover-racing game with a complete playable loop, responsive controls,\ngame UI, production assets, and release verification.\n```\n\nFor an existing project:\n\n```text\nUse Mint Three.js Skills (mint-threejs-skills) and Mint MCP to inspect this\nproject, preserve its current stack, fix the interaction and rendering issues,\nand verify the changed user journey.\n```\n\n## Acknowledgments\n\nMint Three.js Skills combines and adapts these open source skills. It is\ngeneralized beyond games and designed specifically for use with Mint MCP as its\n3D asset production pipeline.\n\n- [threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills)\n- [GameBlocks](https://github.com/xt4d/GameBlocks/tree/main)\n- [Threejs-Awesome-Graphics-Agent-Skills](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills)\n\n## Mint Browser 3D Tools & API\n\n- [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators) & [Meshy vs Tripo vs Rodin vs Hunyuan3D Comparison](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d) — side-by-side vendor facts, blind-vote arenas, and [measured 4-generator ISS GLB study](https://mint.gg/compare/mint-vs-meshy-tripo-rodin)\n- [Online 3D Modeler](https://mint.gg/online-3d-modeler) — generate and revise PBR GLB assets directly in your browser\n- [GLB Viewer & Optimizer](https://mint.gg/glb-viewer) — inspect glTF/GLB textures, Draco/Meshopt compression, and animations locally\n- [Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api) — programmatic GLB generation via REST\n- [Free Three.js CC0 3D Models](https://mint.gg/free-3d-models/for/three-js) — 8,500+ public-domain 3D models (`GLB` on every model page; direct `FBX`, `OBJ+MTL`, `STL` & `USDZ` on eligible Mint originals)\n- [Mint MCP Setup Guides](https://docs.mint.gg/integrations/mcp) — connect `https://mcp.mint.gg/mcp` or `https://mcp.mint.gg/mcp/3d` from Claude Code, Codex, Cursor, Factory Droid, Perplexity, VS Code, or Gemini/Antigravity\n- [Try Mint Chat](https://mint.gg/chat) (start a first Low-tier GLB free; sign in free to download) & [No-Subscription Credit Packs from $5](https://mint.gg/packs) (never expire)\n- [Three.js 3D Prompt Templates](https://mint.gg/prompts/threejs-web-hero-3d-prompts) & [AI 3D Prompt Library (1,800 Prompts)](https://mint.gg/prompts) — free Basic prompt templates, 600 Premium PBR blueprints, and Mint's [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)\n",
+  "readmeHtml": "<h1>Mint Three.js Skills</h1>\n<p>Mint Three.js Skills helps coding agents build 3D apps and games faster. It is</p>\n<p>designed as a companion to <a href=\"https://mcp.mint.gg/\" target=\"_blank\" rel=\"noreferrer\">Mint MCP</a>.</p>\n<p>For placeholder or prototype assets that need no generation, the</p>\n<p><a href=\"https://mint.gg/free-3d-models?ref=github-mint-threejs-skills\" target=\"_blank\" rel=\"noreferrer\">free CC0 model library</a></p>\n<p>has GLB files with direct download URLs listed in</p>\n<p><a href=\"https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/catalog.json\" target=\"_blank\" rel=\"noreferrer\">catalog.json</a>. The same library also publishes 5,999+ CC0 <a href=\"https://mint.gg/free-3d-models/png?ref=github-mint-threejs-skills\" target=\"_blank\" rel=\"noreferrer\">transparent 3D PNG cutouts</a> for UI icons and sprites, plus <a href=\"https://mint.gg/tools?ref=github-mint-threejs-skills\" target=\"_blank\" rel=\"noreferrer\">free browser 3D tools</a> (GLB viewer, compressor, validator, and embed generator).</p>\n<p>&lt;p&gt;</p>\n<p>  &lt;a href=\"https://play.mint.gg/vanguard-protocol\"&gt;&lt;img src=\"https://play.mint.gg/experience-assets/vanguard-protocol/social-card.webp\" alt=\"Vanguard Protocol animated character roster\" width=\"24%\"&gt;&lt;/a&gt;</p>\n<p>  &lt;a href=\"https://play.mint.gg/helios-form\"&gt;&lt;img src=\"https://play.mint.gg/experience-assets/helios-form/social-card.webp\" alt=\"Helios Form orbital vehicle showroom\" width=\"24%\"&gt;&lt;/a&gt;</p>\n<p>  &lt;a href=\"https://play.mint.gg/neon-relic\"&gt;&lt;img src=\"https://play.mint.gg/experience-assets/neon-relic/social-card.webp\" alt=\"Neon Relic interactive science-fiction poster gallery\" width=\"24%\"&gt;&lt;/a&gt;</p>\n<p>  &lt;a href=\"https://play.mint.gg/impossible-places\"&gt;&lt;img src=\"https://play.mint.gg/experience-assets/impossible-places/social-card.webp\" alt=\"Impossible Places interactive Gaussian-splat travel magazine\" width=\"24%\"&gt;&lt;/a&gt;</p>\n<p>&lt;/p&gt;</p>\n<h2>Get Started</h2>\n<h3>1. Install the skills and connect Mint MCP</h3>\n<p>From your project root, run one command. It installs Mint Three.js Skills,</p>\n<p>adds Mint MCP for 3D asset generation, and sets up Codex, Claude Code, and</p>\n<p>Cursor together. Requires Node.js 22.20 or later.</p>\n<pre><code>\nnpx https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mintgg-setup-0.2.0.tgz\n\n</code></pre>\n<p>To set up one coding agent, add <code>--agent codex</code>, <code>--agent claude-code</code>, or</p>\n<p><code>--agent cursor</code>.</p>\n<p>To install only the skills, for any coding agent:</p>\n<pre><code>\nnpx skills add mintdotgg/mint-threejs-skills\n\n</code></pre>\n<p>Then connect Mint MCP from <a href=\"https://mcp.mint.gg/\" target=\"_blank\" rel=\"noreferrer\">mcp.mint.gg</a>.</p>\n<h3>2. Sign in to Mint</h3>\n<p>Open or restart your coding agent in the project and sign in to Mint. The</p>\n<p>installer prints the sign-in step for each agent.</p>\n<h3>3. Use Mint Three.js Skills And Mint MCP</h3>\n<p>For a general 3D app:</p>\n<pre><code>\nUse Mint Three.js Skills (mint-threejs-skills) and Mint MCP to build a\n\nresponsive Three.js product configurator with model variants, material\n\nselection, annotations, and camera presets.\n\n</code></pre>\n<p>For a game:</p>\n<pre><code>\nUse Mint Three.js Skills (mint-threejs-skills) and Mint MCP to build a polished\n\nThree.js hover-racing game with a complete playable loop, responsive controls,\n\ngame UI, production assets, and release verification.\n\n</code></pre>\n<p>For an existing project:</p>\n<pre><code>\nUse Mint Three.js Skills (mint-threejs-skills) and Mint MCP to inspect this\n\nproject, preserve its current stack, fix the interaction and rendering issues,\n\nand verify the changed user journey.\n\n</code></pre>\n<h2>Acknowledgments</h2>\n<p>Mint Three.js Skills combines and adapts these open source skills. It is</p>\n<p>generalized beyond games and designed specifically for use with Mint MCP as its</p>\n<p>3D asset production pipeline.</p>\n<ul>\n<li><a href=\"https://github.com/majidmanzarpour/threejs-game-skills\" target=\"_blank\" rel=\"noreferrer\">threejs-game-skills</a></li>\n<li><a href=\"https://github.com/xt4d/GameBlocks/tree/main\" target=\"_blank\" rel=\"noreferrer\">GameBlocks</a></li>\n<li><a href=\"https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills\" target=\"_blank\" rel=\"noreferrer\">Threejs-Awesome-Graphics-Agent-Skills</a></li>\n</ul>\n<h2>Mint Browser 3D Tools &amp; API</h2>\n<ul>\n<li><a href=\"https://mint.gg/best-ai-3d-model-generators\" target=\"_blank\" rel=\"noreferrer\">Best AI 3D Model Generator Right Now (Dec 2026)</a> &amp; <a href=\"https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d\" target=\"_blank\" rel=\"noreferrer\">Meshy vs Tripo vs Rodin vs Hunyuan3D Comparison</a> — side-by-side vendor facts, blind-vote arenas, and <a href=\"https://mint.gg/compare/mint-vs-meshy-tripo-rodin\" target=\"_blank\" rel=\"noreferrer\">measured 4-generator ISS GLB study</a></li>\n<li><a href=\"https://mint.gg/online-3d-modeler\" target=\"_blank\" rel=\"noreferrer\">Online 3D Modeler</a> — generate and revise PBR GLB assets directly in your browser</li>\n<li><a href=\"https://mint.gg/glb-viewer\" target=\"_blank\" rel=\"noreferrer\">GLB Viewer &amp; Optimizer</a> — inspect glTF/GLB textures, Draco/Meshopt compression, and animations locally</li>\n<li><a href=\"https://mint.gg/text-to-3d-api\" target=\"_blank\" rel=\"noreferrer\">Text to 3D API</a> &amp; <a href=\"https://mint.gg/image-to-3d-api\" target=\"_blank\" rel=\"noreferrer\">Image to 3D API</a> — programmatic GLB generation via REST</li>\n<li><a href=\"https://mint.gg/free-3d-models/for/three-js\" target=\"_blank\" rel=\"noreferrer\">Free Three.js CC0 3D Models</a> — 8,500+ public-domain 3D models (<code>GLB</code> on every model page; direct <code>FBX</code>, <code>OBJ+MTL</code>, <code>STL</code> &amp; <code>USDZ</code> on eligible Mint originals)</li>\n<li><a href=\"https://docs.mint.gg/integrations/mcp\" target=\"_blank\" rel=\"noreferrer\">Mint MCP Setup Guides</a> — connect <code>https://mcp.mint.gg/mcp</code> or <code>https://mcp.mint.gg/mcp/3d</code> from Claude Code, Codex, Cursor, Factory Droid, Perplexity, VS Code, or Gemini/Antigravity</li>\n<li><a href=\"https://mint.gg/chat\" target=\"_blank\" rel=\"noreferrer\">Try Mint Chat</a> (start a first Low-tier GLB free; sign in free to download) &amp; <a href=\"https://mint.gg/packs\" target=\"_blank\" rel=\"noreferrer\">No-Subscription Credit Packs from $5</a> (never expire)</li>\n<li><a href=\"https://mint.gg/prompts/threejs-web-hero-3d-prompts\" target=\"_blank\" rel=\"noreferrer\">Three.js 3D Prompt Templates</a> &amp; <a href=\"https://mint.gg/prompts\" target=\"_blank\" rel=\"noreferrer\">AI 3D Prompt Library (1,800 Prompts)</a> — free Basic prompt templates, 600 Premium PBR blueprints, and Mint's <a href=\"https://mint.gg/guides/3d-model-prompt-guide\" target=\"_blank\" rel=\"noreferrer\">Text-to-3D Prompt Guide</a></li>\n</ul>",
+  "skillMd": "",
+  "updatedAt": "2026-12-10T01:22:31Z",
+  "author": {
+    "login": "mintdotgg",
+    "name": "mintdotgg",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/214175596?v=4",
+    "profileUrl": "https://github.com/mintdotgg",
+    "location": ""
+  },
+  "location": null,
+  "related": [
+    {
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 496962,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 345253,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 336608,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "dietrichgebert-ponytail",
+      "displayName": "DietrichGebert/ponytail",
+      "stars": 209785,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 162764,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 128494,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 122640,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 119718,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    }
+  ],
+  "mapLocation": {
+    "id": "virtual-toronto",
+    "label": "Global Skill Market / Toronto / Community Skills",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "source": "virtual_market"
+  }
+}

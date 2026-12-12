@@ -1,0 +1,89 @@
+{
+  "id": "skill:wasp-lang-wasp-agent-plugins",
+  "slug": "wasp-lang-wasp-agent-plugins",
+  "name": "wasp-agent-plugins",
+  "displayName": "wasp-lang/wasp-agent-plugins",
+  "description": "Official skills and plugins for building full-stack Wasp apps",
+  "stars": 22,
+  "category": "Community Skills",
+  "source": "voltagent",
+  "url": "https://github.com/wasp-lang/wasp-agent-plugins",
+  "githubRepo": "wasp-lang/wasp-agent-plugins",
+  "readme": "# Wasp Plugins for Coding Agents\n\nOfficial Wasp full-stack framework plugins for coding agents like [Claude Code](https://claude.com/product/claude-code), [Codex](https://openai.com/codex/), [Cursor](https://www.cursor.com/), [Gemini CLI](https://geminicli.com/), [Copilot](https://github.com/features/copilot/cli), [OpenCode](https://opencode.ai/), etc.\n\n## Available Plugins\n\n### Wasp\n\nThe main plugin that provides an optimal experience developing full-stack web apps with Wasp (React, Node.js, Prisma) through curated access to docs, workflows and best practices.\n\n-> [Wasp Plugin for Claude Code](./plugins/wasp)\n\n## Installation\n\n### Claude Code\n\nTo install this marketplace and browse the available Wasp plugins, run the following command:\n\n```bash\nclaude plugin marketplace add wasp-lang/wasp-agent-plugins\n```\n\n### Other Agents (Cursor, Codex, Gemini, Copilot, OpenCode, etc.)\n\nTo install the Wasp agent skills for other agents like Codex, Gemini, Copilot, etc., run the following command:\n\n```bash\nnpx skills add wasp-lang/wasp-agent-plugins\n```\n\n## Contributing\n\nTo add a new plugin:\n\n1. Create your plugin in the `plugins/` directory\n2. Add an entry to `.claude-plugin/marketplace.json`\n3. Submit a pull request\n\n## License\n\nMIT - See individual plugin directories for specific licenses.\n",
+  "readmeHtml": "<h1>Wasp Plugins for Coding Agents</h1>\n<p>Official Wasp full-stack framework plugins for coding agents like <a href=\"https://claude.com/product/claude-code\" target=\"_blank\" rel=\"noreferrer\">Claude Code</a>, <a href=\"https://openai.com/codex/\" target=\"_blank\" rel=\"noreferrer\">Codex</a>, <a href=\"https://www.cursor.com/\" target=\"_blank\" rel=\"noreferrer\">Cursor</a>, <a href=\"https://geminicli.com/\" target=\"_blank\" rel=\"noreferrer\">Gemini CLI</a>, <a href=\"https://github.com/features/copilot/cli\" target=\"_blank\" rel=\"noreferrer\">Copilot</a>, <a href=\"https://opencode.ai/\" target=\"_blank\" rel=\"noreferrer\">OpenCode</a>, etc.</p>\n<h2>Available Plugins</h2>\n<h3>Wasp</h3>\n<p>The main plugin that provides an optimal experience developing full-stack web apps with Wasp (React, Node.js, Prisma) through curated access to docs, workflows and best practices.</p>\n<p>-&gt; [Wasp Plugin for Claude Code](./plugins/wasp)</p>\n<h2>Installation</h2>\n<h3>Claude Code</h3>\n<p>To install this marketplace and browse the available Wasp plugins, run the following command:</p>\n<pre><code>\nclaude plugin marketplace add wasp-lang/wasp-agent-plugins\n\n</code></pre>\n<h3>Other Agents (Cursor, Codex, Gemini, Copilot, OpenCode, etc.)</h3>\n<p>To install the Wasp agent skills for other agents like Codex, Gemini, Copilot, etc., run the following command:</p>\n<pre><code>\nnpx skills add wasp-lang/wasp-agent-plugins\n\n</code></pre>\n<h2>Contributing</h2>\n<p>To add a new plugin:</p>\n<p>1. Create your plugin in the <code>plugins/</code> directory</p>\n<p>2. Add an entry to <code>.claude-plugin/marketplace.json</code></p>\n<p>3. Submit a pull request</p>\n<h2>License</h2>\n<p>MIT - See individual plugin directories for specific licenses.</p>",
+  "skillMd": "",
+  "updatedAt": "2026-12-08T10:31:50Z",
+  "author": {
+    "login": "wasp-lang",
+    "name": "wasp-lang",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/55102317?v=4",
+    "profileUrl": "https://github.com/wasp-lang",
+    "location": ""
+  },
+  "location": null,
+  "related": [
+    {
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 496962,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 345253,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 336608,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "dietrichgebert-ponytail",
+      "displayName": "DietrichGebert/ponytail",
+      "stars": 209785,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 162764,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 128494,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 122640,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 119718,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    }
+  ],
+  "mapLocation": {
+    "id": "virtual-bengaluru",
+    "label": "Global Skill Market / Bengaluru / Community Skills",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "source": "virtual_market"
+  }
+}

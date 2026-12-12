@@ -3,10 +3,10 @@
   "slug": "humanpen-humanpen-skill",
   "name": "humanpen-skill",
   "displayName": "humanpen/humanpen-skill",
-  "description": "Rewrites .docx/.pptx documents to read as human-written and lower AI-detection scores",
+  "description": "Rewrite DOCX/PPTX in place, incl. Arabic",
   "stars": 89,
-  "category": "Skills by HumanPen",
-  "source": "heilcheng",
+  "category": "Community Skills",
+  "source": "voltagent",
   "url": "https://github.com/humanpen/humanpen-skill",
   "githubRepo": "humanpen/humanpen-skill",
   "readme": "# humanpen-skill\n\n[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/humanpen/humanpen-skill/blob/master/LICENSE)\n[![Agent Skill](https://img.shields.io/badge/Agent_Skills-open_standard-6E56CF.svg)](https://agentskills.io)\n[![Python](https://img.shields.io/badge/python-%3E%3D3.8-3776AB.svg)](https://python.org)\n\nEnglish · [简体中文](https://github.com/humanpen/humanpen-skill/blob/master/README.zh-CN.md) · [日本語](https://github.com/humanpen/humanpen-skill/blob/master/README.ja.md) · [한국어](https://github.com/humanpen/humanpen-skill/blob/master/README.ko.md) · [Español](https://github.com/humanpen/humanpen-skill/blob/master/README.es.md) · [Français](https://github.com/humanpen/humanpen-skill/blob/master/README.fr.md) · [Deutsch](https://github.com/humanpen/humanpen-skill/blob/master/README.de.md) · [Português](https://github.com/humanpen/humanpen-skill/blob/master/README.pt.md) · [Italiano](https://github.com/humanpen/humanpen-skill/blob/master/README.it.md) · [العربية](https://github.com/humanpen/humanpen-skill/blob/master/README.ar.md)\n\n[Website](https://humanpen.net) · [Pricing](https://humanpen.net/pricing) · [Developer docs](https://humanpen.net/developers)\n\n> **Keywords:** ai humanizer, agent skill, turnitin ai detection, reduce ai score, humanize ai text, bypass ai detection, docx ai humanizer, ai content rewriter, ai writing tool, claude code skill, codex skill, ithenticate ai report\n\n**Humanize what's flagged. Preserve the rest.** An [Agent Skill](https://agentskills.io) for [HumanPen](https://humanpen.net) — a document-level AI humanizer that can humanize an entire document, rewrite user-selected passages, or automatically target flagged text from a Turnitin / iThenticate AI-detection report, editing `.docx` / `.pptx` files in place while preserving formatting, tables, images, citations, and formulas. Also converts citations between 12 styles, condenses to a word budget, and translates between 12 languages.\n\n## Features\n\n- **Selective rewriting by detection report** — import a Turnitin / iThenticate AI Writing Report to pinpoint flagged passages; unflagged content is never touched\n- **Format in, format out** — a DOCX comes back as a DOCX, a PPTX as a PPTX; formatting, tables, images, and formulas survive intact and the result is still editable\n- **Academic structure preserved** — in-text citations, reference lists, footnotes, TOC fields, cross-references, figure numbering, equations, and special formatting are treated as protected objects\n- **No error injection** — restructures meaning and syntax to change expression; never adds grammar mistakes, spelling errors, or awkward sentences as a detection strategy\n- **Full-length documents** — no per-input word limit; a single file can be up to 100 MB, no splitting into text boxes\n- **Free to keep going** — still flagged? Re-humanize for free with a fresh report until the AI rate falls to `*` or 0%\n- **Word-count control (experimental)** — set a min/max word range to keep the output within a target length\n- **Pay per rewrite** — billed on words actually changed, not the whole document; failed and cancelled jobs cost nothing; credits never expire\n- **Nothing to install** — one Python script, standard library only, Python 3.8+\n\n## Get a key\n\nSign up at <https://humanpen.net> and create a key at\n<https://humanpen.net/settings/api-keys>. New accounts start with free credits,\nenough to put a document through and see what comes back.\n\n```bash\nexport HUMANPEN_API_KEY=hp_your_key\n```\n\nOr copy `.env.example` to `.env` in this directory — it is gitignored.\n\n## Install\n\n<details open>\n<summary><b>Claude Code</b> (plugin)</summary>\n\n```\n/plugin marketplace add humanpen/humanpen-skill\n/plugin install humanpen@humanpen\n```\n</details>\n\n<details>\n<summary><b>Claude Code</b> (manual)</summary>\n\n```bash\ngit clone https://github.com/humanpen/humanpen-skill ~/.claude/skills/humanpen\n```\n\nProject-scoped instead? Clone into `.claude/skills/humanpen` in the repo.\n</details>\n\n<details>\n<summary><b>OpenAI Codex</b></summary>\n\n```bash\ngit clone https://github.com/humanpen/humanpen-skill ~/.agents/skills/humanpen\n```\n\nCodex also reads `.agents/skills/` inside a repository, if you would rather\nscope it to one project.\n</details>\n\n<details>\n<summary><b>CodeBuddy / WorkBuddy</b></summary>\n\n```bash\ngit clone https://github.com/humanpen/humanpen-skill ~/.codebuddy/skills/humanpen\n```\n\nProject-scoped: clone into `.codebuddy/skills/humanpen` at the project root.\n</details>\n\n<details>\n<summary><b>Cursor, Gemini CLI, OpenCode, Copilot, Goose, Amp, Kiro, and 35+ more</b></summary>\n\nThis is a plain [Agent Skill](https://agentskills.io): a folder with a\n`SKILL.md` in it. Every client that implements the standard loads the same\nfolder — only the directory it scans differs, and each documents its own. Clone\nthe repository into that directory and the skill is installed.\n\n```bash\ngit clone https://github.com/humanpen/humanpen-skill\n```\n</details>\n\nPrefer an MCP server? [humanpen-mcp](https://github.com/humanpen/humanpen-mcp)\noffers the same operations as tools, and works in Cursor, Windsurf, Cline,\nOpenCode and Claude Desktop as well.\n\n## Commands\n\n```bash\n# Lower AI-detection signals. --strategy: balanced | aggressive\npython3 scripts/humanpen.py humanize paper.docx --strategy balanced\n\n# Rewrite only the passages a detection report flagged\npython3 scripts/humanpen.py humanize paper.docx --report turnitin.pdf\n\n# Or only passages you choose: a JSON list of their exact texts\npython3 scripts/humanpen.py humanize paper.docx --segments-file passages.json\n\n# Constrain length (EXPERIMENTAL - a word limit weakens AI-rate reduction).\n# Whole document (--min-words/--max-words), or per-passage bounds on a report's\n# flagged passages (`report` prints each segment's text and words -> budgets.json):\npython3 scripts/humanpen.py humanize paper.docx --min-words 1500 --max-words 1800\npython3 scripts/humanpen.py humanize paper.docx --report turnitin.pdf --segments-file budgets.json\n\n# Continue a finished job for FREE (once per job): re-run its still-flagged\n# passages with a fresh report for that job's result\npython3 scripts/humanpen.py free-rehumanize <job_id> --report new-turnitin.pdf\n\n# Citations and reference list to one style\npython3 scripts/humanpen.py fix-citations paper.docx --style apa7\n\n# Shorten to a word budget, or only chosen passages, each to its own budget\n# ([{\"text\": ..., \"max_words\": N}]). --mode delete drops whole low-value\n# sentences and keeps every other word verbatim (default: rewrite)\npython3 scripts/humanpen.py condense paper.docx --max-words 4000\npython3 scripts/humanpen.py condense paper.docx --segments-file budgets.json --mode delete\n\n# Translate, keeping layout\npython3 scripts/humanpen.py translate paper.docx --to zh\n\n# Read a Turnitin/iThenticate report: overall AI %, flagged passages\npython3 scripts/humanpen.py report turnitin.pdf\n\n# A job left running, and the balance\npython3 scripts/humanpen.py status <job_id> --download paper.docx\npython3 scripts/humanpen.py balance\n\n# Your jobs; cancel a queued or running one (its credits come back); run a\n# failed or cancelled one again (spends credits)\npython3 scripts/humanpen.py jobs --type humanize\npython3 scripts/humanpen.py cancel <job_id>\npython3 scripts/humanpen.py retry <job_id> --download paper.docx\n```\n\nA finished job prints JSON with `output` (where the file landed) and\n`credits_charged` (what it cost). `--help` on any command lists its flags.\n\nCitation styles: APA 7, MLA 9, Harvard, Chicago (both), IEEE, Vancouver,\nGB/T 7714, AMA, ACS, OSCOLA. Translation covers 12 languages.\n\n## Research projects\n\nBesides documents, the same key can hand a whole research, data analysis or writing task to HumanPen's cloud agents\n— the projects of the **Start a project** page: they scope the request with you, propose a plan, do the\nwork, have it reviewed and deliver files. Create the key with **Research projects** ticked.\n\n```bash\n# Start: upload the inputs, send the request; prints project_id and after_seq\npython3 scripts/humanpen.py project start \"What drives churn? A 1,500-word report with the code.\" --file sales.csv\n\n# Wait until it needs you (questions, a plan to confirm) or is done\npython3 scripts/humanpen.py project wait <project_id> --after <after_seq>\n\n# Answer, confirm the plan you were shown, or take another allowed action\npython3 scripts/humanpen.py project act <project_id> confirm_plan --spec-version 1\n\n# Download the delivery as a zip; ask for changes with a message (a new round)\npython3 scripts/humanpen.py project download <project_id> -o out/\npython3 scripts/humanpen.py project message <project_id> \"Add a section on pricing.\"\n\n# Name it with --title when you start it, or rename it any time\npython3 scripts/humanpen.py project rename <project_id> \"Churn drivers, Q3\"\n\n# Find your projects, newest first; delete one with its files and deliveries (it cannot be undone)\npython3 scripts/humanpen.py project list\npython3 scripts/humanpen.py project delete <project_id>\n```\n\nConfirming a plan starts the paid work, charged by what it uses; there is no price up front. To let it run unattended, start it with a cap you are\nwilling to spend: `--max-credits 20000 --auto-confirm --answer-recommended` confirms plans that fit and answers with\nthe recommended answers, never past that cap for the whole project.\n\n## Two things worth knowing\n\n**Jobs take minutes.** The command waits, printing progress to stderr.\nInterrupting it does not cancel the job — `status <job_id>` picks it back up.\n\n**`ai_percent` can be `null`, and that is usually good news.** Turnitin prints\n`*` instead of a number whenever AI writing comes in **under 20%** — it will not\nquantify that band, because too much of it is false positives. So `null` means\n\"under 20%, and Turnitin will say no more\", never \"0%\" and never \"no result\".\n\n## Questions people ask\n\n**Will this bring a Turnitin AI score down?**\nUsually under 20% in one pass with `balanced` — the threshold below which\nTurnitin prints `*` instead of a number. If it misses, run the result back\nthrough with the new report; only the passages still flagged get rewritten.\n\n**Does it work with iThenticate too?**\nYes — pass either report. The format is read from the file.\n\n**Is my document sent to the model?**\nNo. It uploads the file and prints a path. A 40-page paper costs no tokens.\n\n## Links\n\n- [API documentation](https://api.humanpen.net/v1/docs.md) ·\n  [OpenAPI schema](https://api.humanpen.net/v1/openapi.json)\n- [humanpen-mcp](https://github.com/humanpen/humanpen-mcp) — the same\n  operations as an MCP server\n- [humanpen.net](https://humanpen.net)\n\nApache-2.0\n",
@@ -21,10 +21,67 @@
     "location": ""
   },
   "location": null,
-  "related": [],
+  "related": [
+    {
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 496962,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 345253,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 336608,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "dietrichgebert-ponytail",
+      "displayName": "DietrichGebert/ponytail",
+      "stars": 209785,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 162764,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 128494,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 122640,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 119718,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    }
+  ],
   "mapLocation": {
     "id": "virtual-sydney",
-    "label": "Global Skill Market / Sydney / Skills by HumanPen",
+    "label": "Global Skill Market / Sydney / Community Skills",
     "lat": -33.8688,
     "lon": 151.2093,
     "source": "virtual_market"
