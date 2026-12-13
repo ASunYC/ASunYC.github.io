@@ -1,0 +1,95 @@
+{
+  "id": "skill:signerlabs-shipswift-skills",
+  "slug": "signerlabs-shipswift-skills",
+  "name": "shipswift-skills",
+  "displayName": "signerlabs/shipswift-skills",
+  "description": "SwiftUI components, animations, Metal shaders, charts and iOS backends",
+  "stars": 34,
+  "category": "Community Skills",
+  "source": "voltagent",
+  "url": "https://github.com/signerlabs/shipswift-skills",
+  "githubRepo": "signerlabs/shipswift-skills",
+  "readme": "# ShipSwift Skills\n\n**Install once. Build iOS apps with production-ready SwiftUI skills — right inside your AI coding tool.**\n\nShipSwift provides copy-paste-ready implementations for animations, charts, UI components, and full-stack modules (auth, camera, subscriptions, chat, and more). This repository distributes ShipSwift as an **Agent Skill**: 86 free skills are bundled directly inside it — no server, no MCP, no configuration.\n\n## Quick Start\n\n```bash\nnpx skills add signerlabs/shipswift-skills\n```\n\nThat's it. Works with Claude Code, Cursor, Codex, Copilot, Windsurf, Gemini CLI, and 70+ other AI tools. Your AI tool now has the full free skill catalog locally. Try:\n\n- \"Add a shimmer effect to this button\"\n- \"Build an onboarding flow\"\n- \"Show me what ShipSwift offers\"\n\nThe Agent Skill costs almost nothing at rest — skill docs are loaded only when your AI actually needs them (progressive disclosure).\n\n## What You Get\n\n| Category | Count | Examples |\n|----------|-------|----------|\n| **[Animation](https://shipswift.app/skills/animations)** | 44 | Shimmer, Typewriter, Confetti, Mesh Gradient + 28 Metal shader backgrounds |\n| **[Chart](https://shipswift.app/skills/charts)** | 9 | Line, Bar, Area, Donut, Ring, Radar, Scatter, Heatmap, 3D Network Graph |\n| **[Component](https://shipswift.app/skills/components)** | 23 | Onboarding, Alert, Loading, Stepper, Search Bar, Wallet, KPI Card |\n| **[Module](https://shipswift.app/skills)** | 42 (32 Pro) | Auth (Cognito / Supabase), Camera, Chat, Settings, Infra (CDK / Supabase); Pro: full app screens, paywall templates |\n\nEvery skill is a self-contained doc: architecture overview + full source code + integration checklist + known pitfalls. Browse them all, with screen recordings, at [shipswift.app/skills](https://shipswift.app/skills).\n\n**86 of 118 skills are free** and bundled in the Agent Skill. To update to the latest catalog, just re-run `npx skills add signerlabs/shipswift-skills`.\n\n## ShipSwift Pro\n\n31 module skills require ShipSwift Pro ($89 a year, or $199 once for lifetime access): 13 full app screens extracted from shipped apps, 12 paywall skills (11 paywall designs plus the shared paywall kit), and 6 advanced modules: **StoreKit 2 Subscriptions**, **RevenueCat Subscriptions**, **TikTok Ad Attribution**, **TikTok Attribution with RevenueCat**, **Subject Lifting**, and **Export & Share**.\n\n1. Subscribe at [shipswift.app](https://shipswift.app/#pricing), then copy your API key from the [dashboard](https://shipswift.app/dashboard).\n2. Connect the ShipSwift MCP server with your key:\n\n**Claude Code:**\n\n```bash\nexport SHIPSWIFT_API_KEY=sk_live_xxxxx   # add to ~/.zshrc or ~/.bashrc\nclaude mcp add --transport http shipswift https://api.shipswift.app/mcp \\\n  --header \"Authorization: Bearer ${SHIPSWIFT_API_KEY}\"\n```\n\n**Other tools:**\n\n| Tool | Setup |\n|------|-------|\n| **Gemini CLI** | `gemini mcp add --transport http shipswift https://api.shipswift.app/mcp --header \"Authorization: Bearer $SHIPSWIFT_API_KEY\"` |\n| **Cursor** | Add `{\"mcpServers\":{\"shipswift\":{\"type\":\"streamableHttp\",\"url\":\"https://api.shipswift.app/mcp\",\"headers\":{\"Authorization\":\"Bearer sk_live_xxxxx\"}}}}` to `.cursor/mcp.json` |\n| **VS Code Copilot** | Add `{\"servers\":{\"shipswift\":{\"type\":\"http\",\"url\":\"https://api.shipswift.app/mcp\",\"headers\":{\"Authorization\":\"Bearer sk_live_xxxxx\"}}}}` to `.vscode/mcp.json` |\n| **Windsurf** | Add `{\"mcpServers\":{\"shipswift\":{\"serverUrl\":\"https://api.shipswift.app/mcp\",\"headers\":{\"Authorization\":\"Bearer sk_live_xxxxx\"}}}}` to `~/.codeium/windsurf/mcp_config.json` |\n\nOnce connected, the Agent Skill fetches Pro skills through the MCP tools (`listSkills`, `searchSkills`, `getSkill`).\n\n## Claude Code Plugin\n\nPrefer a one-step install in Claude Code (skill + Pro MCP auto-configured together)?\n\n```\n/plugin marketplace add signerlabs/shipswift-skills\n/plugin install shipswift\n```\n\nThe plugin bundles the same skill and auto-configures the Pro MCP server using your `SHIPSWIFT_API_KEY` environment variable.\n\n## Repository Structure\n\n```\nsignerlabs/shipswift-skills/\n├── skills/\n│   └── shipswift/\n│       ├── SKILL.md                  # The skill (hand-written)\n│       └── references/               # GENERATED — 86 free skills + index.md\n│           ├── index.md              # Full catalog (118 skills, Pro rows marked)\n│           ├── animation/            # 44 skills\n│           ├── chart/                # 9 skills\n│           ├── component/            # 23 skills\n│           └── module/               # 10 free skills\n├── plugins/\n│   └── shipswift/\n│       ├── .mcp.json                 # Pro MCP server auto-config (Claude Code Plugin)\n│       └── skills/shipswift/         # Mirror of skills/shipswift/\n└── README.md\n```\n\n`references/` and the plugin mirror are maintained by a sync script — skill content is sourced from the ShipSwift server repo and updated on every release.\n\n## Links\n\n- **Website**: [shipswift.app](https://shipswift.app)\n- **iOS Template Repo**: [github.com/signerlabs/ShipSwift](https://github.com/signerlabs/ShipSwift)\n- **MCP Server (Pro)**: `https://api.shipswift.app/mcp`\n\n## License\n\nMIT\n",
+  "readmeHtml": "<h1>ShipSwift Skills</h1>\n<p><strong>Install once. Build iOS apps with production-ready SwiftUI skills — right inside your AI coding tool.</strong></p>\n<p>ShipSwift provides copy-paste-ready implementations for animations, charts, UI components, and full-stack modules (auth, camera, subscriptions, chat, and more). This repository distributes ShipSwift as an <strong>Agent Skill</strong>: 86 free skills are bundled directly inside it — no server, no MCP, no configuration.</p>\n<h2>Quick Start</h2>\n<pre><code>\nnpx skills add signerlabs/shipswift-skills\n\n</code></pre>\n<p>That's it. Works with Claude Code, Cursor, Codex, Copilot, Windsurf, Gemini CLI, and 70+ other AI tools. Your AI tool now has the full free skill catalog locally. Try:</p>\n<ul>\n<li>\"Add a shimmer effect to this button\"</li>\n<li>\"Build an onboarding flow\"</li>\n<li>\"Show me what ShipSwift offers\"</li>\n</ul>\n<p>The Agent Skill costs almost nothing at rest — skill docs are loaded only when your AI actually needs them (progressive disclosure).</p>\n<h2>What You Get</h2>\n<p>| Category | Count | Examples |</p>\n<p>|----------|-------|----------|</p>\n<p>| <strong><a href=\"https://shipswift.app/skills/animations\" target=\"_blank\" rel=\"noreferrer\">Animation</a></strong> | 44 | Shimmer, Typewriter, Confetti, Mesh Gradient + 28 Metal shader backgrounds |</p>\n<p>| <strong><a href=\"https://shipswift.app/skills/charts\" target=\"_blank\" rel=\"noreferrer\">Chart</a></strong> | 9 | Line, Bar, Area, Donut, Ring, Radar, Scatter, Heatmap, 3D Network Graph |</p>\n<p>| <strong><a href=\"https://shipswift.app/skills/components\" target=\"_blank\" rel=\"noreferrer\">Component</a></strong> | 23 | Onboarding, Alert, Loading, Stepper, Search Bar, Wallet, KPI Card |</p>\n<p>| <strong><a href=\"https://shipswift.app/skills\" target=\"_blank\" rel=\"noreferrer\">Module</a></strong> | 42 (32 Pro) | Auth (Cognito / Supabase), Camera, Chat, Settings, Infra (CDK / Supabase); Pro: full app screens, paywall templates |</p>\n<p>Every skill is a self-contained doc: architecture overview + full source code + integration checklist + known pitfalls. Browse them all, with screen recordings, at <a href=\"https://shipswift.app/skills\" target=\"_blank\" rel=\"noreferrer\">shipswift.app/skills</a>.</p>\n<p><strong>86 of 118 skills are free</strong> and bundled in the Agent Skill. To update to the latest catalog, just re-run <code>npx skills add signerlabs/shipswift-skills</code>.</p>\n<h2>ShipSwift Pro</h2>\n<p>31 module skills require ShipSwift Pro ($89 a year, or $199 once for lifetime access): 13 full app screens extracted from shipped apps, 12 paywall skills (11 paywall designs plus the shared paywall kit), and 6 advanced modules: <strong>StoreKit 2 Subscriptions</strong>, <strong>RevenueCat Subscriptions</strong>, <strong>TikTok Ad Attribution</strong>, <strong>TikTok Attribution with RevenueCat</strong>, <strong>Subject Lifting</strong>, and <strong>Export &amp; Share</strong>.</p>\n<p>1. Subscribe at <a href=\"https://shipswift.app/#pricing\" target=\"_blank\" rel=\"noreferrer\">shipswift.app</a>, then copy your API key from the <a href=\"https://shipswift.app/dashboard\" target=\"_blank\" rel=\"noreferrer\">dashboard</a>.</p>\n<p>2. Connect the ShipSwift MCP server with your key:</p>\n<p><strong>Claude Code:</strong></p>\n<pre><code>\nexport SHIPSWIFT_API_KEY=sk_live_xxxxx   # add to ~/.zshrc or ~/.bashrc\n\nclaude mcp add --transport http shipswift https://api.shipswift.app/mcp \\\n\n  --header \"Authorization: Bearer ${SHIPSWIFT_API_KEY}\"\n\n</code></pre>\n<p><strong>Other tools:</strong></p>\n<p>| Tool | Setup |</p>\n<p>|------|-------|</p>\n<p>| <strong>Gemini CLI</strong> | <code>gemini mcp add --transport http shipswift https://api.shipswift.app/mcp --header \"Authorization: Bearer $SHIPSWIFT_API_KEY\"</code> |</p>\n<p>| <strong>Cursor</strong> | Add <code>{\"mcpServers\":{\"shipswift\":{\"type\":\"streamableHttp\",\"url\":\"https://api.shipswift.app/mcp\",\"headers\":{\"Authorization\":\"Bearer sk_live_xxxxx\"}}}}</code> to <code>.cursor/mcp.json</code> |</p>\n<p>| <strong>VS Code Copilot</strong> | Add <code>{\"servers\":{\"shipswift\":{\"type\":\"http\",\"url\":\"https://api.shipswift.app/mcp\",\"headers\":{\"Authorization\":\"Bearer sk_live_xxxxx\"}}}}</code> to <code>.vscode/mcp.json</code> |</p>\n<p>| <strong>Windsurf</strong> | Add <code>{\"mcpServers\":{\"shipswift\":{\"serverUrl\":\"https://api.shipswift.app/mcp\",\"headers\":{\"Authorization\":\"Bearer sk_live_xxxxx\"}}}}</code> to <code>~/.codeium/windsurf/mcp_config.json</code> |</p>\n<p>Once connected, the Agent Skill fetches Pro skills through the MCP tools (<code>listSkills</code>, <code>searchSkills</code>, <code>getSkill</code>).</p>\n<h2>Claude Code Plugin</h2>\n<p>Prefer a one-step install in Claude Code (skill + Pro MCP auto-configured together)?</p>\n<pre><code>\n/plugin marketplace add signerlabs/shipswift-skills\n\n/plugin install shipswift\n\n</code></pre>\n<p>The plugin bundles the same skill and auto-configures the Pro MCP server using your <code>SHIPSWIFT_API_KEY</code> environment variable.</p>\n<h2>Repository Structure</h2>\n<pre><code>\nsignerlabs/shipswift-skills/\n\n├── skills/\n\n│   └── shipswift/\n\n│       ├── SKILL.md                  # The skill (hand-written)\n\n│       └── references/               # GENERATED — 86 free skills + index.md\n\n│           ├── index.md              # Full catalog (118 skills, Pro rows marked)\n\n│           ├── animation/            # 44 skills\n\n│           ├── chart/                # 9 skills\n\n│           ├── component/            # 23 skills\n\n│           └── module/               # 10 free skills\n\n├── plugins/\n\n│   └── shipswift/\n\n│       ├── .mcp.json                 # Pro MCP server auto-config (Claude Code Plugin)\n\n│       └── skills/shipswift/         # Mirror of skills/shipswift/\n\n└── README.md\n\n</code></pre>\n<p><code>references/</code> and the plugin mirror are maintained by a sync script — skill content is sourced from the ShipSwift server repo and updated on every release.</p>\n<h2>Links</h2>\n<ul>\n<li><strong>Website</strong>: <a href=\"https://shipswift.app\" target=\"_blank\" rel=\"noreferrer\">shipswift.app</a></li>\n<li><strong>iOS Template Repo</strong>: <a href=\"https://github.com/signerlabs/ShipSwift\" target=\"_blank\" rel=\"noreferrer\">github.com/signerlabs/ShipSwift</a></li>\n<li><strong>MCP Server (Pro)</strong>: <code>https://api.shipswift.app/mcp</code></li>\n</ul>\n<h2>License</h2>\n<p>MIT</p>",
+  "skillMd": "",
+  "updatedAt": "2026-11-12T05:34:37Z",
+  "author": {
+    "login": "signerlabs",
+    "name": "Signer Labs",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/128497351?v=4",
+    "profileUrl": "https://github.com/signerlabs",
+    "location": "Singapore"
+  },
+  "location": {
+    "id": "singapore",
+    "label": "Singapore",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "source": "github_profile"
+  },
+  "related": [
+    {
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 497730,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 345857,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 336983,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "dietrichgebert-ponytail",
+      "displayName": "DietrichGebert/ponytail",
+      "stars": 210934,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 163073,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 128776,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 122735,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 119930,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    }
+  ],
+  "mapLocation": {
+    "id": "singapore",
+    "label": "Singapore",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "source": "github_profile"
+  }
+}

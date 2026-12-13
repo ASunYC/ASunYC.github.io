@@ -4,7 +4,7 @@
   "name": "sijiao-skill",
   "displayName": "swaylq/sijiao-skill",
   "description": "从指定技能中提炼学习路径，生成能跟踪进度并按学习水平调整练习与反馈的私教技能。",
-  "stars": 21,
+  "stars": 22,
   "category": "Persona Distill Skills",
   "source": "persona-distill",
   "url": "https://github.com/swaylq/sijiao-skill",
@@ -39,7 +39,7 @@
     {
       "slug": "voidforall-fengshui-skill",
       "displayName": "voidforall/fengshui.skill",
-      "stars": 663,
+      "stars": 665,
       "relation": "shared_tag",
       "evidence": "Persona Distill Skills"
     },
