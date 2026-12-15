@@ -4,7 +4,7 @@
   "name": "cloud-finops-skills",
   "displayName": "OptimNow/cloud-finops-skills",
   "description": "FinOps knowledge: cloud billing mechanics, commitments, allocation, AI spend",
-  "stars": 79,
+  "stars": 80,
   "category": "Community Skills",
   "source": "voltagent",
   "url": "https://github.com/OptimNow/cloud-finops-skills/tree/main/skills/cloud-finops",
@@ -12,7 +12,7 @@
   "readme": "# Moved\n\nThe skill now lives at\n[`plugins/cloud-finops/skills/cloud-finops/`](../../plugins/cloud-finops/skills/cloud-finops/),\ninside the folder that the Claude plugin directory installs. This stub keeps the old\nlink alive; nothing else is here.\n",
   "readmeHtml": "<h1>Moved</h1>\n<p>The skill now lives at</p>\n<p>[<code>plugins/cloud-finops/skills/cloud-finops/</code>](../../plugins/cloud-finops/skills/cloud-finops/),</p>\n<p>inside the folder that the Claude plugin directory installs. This stub keeps the old</p>\n<p>link alive; nothing else is here.</p>",
   "skillMd": "",
-  "updatedAt": "2026-12-13T20:42:29Z",
+  "updatedAt": "2026-12-15T13:55:34Z",
   "author": {
     "login": "OptimNow",
     "name": "Jean Latiere",
@@ -25,56 +25,56 @@
     {
       "slug": "morluto-rea",
       "displayName": "morluto/rea",
-      "stars": 498789,
+      "stars": 500151,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "mattpocock-skills",
       "displayName": "mattpocock/skills",
-      "stars": 346635,
+      "stars": 347819,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "obra-brainstorming",
       "displayName": "obra/brainstorming",
-      "stars": 337495,
+      "stars": 338213,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "dietrichgebert-ponytail",
       "displayName": "DietrichGebert/ponytail",
-      "stars": 212535,
+      "stars": 213597,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
       "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 163489,
+      "stars": 163988,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "leonxlnx-taste-skill",
       "displayName": "Leonxlnx/taste-skill",
-      "stars": 129064,
+      "stars": 129512,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "thedotmack-claude-mem",
       "displayName": "thedotmack/claude-mem",
-      "stars": 122840,
+      "stars": 122988,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "panniantong-agent-reach",
       "displayName": "Panniantong/Agent-Reach",
-      "stars": 120136,
+      "stars": 120505,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     }
