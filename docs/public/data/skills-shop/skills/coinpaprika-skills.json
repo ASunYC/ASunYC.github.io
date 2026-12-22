@@ -1,0 +1,89 @@
+{
+  "id": "skill:coinpaprika-skills",
+  "slug": "coinpaprika-skills",
+  "name": "skills",
+  "displayName": "coinpaprika/skills",
+  "description": "Crypto market and on-chain DEX data via CoinPaprika and DexPaprika",
+  "stars": 36,
+  "category": "Community Skills",
+  "source": "voltagent",
+  "url": "https://github.com/coinpaprika/skills",
+  "githubRepo": "coinpaprika/skills",
+  "readme": "# CoinPaprika & DexPaprika Skills for AI Agents\n\nReady-to-use skills that give AI agents instant access to crypto market data. Install a skill and your agent immediately knows how to query prices, pools, tokens, exchanges, and more.\n\n## Available skills\n\n| Skill | What it does | Data source |\n|-------|-------------|-------------|\n| **[coinpaprika-api](./coinpaprika-api/)** | CEX market data: 12,000+ coins, 350+ exchanges, tickers, OHLCV, historical prices | [api.coinpaprika.com](https://api.coinpaprika.com) |\n| **[dexpaprika-api](./dexpaprika-api/)** | DEX data: 35 chains, 36M+ pools, 33M+ tokens, real-time streaming | [api.dexpaprika.com](https://api.dexpaprika.com) |\n\n## Installation\n\n```bash\nnpx skills add coinpaprika/skills\n```\n\n<img width=\"715\" height=\"379\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7dd9557d-140a-44f3-8d18-5e65b326dda8\" />\n\n\nAfter installing, just ask your agent to query crypto data. It knows the APIs, CLI tools, endpoints, and response formats automatically.\n\n## Updating\n\nSkills do not auto-update. The copy installed into your agent is a snapshot of this repo at install time, and the APIs it documents keep evolving (endpoints get removed and return HTTP 410, response shapes change).\n\nEach `SKILL.md` carries a `version:` field in its frontmatter and a freshness check right under the title: a one-line `curl` that fetches the header of the latest copy from this repo so the agent can compare versions before relying on the skill. If the versions differ, re-run the install command to refresh your local copy:\n\n```bash\nnpx skills add coinpaprika/skills\n```\n\n## What's inside each skill\n\n```\n{skill-name}/\n  SKILL.md              # Main instructions (loaded when skill triggers)\n  references/\n    openapi.yml         # Full API spec (loaded on demand)\n    cli-reference.md    # CLI commands (loaded on demand)\n    streaming-api.md    # SSE streaming docs (DexPaprika only)\n```\n\n## What agents can do with these skills\n\n**CoinPaprika:**\n- Get real-time prices for any coin (`GET /tickers/btc-bitcoin`)\n- Historical OHLCV candlestick data\n- Exchange and market data\n- Search across 12,000+ coins\n- Convert between currencies\n- Look up tokens by contract address\n- CLI: `coinpaprika-cli ticker btc-bitcoin`\n\n**DexPaprika:**\n- Get on-chain token prices across 35 blockchains\n- Query liquidity pools, DEXes, and trading activity\n- Historical OHLCV for any pool\n- Batch price queries (up to 10 tokens)\n- SSE price streaming, pushed when a swap moves the price\n- Search tokens, pools, and DEXes across all chains\n- CLI: `dexpaprika-cli token ethereum 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2`\n\n## Free tiers, no key to start\n\nBoth APIs have a free tier that works without authentication:\n- **DexPaprika:** keyless at 15 requests/minute on 10,000 credits, and a free key (https://console.dexpaprika.com) raises that to 30/minute on 100,000. Both allowances roll over the last 30 days, with no monthly reset. Data is delayed up to 60 seconds on the free tiers. Dev is $30/month at 120/minute and Pro is $99/month at 500/minute, both real-time. One request costs one credit. Docs: https://docs.dexpaprika.com. Current quotas and plans: https://dexpaprika.com/api/pricing\n- **CoinPaprika:** 20,000 calls/month keyless. Paid plans start at $99/month for 400,000 calls.\n\n## Other integration options\n\nThese skills are for Claude Code agents. For other AI tools:\n\n| Integration | DexPaprika | CoinPaprika |\n|-------------|-----------|-------------|\n| MCP Server | [mcp.dexpaprika.com](https://mcp.dexpaprika.com/sse) | [mcp.coinpaprika.com](https://mcp.coinpaprika.com/sse) |\n| CLI | [dexpaprika-cli](https://github.com/coinpaprika/dexpaprika-cli) | [coinpaprika-cli](https://github.com/coinpaprika/coinpaprika-cli) |\n| Agent skills | [agents.dexpaprika.com](https://agents.dexpaprika.com) | - |\n| LLM docs | [docs.dexpaprika.com](https://docs.dexpaprika.com) | [llms-full.txt](https://docs.coinpaprika.com/llms-full.txt) |\n\n## SDKs\n\n**DexPaprika:** [Go](https://github.com/coinpaprika/dexpaprika-sdk-go) | [Python](https://github.com/coinpaprika/dexpaprika-sdk-python) | [TypeScript](https://github.com/coinpaprika/dexpaprika-sdk-ts) | [PHP](https://github.com/coinpaprika/dexpaprika-sdk-php)\n\n**CoinPaprika:** [Go](https://github.com/coinpaprika/coinpaprika-api-go-client) | [Python](https://github.com/coinpaprika/coinpaprika-api-python-client) | [Node.js](https://github.com/coinpaprika/coinpaprika-api-nodejs-client) | [PHP](https://github.com/coinpaprika/coinpaprika-api-php-client) | [Swift](https://github.com/coinpaprika/coinpaprika-api-swift-client) | [Kotlin](https://github.com/coinpaprika/coinpaprika-api-kotlin-client)\n\n## Links\n\n- [DexPaprika Docs](https://docs.dexpaprika.com)\n- [CoinPaprika Docs](https://docs.coinpaprika.com)\n- [AI Agents Showcase](https://agents.dexpaprika.com)\n- [CoinPaprika API Pricing](https://coinpaprika.com/api/pricing)\n\nIf this project saves you time, a star on GitHub helps other developers find it.\n\n## License\n\nMIT\n",
+  "readmeHtml": "<h1>CoinPaprika &amp; DexPaprika Skills for AI Agents</h1>\n<p>Ready-to-use skills that give AI agents instant access to crypto market data. Install a skill and your agent immediately knows how to query prices, pools, tokens, exchanges, and more.</p>\n<h2>Available skills</h2>\n<p>| Skill | What it does | Data source |</p>\n<p>|-------|-------------|-------------|</p>\n<p>| <strong>[coinpaprika-api](./coinpaprika-api/)</strong> | CEX market data: 12,000+ coins, 350+ exchanges, tickers, OHLCV, historical prices | <a href=\"https://api.coinpaprika.com\" target=\"_blank\" rel=\"noreferrer\">api.coinpaprika.com</a> |</p>\n<p>| <strong>[dexpaprika-api](./dexpaprika-api/)</strong> | DEX data: 35 chains, 36M+ pools, 33M+ tokens, real-time streaming | <a href=\"https://api.dexpaprika.com\" target=\"_blank\" rel=\"noreferrer\">api.dexpaprika.com</a> |</p>\n<h2>Installation</h2>\n<pre><code>\nnpx skills add coinpaprika/skills\n\n</code></pre>\n<p>&lt;img width=\"715\" height=\"379\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7dd9557d-140a-44f3-8d18-5e65b326dda8\" /&gt;</p>\n<p>After installing, just ask your agent to query crypto data. It knows the APIs, CLI tools, endpoints, and response formats automatically.</p>\n<h2>Updating</h2>\n<p>Skills do not auto-update. The copy installed into your agent is a snapshot of this repo at install time, and the APIs it documents keep evolving (endpoints get removed and return HTTP 410, response shapes change).</p>\n<p>Each <code>SKILL.md</code> carries a <code>version:</code> field in its frontmatter and a freshness check right under the title: a one-line <code>curl</code> that fetches the header of the latest copy from this repo so the agent can compare versions before relying on the skill. If the versions differ, re-run the install command to refresh your local copy:</p>\n<pre><code>\nnpx skills add coinpaprika/skills\n\n</code></pre>\n<h2>What's inside each skill</h2>\n<pre><code>\n{skill-name}/\n\n  SKILL.md              # Main instructions (loaded when skill triggers)\n\n  references/\n\n    openapi.yml         # Full API spec (loaded on demand)\n\n    cli-reference.md    # CLI commands (loaded on demand)\n\n    streaming-api.md    # SSE streaming docs (DexPaprika only)\n\n</code></pre>\n<h2>What agents can do with these skills</h2>\n<p><strong>CoinPaprika:</strong></p>\n<ul>\n<li>Get real-time prices for any coin (<code>GET /tickers/btc-bitcoin</code>)</li>\n<li>Historical OHLCV candlestick data</li>\n<li>Exchange and market data</li>\n<li>Search across 12,000+ coins</li>\n<li>Convert between currencies</li>\n<li>Look up tokens by contract address</li>\n<li>CLI: <code>coinpaprika-cli ticker btc-bitcoin</code></li>\n</ul>\n<p><strong>DexPaprika:</strong></p>\n<ul>\n<li>Get on-chain token prices across 35 blockchains</li>\n<li>Query liquidity pools, DEXes, and trading activity</li>\n<li>Historical OHLCV for any pool</li>\n<li>Batch price queries (up to 10 tokens)</li>\n<li>SSE price streaming, pushed when a swap moves the price</li>\n<li>Search tokens, pools, and DEXes across all chains</li>\n<li>CLI: <code>dexpaprika-cli token ethereum 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2</code></li>\n</ul>\n<h2>Free tiers, no key to start</h2>\n<p>Both APIs have a free tier that works without authentication:</p>\n<ul>\n<li><strong>DexPaprika:</strong> keyless at 15 requests/minute on 10,000 credits, and a free key (https://console.dexpaprika.com) raises that to 30/minute on 100,000. Both allowances roll over the last 30 days, with no monthly reset. Data is delayed up to 60 seconds on the free tiers. Dev is $30/month at 120/minute and Pro is $99/month at 500/minute, both real-time. One request costs one credit. Docs: https://docs.dexpaprika.com. Current quotas and plans: https://dexpaprika.com/api/pricing</li>\n<li><strong>CoinPaprika:</strong> 20,000 calls/month keyless. Paid plans start at $99/month for 400,000 calls.</li>\n</ul>\n<h2>Other integration options</h2>\n<p>These skills are for Claude Code agents. For other AI tools:</p>\n<p>| Integration | DexPaprika | CoinPaprika |</p>\n<p>|-------------|-----------|-------------|</p>\n<p>| MCP Server | <a href=\"https://mcp.dexpaprika.com/sse\" target=\"_blank\" rel=\"noreferrer\">mcp.dexpaprika.com</a> | <a href=\"https://mcp.coinpaprika.com/sse\" target=\"_blank\" rel=\"noreferrer\">mcp.coinpaprika.com</a> |</p>\n<p>| CLI | <a href=\"https://github.com/coinpaprika/dexpaprika-cli\" target=\"_blank\" rel=\"noreferrer\">dexpaprika-cli</a> | <a href=\"https://github.com/coinpaprika/coinpaprika-cli\" target=\"_blank\" rel=\"noreferrer\">coinpaprika-cli</a> |</p>\n<p>| Agent skills | <a href=\"https://agents.dexpaprika.com\" target=\"_blank\" rel=\"noreferrer\">agents.dexpaprika.com</a> | - |</p>\n<p>| LLM docs | <a href=\"https://docs.dexpaprika.com\" target=\"_blank\" rel=\"noreferrer\">docs.dexpaprika.com</a> | <a href=\"https://docs.coinpaprika.com/llms-full.txt\" target=\"_blank\" rel=\"noreferrer\">llms-full.txt</a> |</p>\n<h2>SDKs</h2>\n<p><strong>DexPaprika:</strong> <a href=\"https://github.com/coinpaprika/dexpaprika-sdk-go\" target=\"_blank\" rel=\"noreferrer\">Go</a> | <a href=\"https://github.com/coinpaprika/dexpaprika-sdk-python\" target=\"_blank\" rel=\"noreferrer\">Python</a> | <a href=\"https://github.com/coinpaprika/dexpaprika-sdk-ts\" target=\"_blank\" rel=\"noreferrer\">TypeScript</a> | <a href=\"https://github.com/coinpaprika/dexpaprika-sdk-php\" target=\"_blank\" rel=\"noreferrer\">PHP</a></p>\n<p><strong>CoinPaprika:</strong> <a href=\"https://github.com/coinpaprika/coinpaprika-api-go-client\" target=\"_blank\" rel=\"noreferrer\">Go</a> | <a href=\"https://github.com/coinpaprika/coinpaprika-api-python-client\" target=\"_blank\" rel=\"noreferrer\">Python</a> | <a href=\"https://github.com/coinpaprika/coinpaprika-api-nodejs-client\" target=\"_blank\" rel=\"noreferrer\">Node.js</a> | <a href=\"https://github.com/coinpaprika/coinpaprika-api-php-client\" target=\"_blank\" rel=\"noreferrer\">PHP</a> | <a href=\"https://github.com/coinpaprika/coinpaprika-api-swift-client\" target=\"_blank\" rel=\"noreferrer\">Swift</a> | <a href=\"https://github.com/coinpaprika/coinpaprika-api-kotlin-client\" target=\"_blank\" rel=\"noreferrer\">Kotlin</a></p>\n<h2>Links</h2>\n<ul>\n<li><a href=\"https://docs.dexpaprika.com\" target=\"_blank\" rel=\"noreferrer\">DexPaprika Docs</a></li>\n<li><a href=\"https://docs.coinpaprika.com\" target=\"_blank\" rel=\"noreferrer\">CoinPaprika Docs</a></li>\n<li><a href=\"https://agents.dexpaprika.com\" target=\"_blank\" rel=\"noreferrer\">AI Agents Showcase</a></li>\n<li><a href=\"https://coinpaprika.com/api/pricing\" target=\"_blank\" rel=\"noreferrer\">CoinPaprika API Pricing</a></li>\n</ul>\n<p>If this project saves you time, a star on GitHub helps other developers find it.</p>\n<h2>License</h2>\n<p>MIT</p>",
+  "skillMd": "",
+  "updatedAt": "2026-12-21T22:41:16Z",
+  "author": {
+    "login": "coinpaprika",
+    "name": "Coinpaprika",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/38780303?v=4",
+    "profileUrl": "https://github.com/coinpaprika",
+    "location": ""
+  },
+  "location": null,
+  "related": [
+    {
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 506800,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 354651,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 341843,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "dietrichgebert-ponytail",
+      "displayName": "DietrichGebert/ponytail",
+      "stars": 217789,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 166477,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 132075,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 123735,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 122751,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    }
+  ],
+  "mapLocation": {
+    "id": "virtual-sao-paulo",
+    "label": "Global Skill Market / Sao Paulo / Community Skills",
+    "lat": -23.5558,
+    "lon": -46.6396,
+    "source": "virtual_market"
+  }
+}

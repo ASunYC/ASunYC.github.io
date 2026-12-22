@@ -4,15 +4,15 @@
   "name": "ui-skills",
   "displayName": "ibelick/ui-skills",
   "description": "Opinionated, evolving constraints to guide agents when building interfaces",
-  "stars": 12467,
+  "stars": 12512,
   "category": "Community Skills",
   "source": "voltagent",
   "url": "https://github.com/ibelick/ui-skills",
   "githubRepo": "ibelick/ui-skills",
-  "readme": "# UI Skills\n\n![UI Skills](./public/UI-OG.png)\n\nSkills for Design Engineers.\n\nMore on [ui-skills.com](https://www.ui-skills.com/)\n\nIbelick’s skills live in [ibelick/skills](https://github.com/ibelick/skills).\n\n## CLI\n\nBrowse and fetch skills from your terminal.\n\n```bash\nnpx ui-skills start\nnpx ui-skills categories\nnpx ui-skills list --category motion\nnpx ui-skills get baseline-ui\n```\n\n## MCP\n\nConnect agents to the registry over Model Context Protocol.\n\n```\nhttps://www.ui-skills.com/mcp\n```\n\nTools: `list_skills`, `get_skill`\n\n## Playbook\n\nDistilled UI lessons from the best design engineering skills.\n\n[ui-skills.com/playbook](https://www.ui-skills.com/playbook)\n\n## License\n\nLicensed under the [MIT license](https://github.com/ibelick/ui-skills/blob/main/LICENSE).\n",
-  "readmeHtml": "<h1>UI Skills</h1>\n<p>![UI Skills](./public/UI-OG.png)</p>\n<p>Skills for Design Engineers.</p>\n<p>More on <a href=\"https://www.ui-skills.com/\" target=\"_blank\" rel=\"noreferrer\">ui-skills.com</a></p>\n<p>Ibelick’s skills live in <a href=\"https://github.com/ibelick/skills\" target=\"_blank\" rel=\"noreferrer\">ibelick/skills</a>.</p>\n<h2>CLI</h2>\n<p>Browse and fetch skills from your terminal.</p>\n<pre><code>\nnpx ui-skills start\n\nnpx ui-skills categories\n\nnpx ui-skills list --category motion\n\nnpx ui-skills get baseline-ui\n\n</code></pre>\n<h2>MCP</h2>\n<p>Connect agents to the registry over Model Context Protocol.</p>\n<pre><code>\nhttps://www.ui-skills.com/mcp\n\n</code></pre>\n<p>Tools: <code>list_skills</code>, <code>get_skill</code></p>\n<h2>Playbook</h2>\n<p>Distilled UI lessons from the best design engineering skills.</p>\n<p><a href=\"https://www.ui-skills.com/playbook\" target=\"_blank\" rel=\"noreferrer\">ui-skills.com/playbook</a></p>\n<h2>License</h2>\n<p>Licensed under the <a href=\"https://github.com/ibelick/ui-skills/blob/main/LICENSE\" target=\"_blank\" rel=\"noreferrer\">MIT license</a>.</p>",
+  "readme": "# UI Skills\n\n![UI Skills](./public/UI-OG.png)\n\nSkills for Design Engineers.\n\nMore on [ui-skills.com](https://www.ui-skills.com/)\n\nIbelick’s skills live in [ibelick/skills](https://github.com/ibelick/skills).\n\n## CLI\n\nBrowse and fetch skills from your terminal.\n\n```bash\nnpx ui-skills start\nnpx ui-skills categories\nnpx ui-skills list --category motion\nnpx ui-skills get baseline-ui\n```\n\n## MCP\n\nConnect agents to the registry over Model Context Protocol.\n\n```\nhttps://www.ui-skills.com/mcp\n```\n\nTools: `list_skills`, `get_skill`\n\n## Playbook\n\nDistilled UI lessons from the best design engineering skills.\n\n[ui-skills.com/playbook](https://www.ui-skills.com/playbook)\n\n## Sponsors\n\n<table>\n  <tr>\n    <td align=\"center\" width=\"104\">\n      <a href=\"https://www.context.dev/taste?utm_source=ui-skills\">\n        <img src=\"public/sponsors/context-dev-logomark.svg\" alt=\"Context.dev\" width=\"52\" height=\"36\" />\n      </a>\n    </td>\n    <td><a href=\"https://www.context.dev/taste?utm_source=ui-skills\"><strong>Context.dev</strong></a> · Give your coding agent taste. Get screenshots, logos, fonts, colors and component CSS from any site.</td>\n  </tr>\n</table>\n\n<p><sub>Want to sponsor UI Skills? See <a href=\"https://www.ui-skills.com/sponsor\">ui-skills.com/sponsor</a>.</sub></p>\n\n## License\n\nLicensed under the [MIT license](https://github.com/ibelick/ui-skills/blob/main/LICENSE).\n",
+  "readmeHtml": "<h1>UI Skills</h1>\n<p>![UI Skills](./public/UI-OG.png)</p>\n<p>Skills for Design Engineers.</p>\n<p>More on <a href=\"https://www.ui-skills.com/\" target=\"_blank\" rel=\"noreferrer\">ui-skills.com</a></p>\n<p>Ibelick’s skills live in <a href=\"https://github.com/ibelick/skills\" target=\"_blank\" rel=\"noreferrer\">ibelick/skills</a>.</p>\n<h2>CLI</h2>\n<p>Browse and fetch skills from your terminal.</p>\n<pre><code>\nnpx ui-skills start\n\nnpx ui-skills categories\n\nnpx ui-skills list --category motion\n\nnpx ui-skills get baseline-ui\n\n</code></pre>\n<h2>MCP</h2>\n<p>Connect agents to the registry over Model Context Protocol.</p>\n<pre><code>\nhttps://www.ui-skills.com/mcp\n\n</code></pre>\n<p>Tools: <code>list_skills</code>, <code>get_skill</code></p>\n<h2>Playbook</h2>\n<p>Distilled UI lessons from the best design engineering skills.</p>\n<p><a href=\"https://www.ui-skills.com/playbook\" target=\"_blank\" rel=\"noreferrer\">ui-skills.com/playbook</a></p>\n<h2>Sponsors</h2>\n<p>&lt;table&gt;</p>\n<p>  &lt;tr&gt;</p>\n<p>    &lt;td align=\"center\" width=\"104\"&gt;</p>\n<p>      &lt;a href=\"https://www.context.dev/taste?utm_source=ui-skills\"&gt;</p>\n<p>        &lt;img src=\"public/sponsors/context-dev-logomark.svg\" alt=\"Context.dev\" width=\"52\" height=\"36\" /&gt;</p>\n<p>      &lt;/a&gt;</p>\n<p>    &lt;/td&gt;</p>\n<p>    &lt;td&gt;&lt;a href=\"https://www.context.dev/taste?utm_source=ui-skills\"&gt;&lt;strong&gt;Context.dev&lt;/strong&gt;&lt;/a&gt; · Give your coding agent taste. Get screenshots, logos, fonts, colors and component CSS from any site.&lt;/td&gt;</p>\n<p>  &lt;/tr&gt;</p>\n<p>&lt;/table&gt;</p>\n<p>&lt;p&gt;&lt;sub&gt;Want to sponsor UI Skills? See &lt;a href=\"https://www.ui-skills.com/sponsor\"&gt;ui-skills.com/sponsor&lt;/a&gt;.&lt;/sub&gt;&lt;/p&gt;</p>\n<h2>License</h2>\n<p>Licensed under the <a href=\"https://github.com/ibelick/ui-skills/blob/main/LICENSE\" target=\"_blank\" rel=\"noreferrer\">MIT license</a>.</p>",
   "skillMd": "",
-  "updatedAt": "2026-12-19T09:52:08Z",
+  "updatedAt": "2026-12-21T20:35:43Z",
   "author": {
     "login": "ibelick",
     "name": "Julien Thibeaut",
@@ -25,56 +25,56 @@
     {
       "slug": "morluto-rea",
       "displayName": "morluto/rea",
-      "stars": 505587,
+      "stars": 506800,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "mattpocock-skills",
       "displayName": "mattpocock/skills",
-      "stars": 353772,
+      "stars": 354651,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "obra-brainstorming",
       "displayName": "obra/brainstorming",
-      "stars": 341289,
+      "stars": 341843,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "dietrichgebert-ponytail",
       "displayName": "DietrichGebert/ponytail",
-      "stars": 217151,
+      "stars": 217789,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
       "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 166032,
+      "stars": 166477,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "leonxlnx-taste-skill",
       "displayName": "Leonxlnx/taste-skill",
-      "stars": 131653,
+      "stars": 132075,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "thedotmack-claude-mem",
       "displayName": "thedotmack/claude-mem",
-      "stars": 123590,
+      "stars": 123735,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "panniantong-agent-reach",
       "displayName": "Panniantong/Agent-Reach",
-      "stars": 122468,
+      "stars": 122751,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     }

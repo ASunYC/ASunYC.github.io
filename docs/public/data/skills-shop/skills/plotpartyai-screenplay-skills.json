@@ -1,0 +1,89 @@
+{
+  "id": "skill:plotpartyai-screenplay-skills",
+  "slug": "plotpartyai-screenplay-skills",
+  "name": "screenplay-skills",
+  "displayName": "PlotPartyAI/screenplay-skills",
+  "description": "AI microdrama script writing and shot breakdown skills",
+  "stars": 2,
+  "category": "Community Skills",
+  "source": "voltagent",
+  "url": "https://github.com/PlotPartyAI/screenplay-skills",
+  "githubRepo": "PlotPartyAI/screenplay-skills",
+  "readme": "# Screenplay Skills — AI Script Writing & Script Breakdown for AI Video\n\n**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)\n\nTwo open-source [Agent Skills](https://agentskills.io) that turn an idea into a shootable script, then break that script down into characters, locations, a shot list and a ready-to-paste prompt for every shot. Built for vertical **microdramas (短剧)**, short films, ads and multi-episode series made with AI video models like Seedance, Kling, Veo, Sora and MiniMax Hailuo.\n\nMade by [Plot Party](https://plotparty.ai), the all-in-one AI microdrama studio. These are the same writing and breakdown rules Plot Party uses to go from a one-line story idea to consistent multi-shot episodes.\n\n[![Plot Party — The All-in-One AI Microdrama Studio](assets/plotparty-home.png)](https://plotparty.ai)\n\n| Skill | What it does | Input → Output |\n|---|---|---|\n| [`script-writer`](skills/script-writer/SKILL.md) | Writes screenplays and microdrama series | idea / synopsis / novel chapter → logline, cast, locations, episode outline, full episode scripts |\n| [`script-breakdown`](skills/script-breakdown/SKILL.md) | Breaks a script down for production (拆剧本) | script / story → asset bible, scene list, shot list, per-shot image & video prompts, JSON/CSV |\n\n```\n idea ──▶ script-writer ──▶ screenplay ──▶ script-breakdown ──▶ shot list + prompts ──▶ AI video (Plot Party)\n```\n\n## Install\n\nThe skills are plain Markdown (`SKILL.md`) and work in any agent that supports Agent Skills.\n\n**Claude Code**\n\n```bash\n/plugin marketplace add PlotPartyAI/screenplay-skills\n/plugin install screenplay-skills@plotparty\n```\n\n**Any agent (Claude Code, Cursor, Codex, Gemini CLI, OpenCode…) via the skills CLI**\n\n```bash\nnpx skills add PlotPartyAI/screenplay-skills\n```\n\n**Manual**\n\n```bash\ngit clone https://github.com/PlotPartyAI/screenplay-skills.git\ncp -r screenplay-skills/skills/* ~/.claude/skills/        # Claude Code\n# Cursor: .cursor/skills/   ·   Codex: ~/.codex/skills/\n```\n\n**Claude.ai / Claude Desktop:** zip a skill folder (for example `skills/script-writer`) and upload it in *Settings → Capabilities → Skills*.\n\n## Usage\n\nJust describe what you want. The agent loads the right skill on its own.\n\n### Write a script\n\n```text\nWrite a 10-episode vertical microdrama about an intern who is secretly the chairman's heir. 1 minute per episode.\n```\n\n```text\n把这段小说改编成 20 集短剧，每集 1 分钟，先给我人物小传和分集大纲。\n```\n\n```text\nContinue with Episode 4. Make the ending a bigger cliffhanger.\n```\n\nYou get a series bible (logline, cast with stable visual anchors, locations, episode outline) and episodes in clean screenplay format. See [examples/01-script.md](examples/01-script.md).\n\n### Break down a script\n\n```text\nBreak down EP01 into a shot list for Seedance, 9:16, anime style.\n```\n\n```text\n帮我拆一下这个剧本：人物、场景、道具，再出分镜表和每个镜头的视频提示词。\n```\n\n```text\nExport the shot list as JSON.\n```\n\nYou get an asset bible (characters `C1…`, locations `L1…`, props `P1…`), a scene list, a numbered shot list (size, angle, camera move, action, verbatim dialogue, duration, continuity) and a full prompt per shot. See [examples/02-breakdown.md](examples/02-breakdown.md).\n\n## Turn the shot list into video with Plot Party\n\nThe breakdown is designed to be generated as video. On [Plot Party](https://plotparty.ai) you can paste the script or a story idea and get:\n\n- **Consistent characters** across every shot and episode (@Reference lock)\n- **9-grid storyboards** that keep composition and blocking consistent\n- **Multi-shot video** with Seedance 2.5, Kling, Veo, Sora, MiniMax Hailuo and more in one place\n- **One-click dubbing** in 40 languages\n\n[![Plot Party AI Microdrama Studio](assets/plotparty-microdrama-studio.png)](https://plotparty.ai/ai-microdrama)\n\n[![Plot Party AI Story Video Generator](assets/plotparty-story-generator.png)](https://plotparty.ai/ai-story-generator)\n\n### Use the skills with the Plot Party MCP server\n\nConnect the [Plot Party MCP server](https://plotparty.ai/guide/mcp) to your agent and the skills can go one step further: generate character reference sheets from the cast's visual anchors, draw a 9-grid storyboard for a scene, and render each shot as video. The agent always shows the credit cost and asks before it generates anything.\n\n**Claude Code**: this repo ships a [`.mcp.json`](.mcp.json), so opening it in Claude Code offers to connect Plot Party automatically. Or add it yourself:\n\n```bash\nclaude mcp add --transport http plotparty https://plotparty.ai/mcp\n```\n\n**ChatGPT & Google Gemini Web (No Code, 30 Seconds)**\n\n- **ChatGPT**: Open *Settings → Apps & Connectors → Add Custom Connector*, paste `https://plotparty.ai/mcp`, and sign in with Plot Party (OAuth 2.1).\n- **Google Gemini**: Open `gemini.google.com` → *Settings → Connected Apps → Add Custom Connector*, paste `https://plotparty.ai/mcp`, and authorize via OAuth 2.1.\n\nSetup guides for Claude, Cursor, Codex and other MCP clients: [plotparty.ai/guide/mcp](https://plotparty.ai/guide/mcp).\n\n## Repository layout\n\n```\nscreenplay-skills/\n├── skills/\n│   ├── script-writer/\n│   │   ├── SKILL.md\n│   │   └── references/   microdrama-rules.md · screenplay-format.md · output-template.md\n│   └── script-breakdown/\n│       ├── SKILL.md\n│       └── references/   breakdown-format.md\n├── examples/             01-script.md · 02-breakdown.md\n├── .claude-plugin/       plugin.json · marketplace.json\n├── .mcp.json             Plot Party MCP server config\n└── assets/               screenshots\n```\n\n## FAQ\n\n**What is a script breakdown?**\nA script breakdown lists everything a production needs from a screenplay: characters, locations, props, wardrobe and a shot-by-shot plan. For AI video it also includes a prompt for every shot, with each character described the same way every time so faces and outfits stay consistent.\n\n**What is a microdrama?**\nA microdrama (短剧 / 微短剧, vertical drama) is a series of 1–3 minute vertical (9:16) episodes made for phones, popularised by apps like ReelShort and DramaBox. Each episode opens with a hook and ends on a cliffhanger.\n\n**Which AI video models do the prompts work with?**\nThe prompts are model-agnostic: shot size, camera move, character anchor, location, dialogue, style. They work with Seedance, Kling, Veo, Sora, MiniMax Hailuo, Wan, Runway and others, and with [Plot Party](https://plotparty.ai), which runs many of them in one studio.\n\n**Can I write in Chinese, Japanese or Korean?**\nYes. Scripts are written in the language you ask in; dialogue in the breakdown stays in the script's language, and prompts default to English (most video models follow English best). Ask for another prompt language if you prefer.\n\n**Do the skills need Plot Party?**\nNo. They are free, MIT-licensed and work offline in any agent. Plot Party is optional, for when you want to turn the result into video.\n\n## License\n\n[MIT](LICENSE) © [Plot Party](https://plotparty.ai)\n",
+  "readmeHtml": "<h1>Screenplay Skills — AI Script Writing &amp; Script Breakdown for AI Video</h1>\n<p><strong>English</strong> · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</p>\n<p>Two open-source <a href=\"https://agentskills.io\" target=\"_blank\" rel=\"noreferrer\">Agent Skills</a> that turn an idea into a shootable script, then break that script down into characters, locations, a shot list and a ready-to-paste prompt for every shot. Built for vertical <strong>microdramas (短剧)</strong>, short films, ads and multi-episode series made with AI video models like Seedance, Kling, Veo, Sora and MiniMax Hailuo.</p>\n<p>Made by <a href=\"https://plotparty.ai\" target=\"_blank\" rel=\"noreferrer\">Plot Party</a>, the all-in-one AI microdrama studio. These are the same writing and breakdown rules Plot Party uses to go from a one-line story idea to consistent multi-shot episodes.</p>\n<p>[![Plot Party — The All-in-One AI Microdrama Studio](assets/plotparty-home.png)](https://plotparty.ai)</p>\n<p>| Skill | What it does | Input → Output |</p>\n<p>|---|---|---|</p>\n<p>| [<code>script-writer</code>](skills/script-writer/SKILL.md) | Writes screenplays and microdrama series | idea / synopsis / novel chapter → logline, cast, locations, episode outline, full episode scripts |</p>\n<p>| [<code>script-breakdown</code>](skills/script-breakdown/SKILL.md) | Breaks a script down for production (拆剧本) | script / story → asset bible, scene list, shot list, per-shot image &amp; video prompts, JSON/CSV |</p>\n<pre><code>\n idea ──▶ script-writer ──▶ screenplay ──▶ script-breakdown ──▶ shot list + prompts ──▶ AI video (Plot Party)\n\n</code></pre>\n<h2>Install</h2>\n<p>The skills are plain Markdown (<code>SKILL.md</code>) and work in any agent that supports Agent Skills.</p>\n<p><strong>Claude Code</strong></p>\n<pre><code>\n/plugin marketplace add PlotPartyAI/screenplay-skills\n\n/plugin install screenplay-skills@plotparty\n\n</code></pre>\n<p><strong>Any agent (Claude Code, Cursor, Codex, Gemini CLI, OpenCode…) via the skills CLI</strong></p>\n<pre><code>\nnpx skills add PlotPartyAI/screenplay-skills\n\n</code></pre>\n<p><strong>Manual</strong></p>\n<pre><code>\ngit clone https://github.com/PlotPartyAI/screenplay-skills.git\n\ncp -r screenplay-skills/skills/* ~/.claude/skills/        # Claude Code\n\n# Cursor: .cursor/skills/   ·   Codex: ~/.codex/skills/\n\n</code></pre>\n<p><strong>Claude.ai / Claude Desktop:</strong> zip a skill folder (for example <code>skills/script-writer</code>) and upload it in *Settings → Capabilities → Skills*.</p>\n<h2>Usage</h2>\n<p>Just describe what you want. The agent loads the right skill on its own.</p>\n<h3>Write a script</h3>\n<pre><code>\nWrite a 10-episode vertical microdrama about an intern who is secretly the chairman's heir. 1 minute per episode.\n\n</code></pre>\n<pre><code>\n把这段小说改编成 20 集短剧，每集 1 分钟，先给我人物小传和分集大纲。\n\n</code></pre>\n<pre><code>\nContinue with Episode 4. Make the ending a bigger cliffhanger.\n\n</code></pre>\n<p>You get a series bible (logline, cast with stable visual anchors, locations, episode outline) and episodes in clean screenplay format. See [examples/01-script.md](examples/01-script.md).</p>\n<h3>Break down a script</h3>\n<pre><code>\nBreak down EP01 into a shot list for Seedance, 9:16, anime style.\n\n</code></pre>\n<pre><code>\n帮我拆一下这个剧本：人物、场景、道具，再出分镜表和每个镜头的视频提示词。\n\n</code></pre>\n<pre><code>\nExport the shot list as JSON.\n\n</code></pre>\n<p>You get an asset bible (characters <code>C1…</code>, locations <code>L1…</code>, props <code>P1…</code>), a scene list, a numbered shot list (size, angle, camera move, action, verbatim dialogue, duration, continuity) and a full prompt per shot. See [examples/02-breakdown.md](examples/02-breakdown.md).</p>\n<h2>Turn the shot list into video with Plot Party</h2>\n<p>The breakdown is designed to be generated as video. On <a href=\"https://plotparty.ai\" target=\"_blank\" rel=\"noreferrer\">Plot Party</a> you can paste the script or a story idea and get:</p>\n<ul>\n<li><strong>Consistent characters</strong> across every shot and episode (@Reference lock)</li>\n<li><strong>9-grid storyboards</strong> that keep composition and blocking consistent</li>\n<li><strong>Multi-shot video</strong> with Seedance 2.5, Kling, Veo, Sora, MiniMax Hailuo and more in one place</li>\n<li><strong>One-click dubbing</strong> in 40 languages</li>\n</ul>\n<p>[![Plot Party AI Microdrama Studio](assets/plotparty-microdrama-studio.png)](https://plotparty.ai/ai-microdrama)</p>\n<p>[![Plot Party AI Story Video Generator](assets/plotparty-story-generator.png)](https://plotparty.ai/ai-story-generator)</p>\n<h3>Use the skills with the Plot Party MCP server</h3>\n<p>Connect the <a href=\"https://plotparty.ai/guide/mcp\" target=\"_blank\" rel=\"noreferrer\">Plot Party MCP server</a> to your agent and the skills can go one step further: generate character reference sheets from the cast's visual anchors, draw a 9-grid storyboard for a scene, and render each shot as video. The agent always shows the credit cost and asks before it generates anything.</p>\n<p><strong>Claude Code</strong>: this repo ships a [<code>.mcp.json</code>](.mcp.json), so opening it in Claude Code offers to connect Plot Party automatically. Or add it yourself:</p>\n<pre><code>\nclaude mcp add --transport http plotparty https://plotparty.ai/mcp\n\n</code></pre>\n<p><strong>ChatGPT &amp; Google Gemini Web (No Code, 30 Seconds)</strong></p>\n<ul>\n<li><strong>ChatGPT</strong>: Open *Settings → Apps &amp; Connectors → Add Custom Connector*, paste <code>https://plotparty.ai/mcp</code>, and sign in with Plot Party (OAuth 2.1).</li>\n<li><strong>Google Gemini</strong>: Open <code>gemini.google.com</code> → *Settings → Connected Apps → Add Custom Connector*, paste <code>https://plotparty.ai/mcp</code>, and authorize via OAuth 2.1.</li>\n</ul>\n<p>Setup guides for Claude, Cursor, Codex and other MCP clients: <a href=\"https://plotparty.ai/guide/mcp\" target=\"_blank\" rel=\"noreferrer\">plotparty.ai/guide/mcp</a>.</p>\n<h2>Repository layout</h2>\n<pre><code>\nscreenplay-skills/\n\n├── skills/\n\n│   ├── script-writer/\n\n│   │   ├── SKILL.md\n\n│   │   └── references/   microdrama-rules.md · screenplay-format.md · output-template.md\n\n│   └── script-breakdown/\n\n│       ├── SKILL.md\n\n│       └── references/   breakdown-format.md\n\n├── examples/             01-script.md · 02-breakdown.md\n\n├── .claude-plugin/       plugin.json · marketplace.json\n\n├── .mcp.json             Plot Party MCP server config\n\n└── assets/               screenshots\n\n</code></pre>\n<h2>FAQ</h2>\n<p><strong>What is a script breakdown?</strong></p>\n<p>A script breakdown lists everything a production needs from a screenplay: characters, locations, props, wardrobe and a shot-by-shot plan. For AI video it also includes a prompt for every shot, with each character described the same way every time so faces and outfits stay consistent.</p>\n<p><strong>What is a microdrama?</strong></p>\n<p>A microdrama (短剧 / 微短剧, vertical drama) is a series of 1–3 minute vertical (9:16) episodes made for phones, popularised by apps like ReelShort and DramaBox. Each episode opens with a hook and ends on a cliffhanger.</p>\n<p><strong>Which AI video models do the prompts work with?</strong></p>\n<p>The prompts are model-agnostic: shot size, camera move, character anchor, location, dialogue, style. They work with Seedance, Kling, Veo, Sora, MiniMax Hailuo, Wan, Runway and others, and with <a href=\"https://plotparty.ai\" target=\"_blank\" rel=\"noreferrer\">Plot Party</a>, which runs many of them in one studio.</p>\n<p><strong>Can I write in Chinese, Japanese or Korean?</strong></p>\n<p>Yes. Scripts are written in the language you ask in; dialogue in the breakdown stays in the script's language, and prompts default to English (most video models follow English best). Ask for another prompt language if you prefer.</p>\n<p><strong>Do the skills need Plot Party?</strong></p>\n<p>No. They are free, MIT-licensed and work offline in any agent. Plot Party is optional, for when you want to turn the result into video.</p>\n<h2>License</h2>\n<p>[MIT](LICENSE) © <a href=\"https://plotparty.ai\" target=\"_blank\" rel=\"noreferrer\">Plot Party</a></p>",
+  "skillMd": "",
+  "updatedAt": "2026-12-18T04:59:03Z",
+  "author": {
+    "login": "PlotPartyAI",
+    "name": "PlotPartyAI",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/370180944?v=4",
+    "profileUrl": "https://github.com/PlotPartyAI",
+    "location": ""
+  },
+  "location": null,
+  "related": [
+    {
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 506800,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 354651,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 341843,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "dietrichgebert-ponytail",
+      "displayName": "DietrichGebert/ponytail",
+      "stars": 217789,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 166477,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 132075,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 123735,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 122751,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    }
+  ],
+  "mapLocation": {
+    "id": "virtual-singapore",
+    "label": "Global Skill Market / Singapore / Community Skills",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "source": "virtual_market"
+  }
+}

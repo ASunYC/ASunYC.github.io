@@ -1,0 +1,89 @@
+{
+  "id": "skill:raphaelai-openlab-og-social-card-audit",
+  "slug": "raphaelai-openlab-og-social-card-audit",
+  "name": "og-social-card-audit",
+  "displayName": "RaphaelAI-OpenLab/og-social-card-audit",
+  "description": "Audit OpenGraph and Twitter cards, favicons and LCP images offline",
+  "stars": 0,
+  "category": "Community Skills",
+  "source": "voltagent",
+  "url": "https://github.com/RaphaelAI-OpenLab/raphael-agent-skills/tree/main/skills/og-social-card-audit",
+  "githubRepo": "RaphaelAI-OpenLab/raphael-agent-skills",
+  "readme": "<div align=\"center\">\n\n<a href=\"https://raphael.app\">\n  <img src=\"./.claude-plugin/icon.png\" alt=\"Raphael AI Logo\" width=\"72\" height=\"72\" />\n</a>\n\n<h1>Raphael AI — Official Agent Skills &amp; Visual Asset Auditors</h1>\n\n<p>\n  <strong>Offline web visual asset auditors (OpenGraph cards, favicon matrices, LCP image budgets) &amp; deterministic visual/video prompt engineering skills for coding agents.</strong><br/>\n  Official MIT-licensed Claude Code Plugin &amp; Agent Skills suite maintained by <a href=\"https://raphael.app\"><strong>Raphael AI (raphael.app)</strong></a>.\n</p>\n\n<p>\n  <a href=\"https://raphael.app\"><img src=\"https://img.shields.io/badge/Website-raphael.app-141112?style=for-the-badge\" alt=\"Website\" /></a>\n  <a href=\"https://raphael.app/llms.txt\"><img src=\"https://img.shields.io/badge/llms.txt-AI_Ready-A8423F?style=for-the-badge\" alt=\"llms.txt\" /></a>\n  <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-141112?style=for-the-badge\" alt=\"MIT License\" /></a>\n</p>\n\n</div>\n\n---\n\n## Included Skills &amp; Offline Auditors\n\n1. **`og-social-card-audit`** — Zero-dependency Node.js static scanner (`audit-visual-assets.js`) that inspects PNG/JPEG binary headers and route metadata offline to catch relative `og:image` URLs, non-`1200x630` social cards, incomplete `favicon` / `apple-touch-icon` / `512x512` icon matrices, and `>500 KB` hero images risking LCP regressions.\n2. **`product-visual-prompting`** — Deterministic, HEX-locked prompt architecture for SaaS hero illustrations, `1200x630` OpenGraph cards, `2.35:1` editorial banners, and GitHub `README` headers with `1:1` center-crop safe zones.\n3. **`video-storyboard-prompting`** — Multi-shot storyboard decomposition, camera-trajectory rules, and synced audio/foley cues for 10–30s product launch trailers (Veo, Kling, MAGI-2).\n\n## Quick Install\n\n```bash\n# 1. Universal Agent Skills CLI (Claude Code, Codex, Cursor, Gemini CLI, OpenCode)\nnpx skills add RaphaelAI-OpenLab/raphael-agent-skills\n\n# 2. Claude Code Plugin Marketplace\n/plugin marketplace add RaphaelAI-OpenLab/raphael-agent-skills\n/plugin install raphael-visual-skills@raphael\n\n# 3. Run the standalone zero-dependency visual asset auditor directly\nnode skills/og-social-card-audit/scripts/audit-visual-assets.js .\n```\n\n## Privacy &amp; Security\n\n- **100% Local &amp; Read-Only**: The bundled `audit-visual-assets.js` script runs locally using only Node.js built-ins (`node:fs`, `node:path`) with zero npm dependencies and zero outbound network calls.\n- Privacy Policy: [https://raphael.app/privacy](https://raphael.app/privacy)\n- Official Website: [https://raphael.app](https://raphael.app)\n\n## License\n\n[MIT](./LICENSE) © RAPHAEL AI PTE. LTD.\n",
+  "readmeHtml": "<p>&lt;div align=\"center\"&gt;</p>\n<p>&lt;a href=\"https://raphael.app\"&gt;</p>\n<p>  &lt;img src=\"./.claude-plugin/icon.png\" alt=\"Raphael AI Logo\" width=\"72\" height=\"72\" /&gt;</p>\n<p>&lt;/a&gt;</p>\n<p>&lt;h1&gt;Raphael AI — Official Agent Skills &amp;amp; Visual Asset Auditors&lt;/h1&gt;</p>\n<p>&lt;p&gt;</p>\n<p>  &lt;strong&gt;Offline web visual asset auditors (OpenGraph cards, favicon matrices, LCP image budgets) &amp;amp; deterministic visual/video prompt engineering skills for coding agents.&lt;/strong&gt;&lt;br/&gt;</p>\n<p>  Official MIT-licensed Claude Code Plugin &amp;amp; Agent Skills suite maintained by &lt;a href=\"https://raphael.app\"&gt;&lt;strong&gt;Raphael AI (raphael.app)&lt;/strong&gt;&lt;/a&gt;.</p>\n<p>&lt;/p&gt;</p>\n<p>&lt;p&gt;</p>\n<p>  &lt;a href=\"https://raphael.app\"&gt;&lt;img src=\"https://img.shields.io/badge/Website-raphael.app-141112?style=for-the-badge\" alt=\"Website\" /&gt;&lt;/a&gt;</p>\n<p>  &lt;a href=\"https://raphael.app/llms.txt\"&gt;&lt;img src=\"https://img.shields.io/badge/llms.txt-AI_Ready-A8423F?style=for-the-badge\" alt=\"llms.txt\" /&gt;&lt;/a&gt;</p>\n<p>  &lt;a href=\"./LICENSE\"&gt;&lt;img src=\"https://img.shields.io/badge/License-MIT-141112?style=for-the-badge\" alt=\"MIT License\" /&gt;&lt;/a&gt;</p>\n<p>&lt;/p&gt;</p>\n<p>&lt;/div&gt;</p>\n<p>---</p>\n<h2>Included Skills &amp;amp; Offline Auditors</h2>\n<p>1. <strong><code>og-social-card-audit</code></strong> — Zero-dependency Node.js static scanner (<code>audit-visual-assets.js</code>) that inspects PNG/JPEG binary headers and route metadata offline to catch relative <code>og:image</code> URLs, non-<code>1200x630</code> social cards, incomplete <code>favicon</code> / <code>apple-touch-icon</code> / <code>512x512</code> icon matrices, and <code>&gt;500 KB</code> hero images risking LCP regressions.</p>\n<p>2. <strong><code>product-visual-prompting</code></strong> — Deterministic, HEX-locked prompt architecture for SaaS hero illustrations, <code>1200x630</code> OpenGraph cards, <code>2.35:1</code> editorial banners, and GitHub <code>README</code> headers with <code>1:1</code> center-crop safe zones.</p>\n<p>3. <strong><code>video-storyboard-prompting</code></strong> — Multi-shot storyboard decomposition, camera-trajectory rules, and synced audio/foley cues for 10–30s product launch trailers (Veo, Kling, MAGI-2).</p>\n<h2>Quick Install</h2>\n<pre><code>\n# 1. Universal Agent Skills CLI (Claude Code, Codex, Cursor, Gemini CLI, OpenCode)\n\nnpx skills add RaphaelAI-OpenLab/raphael-agent-skills\n\n\n\n# 2. Claude Code Plugin Marketplace\n\n/plugin marketplace add RaphaelAI-OpenLab/raphael-agent-skills\n\n/plugin install raphael-visual-skills@raphael\n\n\n\n# 3. Run the standalone zero-dependency visual asset auditor directly\n\nnode skills/og-social-card-audit/scripts/audit-visual-assets.js .\n\n</code></pre>\n<h2>Privacy &amp;amp; Security</h2>\n<ul>\n<li><strong>100% Local &amp;amp; Read-Only</strong>: The bundled <code>audit-visual-assets.js</code> script runs locally using only Node.js built-ins (<code>node:fs</code>, <code>node:path</code>) with zero npm dependencies and zero outbound network calls.</li>\n<li>Privacy Policy: <a href=\"https://raphael.app/privacy\" target=\"_blank\" rel=\"noreferrer\">https://raphael.app/privacy</a></li>\n<li>Official Website: <a href=\"https://raphael.app\" target=\"_blank\" rel=\"noreferrer\">https://raphael.app</a></li>\n</ul>\n<h2>License</h2>\n<p>[MIT](./LICENSE) © RAPHAEL AI PTE. LTD.</p>",
+  "skillMd": "---\nname: og-social-card-audit\ndescription: \"Audit a web repository's OpenGraph/Twitter social preview cards, favicon/PWA icon matrix (180x180, 192x192, 512x512), relative og:image bugs, and oversized (>500KB) LCP images offline using a zero-dependency Node.js scanner.\"\nlicense: MIT\n---\n\n# OpenGraph, Icon Matrix & Visual Asset Audit\n\nDetect broken social preview cards, incomplete icon matrices, and oversized hero images in any Next.js, Astro, Vite, SvelteKit, or static HTML repository completely offline.\n\n## When to Use\n\n- Before launching a web product, blog post, or landing page on X, Product Hunt, Hacker News, or WeChat.\n- When diagnosing blank social preview cards caused by relative `og:image` paths or non-standard aspect ratios.\n- When auditing `public/` assets for missing `512x512` PWA/plugin listing icons or `>500 KB` uncompressed hero images hurting Largest Contentful Paint (LCP).\n\n## Workflow\n\n### 1. Run the zero-dependency static auditor\n\nRun the bundled read-only Node.js script [scripts/audit-visual-assets.js](scripts/audit-visual-assets.js) (Node.js 18+; zero external dependencies, zero network calls).\n\n`<skill-dir>` is the directory containing this `SKILL.md` (shown on the **\"Base directory for this skill\"** line when loaded from an installed Copilot CLI or Agent Skills plugin). Pass the target repository path (`.` when your shell is at the user's repository root) as the argument — do **not** invoke a bare relative `scripts/audit-visual-assets.js` path inside the target repository:\n\n```bash\nnode \"<skill-dir>/scripts/audit-visual-assets.js\" .\n```\n\nPass `--json` when integrating findings into an automated checklist:\n\n```bash\nnode \"<skill-dir>/scripts/audit-visual-assets.js\" . --json\n```\n\n### 2. Remediate high-priority visual bugs\n\n1. **`RELATIVE_OG_IMAGE_URL`**: Social crawlers (`Twitterbot`, `Slackbot`, `facebookexternalhit`) frequently fail to resolve relative paths like `/og-image.png` unless `metadataBase` is explicitly configured. Always emit a full `https://...` canonical asset URL.\n2. **`OG_DIMENSIONS_NON_STANDARD` / `MISSING_OG_IMAGE`**: Standardize primary OpenGraph banners at `1200x630` (`1.91:1`) with all headline copy and brand marks centered inside the middle `630x630` (`1:1`) safe zone so square chat thumbnails never clip text.\n3. **`INCOMPLETE_ICON_MATRIX`**: Ship at least `favicon.ico` (`32x32`), `apple-touch-icon.png` (`180x180`), `icon-192.png`, and `icon-512.png` (`512x512` square PNG under 2 MB).\n4. **`OVERSIZED_IMAGE_LCP_RISK`**: Convert uncompressed PNG hero illustrations to modern WebP/AVIF or optimized JPEG under `250 KB`, and declare explicit `width` and `height` attributes to prevent Cumulative Layout Shift (CLS).\n\n### 3. Generate missing visual assets\n\nWhen the repository lacks an `og-image.png` or hero graphic, switch to the `product-visual-prompting` skill to craft a HEX-locked, safe-zone-compliant visual brief that can be generated free without sign-up on [Raphael AI](https://raphael.app).\n",
+  "updatedAt": "2026-12-16T01:26:01Z",
+  "author": {
+    "login": "RaphaelAI-OpenLab",
+    "name": "RaphaelAI OpenLab",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/352832609?v=4",
+    "profileUrl": "https://github.com/RaphaelAI-OpenLab",
+    "location": ""
+  },
+  "location": null,
+  "related": [
+    {
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 506800,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 354651,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 341843,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "dietrichgebert-ponytail",
+      "displayName": "DietrichGebert/ponytail",
+      "stars": 217789,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 166477,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 132075,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "thedotmack-claude-mem",
+      "displayName": "thedotmack/claude-mem",
+      "stars": 123735,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 122751,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    }
+  ],
+  "mapLocation": {
+    "id": "virtual-singapore",
+    "label": "Global Skill Market / Singapore / Community Skills",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "source": "virtual_market"
+  }
+}

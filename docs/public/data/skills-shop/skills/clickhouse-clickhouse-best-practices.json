@@ -12,7 +12,7 @@
   "readme": "# clickhouse/clickhouse-best-practices\n\nBest practices for working with ClickHouse",
   "readmeHtml": "<h1>clickhouse/clickhouse-best-practices</h1>\n<p>Best practices for working with ClickHouse</p>",
   "skillMd": "",
-  "updatedAt": "2026-12-20T22:35:28.677Z",
+  "updatedAt": "2026-12-22T01:37:12.428Z",
   "author": {
     "login": "ClickHouse",
     "name": "ClickHouse",
@@ -28,6 +28,13 @@
     "source": "github_profile"
   },
   "related": [
+    {
+      "slug": "clickhouse-loom-memory",
+      "displayName": "clickhouse/loom-memory",
+      "stars": 348,
+      "relation": "source_overlap",
+      "evidence": "author:ClickHouse"
+    },
     {
       "slug": "clickhouse-chdb-datastore",
       "displayName": "clickhouse/chdb-datastore",
@@ -73,14 +80,7 @@
     {
       "slug": "cloudflare-security-audit-skill",
       "displayName": "cloudflare/security-audit-skill",
-      "stars": 89193,
-      "relation": "shared_tag",
-      "evidence": "Official Skills by"
-    },
-    {
-      "slug": "vercel-labs-composition-patterns",
-      "displayName": "vercel-labs/composition-patterns",
-      "stars": 36163,
+      "stars": 89428,
       "relation": "shared_tag",
       "evidence": "Official Skills by"
     }
