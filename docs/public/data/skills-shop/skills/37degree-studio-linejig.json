@@ -1,0 +1,89 @@
+{
+  "id": "skill:37degree-studio-linejig",
+  "slug": "37degree-studio-linejig",
+  "name": "linejig",
+  "displayName": "37degree-studio/linejig",
+  "description": "Draws interactive 3D line illustrations in three.js: one object, one part that answers the pointer",
+  "stars": 27,
+  "category": "Skills by Binance",
+  "source": "heilcheng",
+  "url": "https://github.com/37degree-studio/linejig",
+  "githubRepo": "37degree-studio/linejig",
+  "readme": "# Linejig\n\n[![Three Linejig figures, a compass, a camera and a gift box, each with one part moving in orange](https://linejig.com/og/home.gif)](https://linejig.com/library)\n\n**An open-source Claude Code and Codex skill for interactive 3D line illustrations.**\n\n```sh\nnpx skills add 37degree-studio/linejig\n```\n\n**[See all 188 figures live](https://linejig.com/library)**\n\nAsk your coding agent for an illustration for an empty state, a 404 page, an onboarding step, a feature section or a\nlanding-page hero, and it draws one object in three.js with a part that answers hover and click. Visitors can drag to\nturn it.\n\n- **One illustration style across your whole site.** Every figure uses the same isometric view and the same fine line,\n  so the tenth illustration matches the first.\n- **Real 3D, not a flat SVG.** Each figure is a small three.js object, drawn as line art.\n- **Your brand colour.** Five styles: Line art, Brand (the hero part in your colour), Dots, Readout and Pencil.\n- **A lighter alternative to Spline** for small interactive objects on a landing page: no editor and no scene export.\n  Your agent writes the code.\n- **A ready library** of empty-state, 404, loader, onboarding and pricing illustrations at https://linejig.com/library.\n\n## What it draws\n\nDraws interactive 3D line illustrations in three.js. One object is built from a few rounded solids and drawn in an isometric view (2:1 axonometric) with one fine line width, in line art (white and black, hierarchy by tone) or in the Brand, Dots, Readout and Pencil styles, so all figures keep a consistent illustration style. It builds in (stack or draw-on), then its one hero part (a needle, a lid, the keys of a keyboard) answers hover and click, and the user can drag to turn and zoom it. No captions, leader labels, logos or generated images. Use it whenever someone asks for an interactive 3D illustration, a line-art, isometric, halftone, pencil-sketch or brand-colour object illustration, an animated three.js line drawing, a draw-on or assembly animation, an illustration for an empty state, 404 page, onboarding step, slide or hero, or to add, change, restyle or embed a figure from the Linejig gallery, even if they only say \"add a drawing here\".\n\n## Install\n\n| Where | How |\n|---|---|\n| Any coding agent, by the skills CLI | `npx skills add 37degree-studio/linejig` |\n| Any coding agent, by the npm installer | `npx linejig install` (detects Claude Code, Codex, Cursor, Gemini CLI, Copilot, Windsurf and more) |\n| Claude Code plugin | `/plugin marketplace add 37degree-studio/linejig`, then `/plugin install linejig@linejig` |\n| shadcn | `npx shadcn@latest add https://linejig.com/r/empty-inbox.json` (one figure as a component) |\n| Chat tools with no skills (ChatGPT, Grok and others) | attach `dist/linejig.md` to a project, or paste `dist/linejig.compact.md` into its instructions |\n\n## Engine\n\n`engine/` is the kernel every figure imports, the same files served at https://linejig.com/kernel/: `linejig.js` (its header\ncomment is the API), `linejig.css` and `stage.js` (many figures on one page, one WebGL context). It draws line art.\nEvery other style is one file beside it, which the engine imports by itself the first time a figure asks for that style:\n`linejig-pro.js` (Brand and Dots), `styles/readout.js` (Readout) and `styles/pencil.js` (Pencil). `addons/shadow.js`\nadds cast shadows in any style. Figures load the engine from the site by URL; to serve it yourself, copy the whole\nfolder and keep its layout.\n\n## shadcn/ui\n\n`registry/` is the source of the shadcn registry served at https://linejig.com/r/: `<LinejigFigure />`, which puts a live figure on\nyour shadcn theme, one ready component per included figure, and four blocks on shadcn's `card` and `button`.\n\n```sh\nnpx shadcn@latest add https://linejig.com/r/empty-inbox.json\n```\n\n`registry/README.md` lists the items and props; `node registry/build.mjs` rebuilds the JSON.\n\n## Licence\n\nThe skill, the engine, every style and the shadcn registry source in this repo are MIT (`LICENSE`). The finished figures in the library at\nhttps://linejig.com/library are not in this repo: the free ones embed from the site, and the Pro ones come with Linejig Pro\n(https://linejig.com/pricing).\n\nThe line rules build on Hairline by Lucas Marques (MIT): https://hairline.lucasmarkes.com\n",
+  "readmeHtml": "<h1>Linejig</h1>\n<p><a href=\"https://linejig.com/og/home.gif\" target=\"_blank\" rel=\"noreferrer\">![Three Linejig figures, a compass, a camera and a gift box, each with one part moving in orange</a>](https://linejig.com/library)</p>\n<p><strong>An open-source Claude Code and Codex skill for interactive 3D line illustrations.</strong></p>\n<pre><code>\nnpx skills add 37degree-studio/linejig\n\n</code></pre>\n<p><strong><a href=\"https://linejig.com/library\" target=\"_blank\" rel=\"noreferrer\">See all 188 figures live</a></strong></p>\n<p>Ask your coding agent for an illustration for an empty state, a 404 page, an onboarding step, a feature section or a</p>\n<p>landing-page hero, and it draws one object in three.js with a part that answers hover and click. Visitors can drag to</p>\n<p>turn it.</p>\n<ul>\n<li><strong>One illustration style across your whole site.</strong> Every figure uses the same isometric view and the same fine line,</li>\n</ul>\n<p>  so the tenth illustration matches the first.</p>\n<ul>\n<li><strong>Real 3D, not a flat SVG.</strong> Each figure is a small three.js object, drawn as line art.</li>\n<li><strong>Your brand colour.</strong> Five styles: Line art, Brand (the hero part in your colour), Dots, Readout and Pencil.</li>\n<li><strong>A lighter alternative to Spline</strong> for small interactive objects on a landing page: no editor and no scene export.</li>\n</ul>\n<p>  Your agent writes the code.</p>\n<ul>\n<li><strong>A ready library</strong> of empty-state, 404, loader, onboarding and pricing illustrations at https://linejig.com/library.</li>\n</ul>\n<h2>What it draws</h2>\n<p>Draws interactive 3D line illustrations in three.js. One object is built from a few rounded solids and drawn in an isometric view (2:1 axonometric) with one fine line width, in line art (white and black, hierarchy by tone) or in the Brand, Dots, Readout and Pencil styles, so all figures keep a consistent illustration style. It builds in (stack or draw-on), then its one hero part (a needle, a lid, the keys of a keyboard) answers hover and click, and the user can drag to turn and zoom it. No captions, leader labels, logos or generated images. Use it whenever someone asks for an interactive 3D illustration, a line-art, isometric, halftone, pencil-sketch or brand-colour object illustration, an animated three.js line drawing, a draw-on or assembly animation, an illustration for an empty state, 404 page, onboarding step, slide or hero, or to add, change, restyle or embed a figure from the Linejig gallery, even if they only say \"add a drawing here\".</p>\n<h2>Install</h2>\n<p>| Where | How |</p>\n<p>|---|---|</p>\n<p>| Any coding agent, by the skills CLI | <code>npx skills add 37degree-studio/linejig</code> |</p>\n<p>| Any coding agent, by the npm installer | <code>npx linejig install</code> (detects Claude Code, Codex, Cursor, Gemini CLI, Copilot, Windsurf and more) |</p>\n<p>| Claude Code plugin | <code>/plugin marketplace add 37degree-studio/linejig</code>, then <code>/plugin install linejig@linejig</code> |</p>\n<p>| shadcn | <code>npx shadcn@latest add https://linejig.com/r/empty-inbox.json</code> (one figure as a component) |</p>\n<p>| Chat tools with no skills (ChatGPT, Grok and others) | attach <code>dist/linejig.md</code> to a project, or paste <code>dist/linejig.compact.md</code> into its instructions |</p>\n<h2>Engine</h2>\n<p><code>engine/</code> is the kernel every figure imports, the same files served at https://linejig.com/kernel/: <code>linejig.js</code> (its header</p>\n<p>comment is the API), <code>linejig.css</code> and <code>stage.js</code> (many figures on one page, one WebGL context). It draws line art.</p>\n<p>Every other style is one file beside it, which the engine imports by itself the first time a figure asks for that style:</p>\n<p><code>linejig-pro.js</code> (Brand and Dots), <code>styles/readout.js</code> (Readout) and <code>styles/pencil.js</code> (Pencil). <code>addons/shadow.js</code></p>\n<p>adds cast shadows in any style. Figures load the engine from the site by URL; to serve it yourself, copy the whole</p>\n<p>folder and keep its layout.</p>\n<h2>shadcn/ui</h2>\n<p><code>registry/</code> is the source of the shadcn registry served at https://linejig.com/r/: <code>&lt;LinejigFigure /&gt;</code>, which puts a live figure on</p>\n<p>your shadcn theme, one ready component per included figure, and four blocks on shadcn's <code>card</code> and <code>button</code>.</p>\n<pre><code>\nnpx shadcn@latest add https://linejig.com/r/empty-inbox.json\n\n</code></pre>\n<p><code>registry/README.md</code> lists the items and props; <code>node registry/build.mjs</code> rebuilds the JSON.</p>\n<h2>Licence</h2>\n<p>The skill, the engine, every style and the shadcn registry source in this repo are MIT (<code>LICENSE</code>). The finished figures in the library at</p>\n<p>https://linejig.com/library are not in this repo: the free ones embed from the site, and the Pro ones come with Linejig Pro</p>\n<p>(https://linejig.com/pricing).</p>\n<p>The line rules build on Hairline by Lucas Marques (MIT): https://hairline.lucasmarkes.com</p>",
+  "skillMd": "",
+  "updatedAt": "2026-12-20T10:59:27Z",
+  "author": {
+    "login": "37degree-studio",
+    "name": "37degree-studio",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/359521271?v=4",
+    "profileUrl": "https://github.com/37degree-studio",
+    "location": ""
+  },
+  "location": null,
+  "related": [
+    {
+      "slug": "googlechrome-modern-web-guidance",
+      "displayName": "googlechrome/modern-web-guidance",
+      "stars": 31512,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "kkkkhazix-aihot",
+      "displayName": "kkkkhazix/aihot",
+      "stars": 24628,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "mnfst-free-llm-apis",
+      "displayName": "mnfst/free-llm-apis",
+      "stars": 15806,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "kaomei-stickman-video-director",
+      "displayName": "kaomei/stickman-video-director",
+      "stars": 13664,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "deanchensj-jiangshan-atlas",
+      "displayName": "deanchensj/jiangshan-atlas",
+      "stars": 11174,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "sawyerhood-dev-browser",
+      "displayName": "sawyerhood/dev-browser",
+      "stars": 6790,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "onehumanbeing-handsy",
+      "displayName": "onehumanbeing/handsy",
+      "stars": 6427,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "ajnart-self-host",
+      "displayName": "ajnart/self-host",
+      "stars": 1623,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    }
+  ],
+  "mapLocation": {
+    "id": "virtual-sydney",
+    "label": "Global Skill Market / Sydney / Skills by Binance",
+    "lat": -33.8688,
+    "lon": 151.2093,
+    "source": "virtual_market"
+  }
+}

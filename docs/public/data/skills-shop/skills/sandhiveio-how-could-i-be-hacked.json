@@ -12,7 +12,7 @@
   "readme": "<h1><img src=\"assets/illustrations/sandhive-emblem.jpg\" width=\"40\" height=\"40\" alt=\"SandHive\" /> How Could I Be Hacked</h1>\n\n[![README hits](https://hits.sh/github.com/sandhiveio/How-Could-I-Be-Hacked.svg?style=flat&label=README%20hits)](https://hits.sh/github.com/sandhiveio/How-Could-I-Be-Hacked/)\n\n**Security checks from across GitHub for the PR you’re about to ship.**\n\n[**Visit the HCI website**](https://hci.sandhive.io/) · Free skill and early access to PR monitoring\n\nYour coding agent adapts security checks from real open-source reviews to your PR diff and runs\nthem locally. The report shows what those checks covered beyond your test suite, what passed,\nand what still needs checking.\n\n**192 investigation and review steps across 74 anonymized cases.** Local search and reports\nrun with Python and SQLite. **No API key required.**\n\n[**Review a PR**](#quickstart) · [**See example report**](skills/how-could-i-be-hacked/references/example-pr-report.md) · [**See example PR comment**](skills/how-could-i-be-hacked/references/example-pr-report.md#example-pr-comment)\n\n## Example PR review\n\nItsDangerous PR #442 added **two tests** for unexpected keyword arguments. A case from the\nlibrary expanded them into **12 comparisons** across serializer, keyword, and input type.\nThe proposed fix rejected the unexpected arguments in all 12. All 104 control observations\nmatched across the original and proposed revisions.\n\n[Read the full review](skills/how-could-i-be-hacked/references/example-pr-report.md)\n\n## Quickstart\n\nPaste this prompt into your coding agent with your project open. It installs the free skill\nand runs a security review in the same task.\n\n```text\nInstall the how-could-i-be-hacked skill by running:\nnpx --yes skills add sandhiveio/How-Could-I-Be-Hacked --skill how-could-i-be-hacked -y\n\nThen read its SKILL.md. If no project is available, ask me which project to review after installation. Otherwise, immediately use the skill to review this project. Review the current PR or changes if available; otherwise review the repository's relevant security boundaries. Run applicable local checks and return findings, evidence, and remaining risks. Don't stop at installation or change application code without my approval.\n```\n\nRequires a coding agent with terminal access, Node.js 22.20+ to install, and Python 3.10+\nwith SQLite FTS5 for local library searches.\n\nTo get the latest library snapshot, run `npx skills update how-could-i-be-hacked`.\n\n## How it works\n\n1. **Read the diff.** Identify the security-sensitive behavior the PR changes and record the base and head commits.\n2. **Find relevant cases.** Search the bundled library and select steps that apply to the changed behavior.\n3. **Check locally.** Adapt those steps to the PR and record what ran and what happened.\n4. **Report the results.** Show which checks the library added, what blocks merge, and what remains unchecked.\n\nSandHive reviews a daily selection of public GitHub code and turns useful checks into anonymized\ncases.\n\n[Workflow diagram](assets/illustrations/investigation-workflow.svg) · [Investigation map](assets/illustrations/investigation-cover.svg)\n\n## Case catalog\n\n| Example | What the review checks |\n| --- | --- |\n| [Session revocation](skills/how-could-i-be-hacked/library/cases/case-47e872f11dcc4421947ad049b5018bf8/case.json) | Whether existing tokens stop working after an account is disabled |\n| [Secret redaction in logs](skills/how-could-i-be-hacked/library/cases/case-8febf1af62cd40e6ba9dfea83f4728cd/case.json) | Whether application and SDK loggers mask credentials |\n| [OIDC group membership](skills/how-could-i-be-hacked/library/cases/case-1392ecdfbe2744d59acddd5bb54bc0d7/case.json) | Whether group membership is verified before forwarding configured groups |\n| [Upload destination containment](skills/how-could-i-be-hacked/library/cases/case-88fc403c29eb4697adbfc2d944b682fe/case.json) | Whether uploads and direct writes stay within the allowed directory |\n| [Release artifact visibility](skills/how-could-i-be-hacked/library/cases/case-5c4667fb970b4684ac569c5bb5a27533/case.json) | Whether shipped bundles, source maps, and provenance follow the source visibility policy |\n\n[Full case catalog](CASE-CATALOG.md) · [Published security review results](SECURITY-REVIEW-RESULTS.md)\n\n## Reference\n\n### Review a module or repository\n\nGive the skill a module path or the whole repository and name the security behavior you want\nchecked. The report records the revision, scope, findings, results, and gaps. [Review guide](skills/how-could-i-be-hacked/references/review.md)\n\n### Search the library directly\n\nRun from the repository root with Python 3.10+ and SQLite FTS5.\n\n```sh\npython skills/how-could-i-be-hacked/scripts/corpus.py search --library skills/how-could-i-be-hacked/library --query \"credential masking formatter\" --limit 5\n```\n\n### CLI and report format\n\nUse `python skills/how-could-i-be-hacked/scripts/toolkit.py stats` to check the installed snapshot or\n`python skills/how-could-i-be-hacked/scripts/toolkit.py verify` to check its integrity.\n[Command reference](skills/how-could-i-be-hacked/references/workflow.md) · [Report format](skills/how-could-i-be-hacked/references/report-format.md) · [Library format](skills/how-could-i-be-hacked/library/README.md)\n\n[Offline iteration protocol](skills/how-could-i-be-hacked/references/iteration.md) · [Library publication audit](skills/how-could-i-be-hacked/references/workflow.md#publication-audit)\n\n## Security and license\n\nReport security or privacy issues through the channel described in the [security policy](SECURITY.md).\n\nSandHive’s original skill, scripts, documentation, and library materials are available under the\n[MIT License](LICENSE). Third-party materials remain subject to their original license terms.\n\n## Contact\n\n[SandHive on GitHub](https://github.com/sandhiveio) · [SandHive website](https://sandhive.io) · [@sandhive on Telegram](https://t.me/sandhive)\n\n## Star History\n\n<a href=\"https://www.star-history.com/?repos=sandhiveio%2Fhow-could-i-be-hacked&type=date&legend=top-left\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/chart?repos=sandhiveio/how-could-i-be-hacked&type=date&theme=dark&legend=top-left\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/chart?repos=sandhiveio/how-could-i-be-hacked&type=date&legend=top-left\" />\n   <img alt=\"Star History Chart\" src=\"https://api.star-history.com/chart?repos=sandhiveio/how-could-i-be-hacked&type=date&legend=top-left\" />\n </picture>\n</a>\n",
   "readmeHtml": "<p>&lt;h1&gt;&lt;img src=\"assets/illustrations/sandhive-emblem.jpg\" width=\"40\" height=\"40\" alt=\"SandHive\" /&gt; How Could I Be Hacked&lt;/h1&gt;</p>\n<p><a href=\"https://hits.sh/github.com/sandhiveio/How-Could-I-Be-Hacked.svg?style=flat&amp;label=README%20hits\" target=\"_blank\" rel=\"noreferrer\">![README hits</a>](https://hits.sh/github.com/sandhiveio/How-Could-I-Be-Hacked/)</p>\n<p><strong>Security checks from across GitHub for the PR you’re about to ship.</strong></p>\n<p><a href=\"https://hci.sandhive.io/\" target=\"_blank\" rel=\"noreferrer\"><strong>Visit the HCI website</strong></a> · Free skill and early access to PR monitoring</p>\n<p>Your coding agent adapts security checks from real open-source reviews to your PR diff and runs</p>\n<p>them locally. The report shows what those checks covered beyond your test suite, what passed,</p>\n<p>and what still needs checking.</p>\n<p><strong>192 investigation and review steps across 74 anonymized cases.</strong> Local search and reports</p>\n<p>run with Python and SQLite. <strong>No API key required.</strong></p>\n<p>[<strong>Review a PR</strong>](#quickstart) · [<strong>See example report</strong>](skills/how-could-i-be-hacked/references/example-pr-report.md) · [<strong>See example PR comment</strong>](skills/how-could-i-be-hacked/references/example-pr-report.md#example-pr-comment)</p>\n<h2>Example PR review</h2>\n<p>ItsDangerous PR #442 added <strong>two tests</strong> for unexpected keyword arguments. A case from the</p>\n<p>library expanded them into <strong>12 comparisons</strong> across serializer, keyword, and input type.</p>\n<p>The proposed fix rejected the unexpected arguments in all 12. All 104 control observations</p>\n<p>matched across the original and proposed revisions.</p>\n<p>[Read the full review](skills/how-could-i-be-hacked/references/example-pr-report.md)</p>\n<h2>Quickstart</h2>\n<p>Paste this prompt into your coding agent with your project open. It installs the free skill</p>\n<p>and runs a security review in the same task.</p>\n<pre><code>\nInstall the how-could-i-be-hacked skill by running:\n\nnpx --yes skills add sandhiveio/How-Could-I-Be-Hacked --skill how-could-i-be-hacked -y\n\n\n\nThen read its SKILL.md. If no project is available, ask me which project to review after installation. Otherwise, immediately use the skill to review this project. Review the current PR or changes if available; otherwise review the repository's relevant security boundaries. Run applicable local checks and return findings, evidence, and remaining risks. Don't stop at installation or change application code without my approval.\n\n</code></pre>\n<p>Requires a coding agent with terminal access, Node.js 22.20+ to install, and Python 3.10+</p>\n<p>with SQLite FTS5 for local library searches.</p>\n<p>To get the latest library snapshot, run <code>npx skills update how-could-i-be-hacked</code>.</p>\n<h2>How it works</h2>\n<p>1. <strong>Read the diff.</strong> Identify the security-sensitive behavior the PR changes and record the base and head commits.</p>\n<p>2. <strong>Find relevant cases.</strong> Search the bundled library and select steps that apply to the changed behavior.</p>\n<p>3. <strong>Check locally.</strong> Adapt those steps to the PR and record what ran and what happened.</p>\n<p>4. <strong>Report the results.</strong> Show which checks the library added, what blocks merge, and what remains unchecked.</p>\n<p>SandHive reviews a daily selection of public GitHub code and turns useful checks into anonymized</p>\n<p>cases.</p>\n<p>[Workflow diagram](assets/illustrations/investigation-workflow.svg) · [Investigation map](assets/illustrations/investigation-cover.svg)</p>\n<h2>Case catalog</h2>\n<p>| Example | What the review checks |</p>\n<p>| --- | --- |</p>\n<p>| [Session revocation](skills/how-could-i-be-hacked/library/cases/case-47e872f11dcc4421947ad049b5018bf8/case.json) | Whether existing tokens stop working after an account is disabled |</p>\n<p>| [Secret redaction in logs](skills/how-could-i-be-hacked/library/cases/case-8febf1af62cd40e6ba9dfea83f4728cd/case.json) | Whether application and SDK loggers mask credentials |</p>\n<p>| [OIDC group membership](skills/how-could-i-be-hacked/library/cases/case-1392ecdfbe2744d59acddd5bb54bc0d7/case.json) | Whether group membership is verified before forwarding configured groups |</p>\n<p>| [Upload destination containment](skills/how-could-i-be-hacked/library/cases/case-88fc403c29eb4697adbfc2d944b682fe/case.json) | Whether uploads and direct writes stay within the allowed directory |</p>\n<p>| [Release artifact visibility](skills/how-could-i-be-hacked/library/cases/case-5c4667fb970b4684ac569c5bb5a27533/case.json) | Whether shipped bundles, source maps, and provenance follow the source visibility policy |</p>\n<p>[Full case catalog](CASE-CATALOG.md) · [Published security review results](SECURITY-REVIEW-RESULTS.md)</p>\n<h2>Reference</h2>\n<h3>Review a module or repository</h3>\n<p>Give the skill a module path or the whole repository and name the security behavior you want</p>\n<p>checked. The report records the revision, scope, findings, results, and gaps. [Review guide](skills/how-could-i-be-hacked/references/review.md)</p>\n<h3>Search the library directly</h3>\n<p>Run from the repository root with Python 3.10+ and SQLite FTS5.</p>\n<pre><code>\npython skills/how-could-i-be-hacked/scripts/corpus.py search --library skills/how-could-i-be-hacked/library --query \"credential masking formatter\" --limit 5\n\n</code></pre>\n<h3>CLI and report format</h3>\n<p>Use <code>python skills/how-could-i-be-hacked/scripts/toolkit.py stats</code> to check the installed snapshot or</p>\n<p><code>python skills/how-could-i-be-hacked/scripts/toolkit.py verify</code> to check its integrity.</p>\n<p>[Command reference](skills/how-could-i-be-hacked/references/workflow.md) · [Report format](skills/how-could-i-be-hacked/references/report-format.md) · [Library format](skills/how-could-i-be-hacked/library/README.md)</p>\n<p>[Offline iteration protocol](skills/how-could-i-be-hacked/references/iteration.md) · [Library publication audit](skills/how-could-i-be-hacked/references/workflow.md#publication-audit)</p>\n<h2>Security and license</h2>\n<p>Report security or privacy issues through the channel described in the [security policy](SECURITY.md).</p>\n<p>SandHive’s original skill, scripts, documentation, and library materials are available under the</p>\n<p>[MIT License](LICENSE). Third-party materials remain subject to their original license terms.</p>\n<h2>Contact</h2>\n<p><a href=\"https://github.com/sandhiveio\" target=\"_blank\" rel=\"noreferrer\">SandHive on GitHub</a> · <a href=\"https://sandhive.io\" target=\"_blank\" rel=\"noreferrer\">SandHive website</a> · <a href=\"https://t.me/sandhive\" target=\"_blank\" rel=\"noreferrer\">@sandhive on Telegram</a></p>\n<h2>Star History</h2>\n<p>&lt;a href=\"https://www.star-history.com/?repos=sandhiveio%2Fhow-could-i-be-hacked&amp;type=date&amp;legend=top-left\"&gt;</p>\n<p> &lt;picture&gt;</p>\n<p>   &lt;source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/chart?repos=sandhiveio/how-could-i-be-hacked&amp;type=date&amp;theme=dark&amp;legend=top-left\" /&gt;</p>\n<p>   &lt;source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/chart?repos=sandhiveio/how-could-i-be-hacked&amp;type=date&amp;legend=top-left\" /&gt;</p>\n<p>   &lt;img alt=\"Star History Chart\" src=\"https://api.star-history.com/chart?repos=sandhiveio/how-could-i-be-hacked&amp;type=date&amp;legend=top-left\" /&gt;</p>\n<p> &lt;/picture&gt;</p>\n<p>&lt;/a&gt;</p>",
   "skillMd": "",
-  "updatedAt": "2026-12-23T18:32:21Z",
+  "updatedAt": "2026-12-24T01:51:43Z",
   "author": {
     "login": "sandhiveio",
     "name": "SandHive",
@@ -23,16 +23,37 @@
   "location": null,
   "related": [
     {
+      "slug": "googlechrome-modern-web-guidance",
+      "displayName": "googlechrome/modern-web-guidance",
+      "stars": 31512,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
       "slug": "kkkkhazix-aihot",
       "displayName": "kkkkhazix/aihot",
-      "stars": 24559,
+      "stars": 24628,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "mnfst-free-llm-apis",
+      "displayName": "mnfst/free-llm-apis",
+      "stars": 15806,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "kaomei-stickman-video-director",
+      "displayName": "kaomei/stickman-video-director",
+      "stars": 13664,
       "relation": "shared_tag",
       "evidence": "Skills by Binance"
     },
     {
       "slug": "deanchensj-jiangshan-atlas",
       "displayName": "deanchensj/jiangshan-atlas",
-      "stars": 11142,
+      "stars": 11174,
       "relation": "shared_tag",
       "evidence": "Skills by Binance"
     },
@@ -46,7 +67,7 @@
     {
       "slug": "onehumanbeing-handsy",
       "displayName": "onehumanbeing/handsy",
-      "stars": 6400,
+      "stars": 6427,
       "relation": "shared_tag",
       "evidence": "Skills by Binance"
     },
@@ -54,27 +75,6 @@
       "slug": "ajnart-self-host",
       "displayName": "ajnart/self-host",
       "stars": 1623,
-      "relation": "shared_tag",
-      "evidence": "Skills by Binance"
-    },
-    {
-      "slug": "roundtable02-tutor-skills",
-      "displayName": "roundtable02/tutor-skills",
-      "stars": 1478,
-      "relation": "shared_tag",
-      "evidence": "Skills by Binance"
-    },
-    {
-      "slug": "fastcrw-crw",
-      "displayName": "fastcrw/crw",
-      "stars": 1413,
-      "relation": "shared_tag",
-      "evidence": "Skills by Binance"
-    },
-    {
-      "slug": "chubbyguan-chubbyskills",
-      "displayName": "chubbyguan/chubbyskills",
-      "stars": 1387,
       "relation": "shared_tag",
       "evidence": "Skills by Binance"
     }

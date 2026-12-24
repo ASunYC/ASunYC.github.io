@@ -1,0 +1,89 @@
+{
+  "id": "skill:educlopez-codevator",
+  "slug": "educlopez-codevator",
+  "name": "codevator",
+  "displayName": "educlopez/codevator",
+  "description": "Plays ambient sound while Claude Code works and goes quiet when it needs your input",
+  "stars": 65,
+  "category": "Skills by Binance",
+  "source": "heilcheng",
+  "url": "https://github.com/educlopez/codevator",
+  "githubRepo": "educlopez/codevator",
+  "readme": "<div align=\"center\">\n\n# codevator\n\n[![npm version](https://img.shields.io/npm/v/codevator.svg)](https://www.npmjs.com/package/codevator)\n[![License: MIT](https://img.shields.io/badge/License-MIT-olive.svg)](LICENSE)\n\nBackground music for your AI coding agent.\n\nAgent starts working → music plays. Agent stops → music stops. Simple as that.\n\n[Website](https://codevator.dev) · [Docs](https://codevator.dev/docs) · [Sounds Gallery](https://codevator.dev/sounds) · [npm](https://www.npmjs.com/package/codevator) · [Issues](https://github.com/educlopez/codevator/issues)\n\n![Codevator](.github/screenshot.png)\n\n</div>\n\n## Quick Start\n\n```bash\nnpx codevator setup\n```\n\nThat's it. Next time Claude Code starts working, you'll hear elevator music. 🎵\n\n### Other agents?\n\n```bash\nnpx codevator setup --agent <name>\n```\n\nSupported agents: `claude` (default), `codex`, `gemini`, `copilot`, `cursor`, `windsurf`, `opencode`\n\n## Agent Skill\n\nInstall the codevator skill so any AI agent can control your music directly:\n\n```bash\nnpx skills add educlopez/codevator\n```\n\nWorks across Claude Code, Grok Build, Windsurf, Gemini CLI, and more. The agent gets the ability to switch sounds, adjust volume, and toggle playback — hands-free.\n\n## Sounds\n\n15 built-in sounds in 3 categories, plus Spotify integration:\n\n| Category | Sounds |\n|----------|--------|\n| **Focus & Ambient** | `elevator` (default), `typewriter`, `minimal`, `lofi-relax`, `lofi-chill`, `lofi-cozy` |\n| **Nature** | `ambient`, `rain`, `forest`, `ocean` |\n| **Music & Retro** | `retro`, `classical-piano`, `ambient-guitar`, `epic-strings` |\n| **Integration** | `spotify` — plays from your Spotify account |\n\n```bash\nnpx codevator mode lofi-chill\nnpx codevator mode --random           # random sound each session\nnpx codevator mode --category nature   # random from a category\n```\n\n**Custom sounds** — import your own audio files:\n\n```bash\nnpx codevator add my-vibe ~/Music/chill-loop.mp3\n```\n\n## Commands\n\n| Command | What it does |\n|---------|-------------|\n| `setup` | Install hooks for your agent |\n| `mode <name>` | Set the sound mode |\n| `on` / `off` | Enable or disable sounds |\n| `volume <n>` | Set volume (0–100) |\n| `list` | Show all available sounds |\n| `add <name> <file>` | Import a custom sound |\n| `preview <name>` | Preview a sound without installing |\n| `stats` | Show your listening stats |\n| `doctor` | Diagnose issues with your setup |\n| `profile <name>` | Save/load mode + volume presets |\n| `import <file>` | Import settings from a file |\n| `install-menubar` | Install the macOS menu bar app |\n\n## Profiles\n\nSave your favorite setups as presets:\n\n```bash\nnpx codevator profile save chill --mode lofi-relax --volume 40\nnpx codevator profile load chill\n```\n\n## macOS Menu Bar\n\nControl codevator from your menu bar — no terminal needed:\n\n```bash\nnpx codevator install-menubar\n```\n\n## Packages\n\n| Package | Description |\n|---------|-------------|\n| [`packages/cli`](packages/cli) | CLI tool — [npm](https://www.npmjs.com/package/codevator) |\n| [`packages/web`](packages/web) | Website — [codevator.dev](https://codevator.dev) |\n\n## Development\n\n```bash\npnpm install\npnpm dev:web    # Next.js dev server\npnpm dev:cli    # CLI watch mode\npnpm build      # Build all packages\n```\n\n## Contributing\n\nContributions are welcome! Please open an issue or submit a pull request.\n\n## License\n\n[MIT](LICENSE)\n",
+  "readmeHtml": "<p>&lt;div align=\"center\"&gt;</p>\n<h1>codevator</h1>\n<p><a href=\"https://img.shields.io/npm/v/codevator.svg\" target=\"_blank\" rel=\"noreferrer\">![npm version</a>](https://www.npmjs.com/package/codevator)</p>\n<p><a href=\"https://img.shields.io/badge/License-MIT-olive.svg\" target=\"_blank\" rel=\"noreferrer\">![License: MIT</a>](LICENSE)</p>\n<p>Background music for your AI coding agent.</p>\n<p>Agent starts working → music plays. Agent stops → music stops. Simple as that.</p>\n<p><a href=\"https://codevator.dev\" target=\"_blank\" rel=\"noreferrer\">Website</a> · <a href=\"https://codevator.dev/docs\" target=\"_blank\" rel=\"noreferrer\">Docs</a> · <a href=\"https://codevator.dev/sounds\" target=\"_blank\" rel=\"noreferrer\">Sounds Gallery</a> · <a href=\"https://www.npmjs.com/package/codevator\" target=\"_blank\" rel=\"noreferrer\">npm</a> · <a href=\"https://github.com/educlopez/codevator/issues\" target=\"_blank\" rel=\"noreferrer\">Issues</a></p>\n<p>![Codevator](.github/screenshot.png)</p>\n<p>&lt;/div&gt;</p>\n<h2>Quick Start</h2>\n<pre><code>\nnpx codevator setup\n\n</code></pre>\n<p>That's it. Next time Claude Code starts working, you'll hear elevator music. 🎵</p>\n<h3>Other agents?</h3>\n<pre><code>\nnpx codevator setup --agent &lt;name&gt;\n\n</code></pre>\n<p>Supported agents: <code>claude</code> (default), <code>codex</code>, <code>gemini</code>, <code>copilot</code>, <code>cursor</code>, <code>windsurf</code>, <code>opencode</code></p>\n<h2>Agent Skill</h2>\n<p>Install the codevator skill so any AI agent can control your music directly:</p>\n<pre><code>\nnpx skills add educlopez/codevator\n\n</code></pre>\n<p>Works across Claude Code, Grok Build, Windsurf, Gemini CLI, and more. The agent gets the ability to switch sounds, adjust volume, and toggle playback — hands-free.</p>\n<h2>Sounds</h2>\n<p>15 built-in sounds in 3 categories, plus Spotify integration:</p>\n<p>| Category | Sounds |</p>\n<p>|----------|--------|</p>\n<p>| <strong>Focus &amp; Ambient</strong> | <code>elevator</code> (default), <code>typewriter</code>, <code>minimal</code>, <code>lofi-relax</code>, <code>lofi-chill</code>, <code>lofi-cozy</code> |</p>\n<p>| <strong>Nature</strong> | <code>ambient</code>, <code>rain</code>, <code>forest</code>, <code>ocean</code> |</p>\n<p>| <strong>Music &amp; Retro</strong> | <code>retro</code>, <code>classical-piano</code>, <code>ambient-guitar</code>, <code>epic-strings</code> |</p>\n<p>| <strong>Integration</strong> | <code>spotify</code> — plays from your Spotify account |</p>\n<pre><code>\nnpx codevator mode lofi-chill\n\nnpx codevator mode --random           # random sound each session\n\nnpx codevator mode --category nature   # random from a category\n\n</code></pre>\n<p><strong>Custom sounds</strong> — import your own audio files:</p>\n<pre><code>\nnpx codevator add my-vibe ~/Music/chill-loop.mp3\n\n</code></pre>\n<h2>Commands</h2>\n<p>| Command | What it does |</p>\n<p>|---------|-------------|</p>\n<p>| <code>setup</code> | Install hooks for your agent |</p>\n<p>| <code>mode &lt;name&gt;</code> | Set the sound mode |</p>\n<p>| <code>on</code> / <code>off</code> | Enable or disable sounds |</p>\n<p>| <code>volume &lt;n&gt;</code> | Set volume (0–100) |</p>\n<p>| <code>list</code> | Show all available sounds |</p>\n<p>| <code>add &lt;name&gt; &lt;file&gt;</code> | Import a custom sound |</p>\n<p>| <code>preview &lt;name&gt;</code> | Preview a sound without installing |</p>\n<p>| <code>stats</code> | Show your listening stats |</p>\n<p>| <code>doctor</code> | Diagnose issues with your setup |</p>\n<p>| <code>profile &lt;name&gt;</code> | Save/load mode + volume presets |</p>\n<p>| <code>import &lt;file&gt;</code> | Import settings from a file |</p>\n<p>| <code>install-menubar</code> | Install the macOS menu bar app |</p>\n<h2>Profiles</h2>\n<p>Save your favorite setups as presets:</p>\n<pre><code>\nnpx codevator profile save chill --mode lofi-relax --volume 40\n\nnpx codevator profile load chill\n\n</code></pre>\n<h2>macOS Menu Bar</h2>\n<p>Control codevator from your menu bar — no terminal needed:</p>\n<pre><code>\nnpx codevator install-menubar\n\n</code></pre>\n<h2>Packages</h2>\n<p>| Package | Description |</p>\n<p>|---------|-------------|</p>\n<p>| [<code>packages/cli</code>](packages/cli) | CLI tool — <a href=\"https://www.npmjs.com/package/codevator\" target=\"_blank\" rel=\"noreferrer\">npm</a> |</p>\n<p>| [<code>packages/web</code>](packages/web) | Website — <a href=\"https://codevator.dev\" target=\"_blank\" rel=\"noreferrer\">codevator.dev</a> |</p>\n<h2>Development</h2>\n<pre><code>\npnpm install\n\npnpm dev:web    # Next.js dev server\n\npnpm dev:cli    # CLI watch mode\n\npnpm build      # Build all packages\n\n</code></pre>\n<h2>Contributing</h2>\n<p>Contributions are welcome! Please open an issue or submit a pull request.</p>\n<h2>License</h2>\n<p>[MIT](LICENSE)</p>",
+  "skillMd": "",
+  "updatedAt": "2026-12-21T10:59:40Z",
+  "author": {
+    "login": "educlopez",
+    "name": "Edu Calvo",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/13372238?v=4",
+    "profileUrl": "https://github.com/educlopez",
+    "location": "Madrid/Spain"
+  },
+  "location": null,
+  "related": [
+    {
+      "slug": "educlopez-ui-craft",
+      "displayName": "educlopez/ui-craft",
+      "stars": 536,
+      "relation": "source_overlap",
+      "evidence": "author:educlopez"
+    },
+    {
+      "slug": "educlopez-diorama",
+      "displayName": "educlopez/diorama",
+      "stars": 76,
+      "relation": "source_overlap",
+      "evidence": "author:educlopez"
+    },
+    {
+      "slug": "googlechrome-modern-web-guidance",
+      "displayName": "googlechrome/modern-web-guidance",
+      "stars": 31512,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "kkkkhazix-aihot",
+      "displayName": "kkkkhazix/aihot",
+      "stars": 24628,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "mnfst-free-llm-apis",
+      "displayName": "mnfst/free-llm-apis",
+      "stars": 15806,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "kaomei-stickman-video-director",
+      "displayName": "kaomei/stickman-video-director",
+      "stars": 13664,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "deanchensj-jiangshan-atlas",
+      "displayName": "deanchensj/jiangshan-atlas",
+      "stars": 11174,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    },
+    {
+      "slug": "sawyerhood-dev-browser",
+      "displayName": "sawyerhood/dev-browser",
+      "stars": 6790,
+      "relation": "shared_tag",
+      "evidence": "Skills by Binance"
+    }
+  ],
+  "mapLocation": {
+    "id": "virtual-new-york",
+    "label": "Global Skill Market / New York / Skills by Binance",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "source": "virtual_market"
+  }
+}

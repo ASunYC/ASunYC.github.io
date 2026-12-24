@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T00:04:23.394Z",
+  "generatedAt": "2026-12-24T23:56:51.533Z",
   "source": "local-skills-cache",
   "baseline": {
     "window": "7d",
-    "commit": "af4b483459e9fc3132bd5af851bee7c8f5116cc8"
+    "commit": "045386a251336ed6eb5484682b7c0d720071147a"
   },
   "skills": [
     {
@@ -12,10 +12,10 @@
       "displayName": "morluto/rea",
       "description": "Reverse-engineer binaries, applications, and runtimes with REA",
       "category": "Community Skills",
-      "stars": 508910,
+      "stars": 509888,
       "githubRepo": "morluto/rea",
       "source": "voltagent",
-      "weeklyStars": 1058,
+      "weeklyStars": 978,
       "href": "/skills-shop/morluto-rea/"
     },
     {
@@ -24,10 +24,10 @@
       "displayName": "mattpocock/skills",
       "description": "17 dev workflow skills: PRD writing, TDD, codebase architecture, git guardrails, issue triage, refactoring plans, and more",
       "category": "Community Skills",
-      "stars": 356189,
+      "stars": 356906,
       "githubRepo": "mattpocock/skills",
       "source": "voltagent",
-      "weeklyStars": 766,
+      "weeklyStars": 717,
       "href": "/skills-shop/mattpocock-skills/"
     },
     {
@@ -36,10 +36,10 @@
       "displayName": "obra/brainstorming",
       "description": "Generate and explore ideas",
       "category": "Community Skills",
-      "stars": 342892,
+      "stars": 343300,
       "githubRepo": "obra/superpowers",
       "source": "voltagent",
-      "weeklyStars": 545,
+      "weeklyStars": 408,
       "href": "/skills-shop/obra-brainstorming/"
     },
     {
@@ -48,10 +48,10 @@
       "displayName": "DietrichGebert/ponytail",
       "description": "Simplify code by stripping unnecessary complexity",
       "category": "Community Skills",
-      "stars": 218829,
+      "stars": 219291,
       "githubRepo": "DietrichGebert/ponytail",
       "source": "voltagent",
-      "weeklyStars": 509,
+      "weeklyStars": 462,
       "href": "/skills-shop/dietrichgebert-ponytail/"
     },
     {
@@ -60,10 +60,10 @@
       "displayName": "anthropics/docx",
       "description": "Create, edit, and analyze Word documents",
       "category": "Skills by Anthropic",
-      "stars": 211290,
+      "stars": 211844,
       "githubRepo": "anthropics/skills",
       "source": "heilcheng",
-      "weeklyStars": 211290,
+      "weeklyStars": 211844,
       "href": "/skills-shop/anthropics-docx/"
     },
     {
@@ -72,35 +72,35 @@
       "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "UI/UX design patterns and best practices",
       "category": "Community Skills",
-      "stars": 168470,
+      "stars": 169925,
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "source": "voltagent",
-      "weeklyStars": 1212,
+      "weeklyStars": 1455,
       "href": "/skills-shop/nextlevelbuilder-ui-ux-pro-max-skill/"
     },
     {
       "rank": 7,
-      "slug": "garrytan-office-hours",
-      "displayName": "garrytan/office-hours",
-      "description": "YC Office Hours: reframing product before code",
-      "category": "Skills by SuperCLI",
-      "stars": 145556,
-      "githubRepo": "garrytan/gstack",
-      "source": "heilcheng",
-      "weeklyStars": 145556,
-      "href": "/skills-shop/garrytan-office-hours/"
-    },
-    {
-      "rank": 8,
       "slug": "voltagent-awesome-design-md",
       "displayName": "voltagent/awesome-design-md",
       "description": "Standards and tools for the DESIGN.md protocol.",
       "category": "How do I know if a skill is safe to use?",
-      "stars": 145016,
+      "stars": 145782,
       "githubRepo": "VoltAgent/awesome-design-md",
       "source": "heilcheng",
-      "weeklyStars": 627,
+      "weeklyStars": 766,
       "href": "/skills-shop/voltagent-awesome-design-md/"
+    },
+    {
+      "rank": 8,
+      "slug": "garrytan-office-hours",
+      "displayName": "garrytan/office-hours",
+      "description": "YC Office Hours: reframing product before code",
+      "category": "Skills by SuperCLI",
+      "stars": 145672,
+      "githubRepo": "garrytan/gstack",
+      "source": "heilcheng",
+      "weeklyStars": 145672,
+      "href": "/skills-shop/garrytan-office-hours/"
     },
     {
       "rank": 9,
@@ -108,10 +108,10 @@
       "displayName": "Leonxlnx/taste-skill",
       "description": "High-agency frontend skill that gives AI good taste with tunable design variance, motion intensity, and visual density to stop generic UI slop",
       "category": "Community Skills",
-      "stars": 132901,
+      "stars": 133262,
       "githubRepo": "Leonxlnx/taste-skill",
       "source": "voltagent",
-      "weeklyStars": 453,
+      "weeklyStars": 361,
       "href": "/skills-shop/leonxlnx-taste-skill/"
     },
     {
@@ -120,10 +120,10 @@
       "displayName": "thedotmack/claude-mem",
       "description": "Compresses and persists agent memory across sessions",
       "category": "Community Skills",
-      "stars": 123967,
+      "stars": 124047,
       "githubRepo": "thedotmack/claude-mem",
       "source": "voltagent",
-      "weeklyStars": 106,
+      "weeklyStars": 80,
       "href": "/skills-shop/thedotmack-claude-mem/"
     }
   ]

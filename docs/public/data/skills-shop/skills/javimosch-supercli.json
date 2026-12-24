@@ -4,7 +4,7 @@
   "name": "supercli",
   "displayName": "javimosch/supercli",
   "description": "Universal CLI router with 4,795+ agent skills (`SKILL.md`). Agents discover CLI tools by intent via `sc skills search`, inspect schemas via `sc inspect`, and execute with deterministic JSON output. Each plugin ships with its own `skills/quickstart/SKILL.md` — instant agent onboarding for 7,000+ CLI tools.",
-  "stars": 63,
+  "stars": 64,
   "category": "Skills by SuperCLI",
   "source": "heilcheng",
   "url": "https://github.com/javimosch/supercli",
@@ -31,7 +31,7 @@
     {
       "slug": "athevon-genjutsu",
       "displayName": "AThevon/genjutsu",
-      "stars": 1049,
+      "stars": 1053,
       "relation": "shared_tag",
       "evidence": "location:france"
     },
@@ -52,7 +52,7 @@
     {
       "slug": "elithril-blender-kiln",
       "displayName": "elithril/blender-kiln",
-      "stars": 288,
+      "stars": 289,
       "relation": "shared_tag",
       "evidence": "location:france"
     }

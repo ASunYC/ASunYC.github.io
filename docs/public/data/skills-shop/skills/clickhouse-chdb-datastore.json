@@ -12,7 +12,7 @@
   "readme": "# clickhouse/chdb-datastore\n\nDrop-in pandas replacement with ClickHouse performance across 16+ data sources",
   "readmeHtml": "<h1>clickhouse/chdb-datastore</h1>\n<p>Drop-in pandas replacement with ClickHouse performance across 16+ data sources</p>",
   "skillMd": "",
-  "updatedAt": "2026-12-24T00:04:06.910Z",
+  "updatedAt": "2026-12-24T23:56:27.600Z",
   "author": {
     "login": "ClickHouse",
     "name": "ClickHouse",
@@ -38,7 +38,7 @@
     {
       "slug": "clickhouse-loom-memory",
       "displayName": "clickhouse/loom-memory",
-      "stars": 396,
+      "stars": 397,
       "relation": "source_overlap",
       "evidence": "author:ClickHouse"
     },
@@ -80,7 +80,7 @@
     {
       "slug": "cloudflare-security-audit-skill",
       "displayName": "cloudflare/security-audit-skill",
-      "stars": 89866,
+      "stars": 90081,
       "relation": "shared_tag",
       "evidence": "Official Skills by"
     }
