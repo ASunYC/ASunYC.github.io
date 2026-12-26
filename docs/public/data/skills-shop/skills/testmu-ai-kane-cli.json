@@ -4,7 +4,7 @@
   "name": "kane-cli",
   "displayName": "testmu-ai/kane-cli",
   "description": "Generate and run browser tests from natural-language objectives via kane-cli",
-  "stars": 273,
+  "stars": 274,
   "category": "Official Skills by",
   "source": "voltagent",
   "url": "https://github.com/LambdaTest/kane-cli/tree/main/.agents/skills/kane-cli",
@@ -25,14 +25,14 @@
     {
       "slug": "testmu-ai-api-skill",
       "displayName": "testmu-ai/api-skill",
-      "stars": 415,
+      "stars": 416,
       "relation": "source_overlap",
       "evidence": "author:testmu-ai"
     },
     {
       "slug": "testmu-ai-embody",
       "displayName": "testmu-ai/embody",
-      "stars": 128,
+      "stars": 129,
       "relation": "source_overlap",
       "evidence": "author:testmu-ai"
     },
@@ -46,14 +46,14 @@
     {
       "slug": "cloudflare-security-audit-skill",
       "displayName": "cloudflare/security-audit-skill",
-      "stars": 90239,
+      "stars": 90396,
       "relation": "shared_tag",
       "evidence": "Official Skills by"
     },
     {
       "slug": "vercel-labs-composition-patterns",
       "displayName": "vercel-labs/composition-patterns",
-      "stars": 36369,
+      "stars": 36397,
       "relation": "shared_tag",
       "evidence": "Official Skills by"
     },
