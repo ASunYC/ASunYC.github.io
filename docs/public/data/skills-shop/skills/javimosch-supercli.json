@@ -22,7 +22,7 @@
   },
   "location": {
     "id": "france",
-    "label": "Aillon-le-Vieux, Savoie, France",
+    "label": "France",
     "lat": 46.2276,
     "lon": 2.2137,
     "source": "github_profile"
@@ -31,35 +31,49 @@
     {
       "slug": "athevon-genjutsu",
       "displayName": "AThevon/genjutsu",
-      "stars": 1063,
+      "stars": 1073,
       "relation": "shared_tag",
       "evidence": "location:france"
     },
     {
       "slug": "ai-driven-dev-framework",
       "displayName": "ai-driven-dev/framework",
-      "stars": 613,
+      "stars": 614,
       "relation": "shared_tag",
       "evidence": "location:france"
     },
     {
       "slug": "aboudjem-humanizer-skill",
       "displayName": "Aboudjem/humanizer-skill",
-      "stars": 352,
+      "stars": 353,
       "relation": "shared_tag",
       "evidence": "location:france"
     },
     {
       "slug": "elithril-blender-kiln",
       "displayName": "elithril/blender-kiln",
-      "stars": 292,
+      "stars": 293,
+      "relation": "shared_tag",
+      "evidence": "location:france"
+    },
+    {
+      "slug": "qrcode-ai-com-qrcode-barcode-scanner",
+      "displayName": "qrcode-ai-com/qrcode-barcode-scanner",
+      "stars": 11,
+      "relation": "shared_tag",
+      "evidence": "location:france"
+    },
+    {
+      "slug": "aboudjem-ui-ux-suite",
+      "displayName": "Aboudjem/ui-ux-suite",
+      "stars": 10,
       "relation": "shared_tag",
       "evidence": "location:france"
     }
   ],
   "mapLocation": {
     "id": "france",
-    "label": "Aillon-le-Vieux, Savoie, France",
+    "label": "France",
     "lat": 46.2276,
     "lon": 2.2137,
     "source": "github_profile"

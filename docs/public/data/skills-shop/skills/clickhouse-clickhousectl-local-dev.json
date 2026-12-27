@@ -12,7 +12,7 @@
   "readme": "# clickhouse/clickhousectl-local-dev\n\nSpin up a local ClickHouse development environment from zero with clickhousectl",
   "readmeHtml": "<h1>clickhouse/clickhousectl-local-dev</h1>\n<p>Spin up a local ClickHouse development environment from zero with clickhousectl</p>",
   "skillMd": "",
-  "updatedAt": "2026-12-26T22:54:18.255Z",
+  "updatedAt": "2026-12-27T23:24:03.156Z",
   "author": {
     "login": "ClickHouse",
     "name": "ClickHouse",
@@ -38,7 +38,7 @@
     {
       "slug": "clickhouse-loom-memory",
       "displayName": "clickhouse/loom-memory",
-      "stars": 402,
+      "stars": 404,
       "relation": "source_overlap",
       "evidence": "author:ClickHouse"
     },
@@ -80,7 +80,7 @@
     {
       "slug": "cloudflare-security-audit-skill",
       "displayName": "cloudflare/security-audit-skill",
-      "stars": 90396,
+      "stars": 90573,
       "relation": "shared_tag",
       "evidence": "Official Skills by"
     }
