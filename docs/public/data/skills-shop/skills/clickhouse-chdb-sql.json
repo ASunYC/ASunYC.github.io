@@ -12,7 +12,7 @@
   "readme": "# clickhouse/chdb-sql\n\nIn-process ClickHouse SQL engine for Python — query files, databases, and cloud storage without a server",
   "readmeHtml": "<h1>clickhouse/chdb-sql</h1>\n<p>In-process ClickHouse SQL engine for Python — query files, databases, and cloud storage without a server</p>",
   "skillMd": "",
-  "updatedAt": "2026-12-27T23:24:03.156Z",
+  "updatedAt": "2026-12-29T02:56:15.622Z",
   "author": {
     "login": "ClickHouse",
     "name": "ClickHouse",
@@ -38,7 +38,7 @@
     {
       "slug": "clickhouse-loom-memory",
       "displayName": "clickhouse/loom-memory",
-      "stars": 404,
+      "stars": 408,
       "relation": "source_overlap",
       "evidence": "author:ClickHouse"
     },
@@ -80,7 +80,7 @@
     {
       "slug": "cloudflare-security-audit-skill",
       "displayName": "cloudflare/security-audit-skill",
-      "stars": 90573,
+      "stars": 90873,
       "relation": "shared_tag",
       "evidence": "Official Skills by"
     }
