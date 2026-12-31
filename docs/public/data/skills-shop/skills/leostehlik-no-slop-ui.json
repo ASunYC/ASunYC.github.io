@@ -4,7 +4,7 @@
   "name": "no-slop-ui",
   "displayName": "LeoStehlik/no-slop-ui",
   "description": "Reviews AI-generated interfaces for layout problems and missing states",
-  "stars": 515,
+  "stars": 538,
   "category": "Community Skills",
   "source": "voltagent",
   "url": "https://github.com/LeoStehlik/no-slop-ui",
@@ -18,72 +18,78 @@
     "name": "Leo Stehlik",
     "avatarUrl": "https://avatars.githubusercontent.com/u/34870689?v=4",
     "profileUrl": "https://github.com/LeoStehlik",
-    "location": "Prague"
+    "location": "Prague & London"
   },
-  "location": null,
+  "location": {
+    "id": "london",
+    "label": "London, United Kingdom",
+    "lat": 51.5072,
+    "lon": -0.1276,
+    "source": "github_profile"
+  },
   "related": [
     {
       "slug": "morluto-rea",
       "displayName": "morluto/rea",
-      "stars": 515591,
+      "stars": 517165,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "mattpocock-skills",
       "displayName": "mattpocock/skills",
-      "stars": 360747,
+      "stars": 362345,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "obra-brainstorming",
       "displayName": "obra/brainstorming",
-      "stars": 345575,
+      "stars": 346096,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "dietrichgebert-ponytail",
       "displayName": "DietrichGebert/ponytail",
-      "stars": 221869,
+      "stars": 222659,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
       "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 175762,
+      "stars": 176614,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "leonxlnx-taste-skill",
       "displayName": "Leonxlnx/taste-skill",
-      "stars": 135025,
+      "stars": 135468,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "panniantong-agent-reach",
       "displayName": "Panniantong/Agent-Reach",
-      "stars": 130206,
+      "stars": 131233,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     },
     {
       "slug": "thedotmack-claude-mem",
       "displayName": "thedotmack/claude-mem",
-      "stars": 124556,
+      "stars": 124674,
       "relation": "shared_tag",
       "evidence": "Community Skills"
     }
   ],
   "mapLocation": {
-    "id": "virtual-bengaluru",
-    "label": "Global Skill Market / Bengaluru / Community Skills",
-    "lat": 12.9716,
-    "lon": 77.5946,
-    "source": "virtual_market"
+    "id": "london",
+    "label": "London, United Kingdom",
+    "lat": 51.5072,
+    "lon": -0.1276,
+    "source": "github_profile"
   }
 }

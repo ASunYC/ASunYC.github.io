@@ -15,30 +15,24 @@
   "updatedAt": "2026-04-09",
   "author": {
     "login": "Cyh29hao",
-    "name": "G.V.C",
+    "name": "GVC",
     "avatarUrl": "https://avatars.githubusercontent.com/u/249447290?v=4",
     "profileUrl": "https://github.com/Cyh29hao",
-    "location": "Shanghai, China"
+    "location": ""
   },
-  "location": {
-    "id": "shanghai",
-    "label": "shanghai,China",
-    "lat": 31.2304,
-    "lon": 121.4737,
-    "source": "github_profile"
-  },
+  "location": null,
   "related": [
     {
       "slug": "therealxiaomanchu-ex-skill",
       "displayName": "therealXiaomanChu/ex-skill",
-      "stars": 6738,
+      "stars": 6739,
       "relation": "shared_tag",
       "evidence": "EverythingSkill / Relationship"
     },
     {
       "slug": "hotcoffeeshake-tong-jincheng-skill",
       "displayName": "hotcoffeeshake/tong-jincheng-skill",
-      "stars": 3047,
+      "stars": 3045,
       "relation": "shared_tag",
       "evidence": "EverythingSkill / Relationship"
     },
@@ -86,10 +80,10 @@
     }
   ],
   "mapLocation": {
-    "id": "shanghai",
-    "label": "shanghai,China",
-    "lat": 31.2304,
-    "lon": 121.4737,
-    "source": "github_profile"
+    "id": "virtual-berlin",
+    "label": "Global Skill Market / Berlin / EverythingSkill / Relationship",
+    "lat": 52.52,
+    "lon": 13.405,
+    "source": "virtual_market"
   }
 }
