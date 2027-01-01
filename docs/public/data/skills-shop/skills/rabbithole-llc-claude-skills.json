@@ -1,0 +1,89 @@
+{
+  "id": "skill:rabbithole-llc-claude-skills",
+  "slug": "rabbithole-llc-claude-skills",
+  "name": "claude-skills",
+  "displayName": "Rabbithole-llc/claude-skills",
+  "description": "Seven human-in-the-loop business operations skills for Claude and Claude Code",
+  "stars": 0,
+  "category": "Community Skills",
+  "source": "voltagent",
+  "url": "https://github.com/Rabbithole-llc/claude-skills",
+  "githubRepo": "Rabbithole-llc/claude-skills",
+  "readme": "# Claude Skills by Rabbithole Labs\n\nPlug-and-play skills for Claude that do real work for your business. No code.\n\n| Day | Skill | What it does | Download |\n|---|---|---|---|\n| 1 | **business-brain** | Claude interviews you and builds files so every chat knows what you sell, who you sell to, how you charge, how you talk and what you're working toward. Say \"update my business brain\" any time | [business-brain.zip](https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/business-brain.zip) |\n| 3 | **reply-drafter** | Finds customer emails waiting on you and drafts replies in your voice | [reply-drafter.zip](https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/reply-drafter.zip) |\n| 4 | **follow-up** | Finds quotes, leads, unpaid invoices and past customers that went quiet, and drafts the nudge | [follow-up.zip](https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/follow-up.zip) |\n| 5 | **repurpose** | Turns one video or transcript into a week of posts | [repurpose.zip](https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/repurpose.zip) |\n| + | **hooks** | Turns 10 viral videos from your niche into 30 hooks for your business and picks the 5 to film first | [hooks.zip](https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/hooks.zip) |\n| 6 | **daily-brief** | A weekday morning brief (calendar, replies waiting, follow-ups, today's one thing) that runs on its own | [daily-brief.zip](https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/daily-brief.zip) |\n| 7 | **brain-score** | Scores your setup out of 100 across Know, Connect, Do and Run, with the top 3 fixes | [brain-score.zip](https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/brain-score.zip) |\n\nDay 2 is connecting Gmail, Google Calendar and Google Drive under Plugins → Connectors (no skill needed).\n\nAll skills draft for you to review; none of them send emails or change anything on their own.\n\nMore skills are added regularly.\n\n## Install (Claude app or claude.ai, on a computer)\n\nNo download needed:\n\n1. In Claude, click **Customize** → **Plugins** → **Add** → **Add marketplace**.\n2. Paste `Rabbithole-llc/claude-skills` and add it.\n3. Click **Install** on the one you want (for example **Viral Hooks** or **Week of Posts**), or install **My Business Kit** to get all seven.\n\nThen start a new chat and ask for it, e.g. \"Set up my business brain.\" Skills need a paid plan (Pro or above).\n\n**Or upload a file:** download a skill's `.zip` from the table above (don't unzip it), then **Customize** → **Plugins** → **Add** → **Upload plugin**.\n\n## Claude Code or Cowork: the My Business kit\n\nDownload **[my-business-kit.zip](https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/my-business-kit.zip)**, unzip it, open the `My Business` folder in Claude Code or Cowork, and say \"Set up my business brain.\" All skills are already inside `.claude/skills/` (Claude Code picks them up; if Cowork doesn't list them, add them under Plugins → Add).\n\nOr install all seven in Claude Code with one command:\n\n```\n/plugin install my-business-kit --marketplace Rabbithole-llc/claude-skills\n```\n\nOr copy any skill folder into `~/.claude/skills/` yourself.\n\n## For maintainers\n\n`./package.sh` builds `dist/<skill>.zip` with the layout Claude's upload expects (`<skill>/SKILL.md` at the root), plus `dist/my-business-kit.zip` from `kit-template/` and every skill. Attach those zips to a GitHub Release; the links above always point at the latest release.\n\n---\n\n## Companion Hosted MCP Plugin (Social Media & Instagram DMs)\n\nLooking to let Claude schedule posts across 21 social networks or run official-API Instagram DM automations directly? Install **[Postkey for Claude](https://github.com/Rabbithole-llc/postkey-claude-plugin)** ([Claude setup guide](https://postkey.pro/ai-agents/claude) · [MCP docs](https://postkey.pro/docs/mcp) · [Nonprofit & student discounts](https://postkey.pro/for/nonprofits)).\n\n---\n\nMade by Austin White · [Rabbithole AI](https://rabbithole.pro) (San Juan, Puerto Rico)\n",
+  "readmeHtml": "<h1>Claude Skills by Rabbithole Labs</h1>\n<p>Plug-and-play skills for Claude that do real work for your business. No code.</p>\n<p>| Day | Skill | What it does | Download |</p>\n<p>|---|---|---|---|</p>\n<p>| 1 | <strong>business-brain</strong> | Claude interviews you and builds files so every chat knows what you sell, who you sell to, how you charge, how you talk and what you're working toward. Say \"update my business brain\" any time | <a href=\"https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/business-brain.zip\" target=\"_blank\" rel=\"noreferrer\">business-brain.zip</a> |</p>\n<p>| 3 | <strong>reply-drafter</strong> | Finds customer emails waiting on you and drafts replies in your voice | <a href=\"https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/reply-drafter.zip\" target=\"_blank\" rel=\"noreferrer\">reply-drafter.zip</a> |</p>\n<p>| 4 | <strong>follow-up</strong> | Finds quotes, leads, unpaid invoices and past customers that went quiet, and drafts the nudge | <a href=\"https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/follow-up.zip\" target=\"_blank\" rel=\"noreferrer\">follow-up.zip</a> |</p>\n<p>| 5 | <strong>repurpose</strong> | Turns one video or transcript into a week of posts | <a href=\"https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/repurpose.zip\" target=\"_blank\" rel=\"noreferrer\">repurpose.zip</a> |</p>\n<p>| + | <strong>hooks</strong> | Turns 10 viral videos from your niche into 30 hooks for your business and picks the 5 to film first | <a href=\"https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/hooks.zip\" target=\"_blank\" rel=\"noreferrer\">hooks.zip</a> |</p>\n<p>| 6 | <strong>daily-brief</strong> | A weekday morning brief (calendar, replies waiting, follow-ups, today's one thing) that runs on its own | <a href=\"https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/daily-brief.zip\" target=\"_blank\" rel=\"noreferrer\">daily-brief.zip</a> |</p>\n<p>| 7 | <strong>brain-score</strong> | Scores your setup out of 100 across Know, Connect, Do and Run, with the top 3 fixes | <a href=\"https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/brain-score.zip\" target=\"_blank\" rel=\"noreferrer\">brain-score.zip</a> |</p>\n<p>Day 2 is connecting Gmail, Google Calendar and Google Drive under Plugins → Connectors (no skill needed).</p>\n<p>All skills draft for you to review; none of them send emails or change anything on their own.</p>\n<p>More skills are added regularly.</p>\n<h2>Install (Claude app or claude.ai, on a computer)</h2>\n<p>No download needed:</p>\n<p>1. In Claude, click <strong>Customize</strong> → <strong>Plugins</strong> → <strong>Add</strong> → <strong>Add marketplace</strong>.</p>\n<p>2. Paste <code>Rabbithole-llc/claude-skills</code> and add it.</p>\n<p>3. Click <strong>Install</strong> on the one you want (for example <strong>Viral Hooks</strong> or <strong>Week of Posts</strong>), or install <strong>My Business Kit</strong> to get all seven.</p>\n<p>Then start a new chat and ask for it, e.g. \"Set up my business brain.\" Skills need a paid plan (Pro or above).</p>\n<p><strong>Or upload a file:</strong> download a skill's <code>.zip</code> from the table above (don't unzip it), then <strong>Customize</strong> → <strong>Plugins</strong> → <strong>Add</strong> → <strong>Upload plugin</strong>.</p>\n<h2>Claude Code or Cowork: the My Business kit</h2>\n<p>Download <strong><a href=\"https://github.com/Rabbithole-llc/claude-skills/releases/latest/download/my-business-kit.zip\" target=\"_blank\" rel=\"noreferrer\">my-business-kit.zip</a></strong>, unzip it, open the <code>My Business</code> folder in Claude Code or Cowork, and say \"Set up my business brain.\" All skills are already inside <code>.claude/skills/</code> (Claude Code picks them up; if Cowork doesn't list them, add them under Plugins → Add).</p>\n<p>Or install all seven in Claude Code with one command:</p>\n<pre><code>\n/plugin install my-business-kit --marketplace Rabbithole-llc/claude-skills\n\n</code></pre>\n<p>Or copy any skill folder into <code>~/.claude/skills/</code> yourself.</p>\n<h2>For maintainers</h2>\n<p><code>./package.sh</code> builds <code>dist/&lt;skill&gt;.zip</code> with the layout Claude's upload expects (<code>&lt;skill&gt;/SKILL.md</code> at the root), plus <code>dist/my-business-kit.zip</code> from <code>kit-template/</code> and every skill. Attach those zips to a GitHub Release; the links above always point at the latest release.</p>\n<p>---</p>\n<h2>Companion Hosted MCP Plugin (Social Media &amp; Instagram DMs)</h2>\n<p>Looking to let Claude schedule posts across 21 social networks or run official-API Instagram DM automations directly? Install <strong><a href=\"https://github.com/Rabbithole-llc/postkey-claude-plugin\" target=\"_blank\" rel=\"noreferrer\">Postkey for Claude</a></strong> (<a href=\"https://postkey.pro/ai-agents/claude\" target=\"_blank\" rel=\"noreferrer\">Claude setup guide</a> · <a href=\"https://postkey.pro/docs/mcp\" target=\"_blank\" rel=\"noreferrer\">MCP docs</a> · <a href=\"https://postkey.pro/for/nonprofits\" target=\"_blank\" rel=\"noreferrer\">Nonprofit &amp; student discounts</a>).</p>\n<p>---</p>\n<p>Made by Austin White · <a href=\"https://rabbithole.pro\" target=\"_blank\" rel=\"noreferrer\">Rabbithole AI</a> (San Juan, Puerto Rico)</p>",
+  "skillMd": "",
+  "updatedAt": "2026-12-29T03:44:43Z",
+  "author": {
+    "login": "Rabbithole-llc",
+    "name": "Rabbithole AI",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/272675665?v=4",
+    "profileUrl": "https://github.com/Rabbithole-llc",
+    "location": "San Juan, Puerto Rico"
+  },
+  "location": null,
+  "related": [
+    {
+      "slug": "rabbithole-llc-postkey-mcp",
+      "displayName": "Rabbithole-llc/postkey-mcp",
+      "stars": 1,
+      "relation": "source_overlap",
+      "evidence": "author:Rabbithole-llc"
+    },
+    {
+      "slug": "morluto-rea",
+      "displayName": "morluto/rea",
+      "stars": 518344,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "mattpocock-skills",
+      "displayName": "mattpocock/skills",
+      "stars": 363572,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "obra-brainstorming",
+      "displayName": "obra/brainstorming",
+      "stars": 346567,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "dietrichgebert-ponytail",
+      "displayName": "DietrichGebert/ponytail",
+      "stars": 223222,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 177339,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "leonxlnx-taste-skill",
+      "displayName": "Leonxlnx/taste-skill",
+      "stars": 135920,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    },
+    {
+      "slug": "panniantong-agent-reach",
+      "displayName": "Panniantong/Agent-Reach",
+      "stars": 131766,
+      "relation": "shared_tag",
+      "evidence": "Community Skills"
+    }
+  ],
+  "mapLocation": {
+    "id": "virtual-new-york",
+    "label": "Global Skill Market / New York / Community Skills",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "source": "virtual_market"
+  }
+}
