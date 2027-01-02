@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:43:04.794Z",
+  "generatedAt": "2027-01-02T00:48:15.135Z",
   "totalSkills": 1476,
   "mappedSkills": 1476,
   "realMappedSkills": 515,
@@ -16,7 +16,7 @@
         {
           "slug": "morluto-rea",
           "displayName": "morluto/rea",
-          "stars": 518344,
+          "stars": 519439,
           "category": "Community Skills",
           "description": "Reverse-engineer binaries, applications, and runtimes with REA",
           "locationSource": "virtual_market"
@@ -24,7 +24,7 @@
         {
           "slug": "zarazhangrui-frontend-slides",
           "displayName": "zarazhangrui/frontend-slides",
-          "stars": 35359,
+          "stars": 35401,
           "category": "Community Skills",
           "description": "Generate animation-rich HTML presentations with visual style previews",
           "locationSource": "virtual_market"
@@ -32,7 +32,7 @@
         {
           "slug": "ibelick-ui-skills",
           "displayName": "ibelick/ui-skills",
-          "stars": 12819,
+          "stars": 12841,
           "category": "Community Skills",
           "description": "Opinionated, evolving constraints to guide agents when building interfaces",
           "locationSource": "virtual_market"
@@ -40,7 +40,7 @@
         {
           "slug": "caru-ini-stack-diagram",
           "displayName": "caru-ini/stack-diagram",
-          "stars": 3426,
+          "stars": 3431,
           "category": "Community Skills",
           "description": "Architecture diagrams of your stack with official logos",
           "locationSource": "github_profile"
@@ -48,7 +48,7 @@
         {
           "slug": "komako-workshop-stringers",
           "displayName": "komako-workshop/stringers",
-          "stars": 2701,
+          "stars": 2753,
           "category": "Community Skills",
           "description": "Research mobile apps and run local App Store preflight",
           "locationSource": "virtual_market"
@@ -56,7 +56,7 @@
         {
           "slug": "antonbabenko-terraform-skill",
           "displayName": "antonbabenko/terraform-skill",
-          "stars": 2551,
+          "stars": 2552,
           "category": "Community Skills",
           "description": "Terraform and OpenTofu patterns: testing, modules, state, CI/CD.",
           "locationSource": "virtual_market"
@@ -72,7 +72,7 @@
         {
           "slug": "nb-corp-gpt-with-taste",
           "displayName": "NB-Corp/gpt-with-taste",
-          "stars": 1198,
+          "stars": 1199,
           "category": "Community Skills",
           "description": "Plain-language coding rules and judgment calibration for GPT-6.2",
           "locationSource": "virtual_market"
@@ -80,7 +80,7 @@
         {
           "slug": "plasma-ai-fractal",
           "displayName": "plasma-ai/fractal",
-          "stars": 808,
+          "stars": 809,
           "category": "Community Skills",
           "description": "Bounded hierarchical agent loops in isolated git worktrees",
           "locationSource": "virtual_market"
@@ -120,7 +120,7 @@
         {
           "slug": "swaylq-master-skill",
           "displayName": "swaylq/master-skill",
-          "stars": 255,
+          "stars": 256,
           "category": "Persona Distill Skills",
           "description": "从一个具体行业的从业经验中提炼判断方式、决策框架与工具习惯，形成可复用的方法论 skill。",
           "locationSource": "virtual_market"
@@ -144,7 +144,7 @@
         {
           "slug": "koloyaaa-foreign-academic-translator",
           "displayName": "Koloyaaa/foreign-academic-translator",
-          "stars": 195,
+          "stars": 196,
           "category": "Community Skills",
           "description": "Translate foreign academic handouts into Chinese with subject glossaries",
           "locationSource": "virtual_market"
@@ -152,7 +152,7 @@
         {
           "slug": "nagisanzenin-claude-code-production-grade-plugin",
           "displayName": "nagisanzenin/claude-code-production-grade-plugin",
-          "stars": 185,
+          "stars": 186,
           "category": "Skills by Binance",
           "description": "Claude Code plugin with 14 bundled skills that run a multi-agent pipeline from idea to production-ready SaaS",
           "locationSource": "virtual_market"
@@ -168,7 +168,7 @@
         {
           "slug": "tronghieu-agent-skills",
           "displayName": "tronghieu/agent-skills",
-          "stars": 146,
+          "stars": 147,
           "category": "Community Skills",
           "description": "18 method-driven skills for knowledge work: strategy, research, writing",
           "locationSource": "virtual_market"
@@ -214,19 +214,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "0xheycat-isometric-game-skills",
+          "displayName": "0xheycat/isometric-game-skills",
+          "stars": 76,
+          "category": "Skills by Binance",
+          "description": "20 agent-ready skills for isometric game dev: ComfyUI art pipeline, terrain, sprites, renderer, pathfinding, and more",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "sametbrr-llm-wiki-manager",
           "displayName": "sametbrr/llm-wiki-manager",
           "stars": 75,
           "category": "Community Skills",
           "description": "Persistent LLM-managed personal wiki — the model writes, cross-references, and maintains the knowledge base while you curate sources. Implements Karpathy's LLM Wiki pattern with 8 operating modes.",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "0xheycat-isometric-game-skills",
-          "displayName": "0xheycat/isometric-game-skills",
-          "stars": 75,
-          "category": "Skills by Binance",
-          "description": "20 agent-ready skills for isometric game dev: ComfyUI art pipeline, terrain, sprites, renderer, pathfinding, and more",
           "locationSource": "virtual_market"
         },
         {
@@ -272,7 +272,7 @@
         {
           "slug": "radres-call-me",
           "displayName": "radres/call-me",
-          "stars": 63,
+          "stars": 64,
           "category": "Community Skills",
           "description": "Agent phones your iPhone and returns your spoken answer",
           "locationSource": "virtual_market"
@@ -673,7 +673,7 @@
       "topSkill": {
         "slug": "morluto-rea",
         "displayName": "morluto/rea",
-        "stars": 518344,
+        "stars": 519439,
         "category": "Community Skills",
         "description": "Reverse-engineer binaries, applications, and runtimes with REA",
         "locationSource": "virtual_market"
@@ -691,7 +691,7 @@
         {
           "slug": "mattpocock-skills",
           "displayName": "mattpocock/skills",
-          "stars": 363572,
+          "stars": 364776,
           "category": "Community Skills",
           "description": "17 dev workflow skills: PRD writing, TDD, codebase architecture, git guardrails, issue triage, refactoring plans, and more",
           "locationSource": "virtual_market"
@@ -699,7 +699,7 @@
         {
           "slug": "aaron-he-zhu-aaron-marketing-skills",
           "displayName": "aaron-he-zhu/aaron-marketing-skills",
-          "stars": 3338,
+          "stars": 3344,
           "category": "Community Skills",
           "description": "69 marketing skills across SEO/GEO, influencer, paid ads, and email on one shared contract, with 5 benchmark-driven auditor gates (CORE-EEAT, CITE, C³, ROAS, SEND) and keyless data connectors",
           "locationSource": "virtual_market"
@@ -707,7 +707,7 @@
         {
           "slug": "appeeky-aso-skills",
           "displayName": "appeeky/aso-skills",
-          "stars": 2482,
+          "stars": 2485,
           "category": "Community Skills",
           "description": "30+ App Store Optimization skills for keyword research, metadata optimization, competitor analysis, creative optimization, and mobile growth strategies via Appeeky API",
           "locationSource": "virtual_market"
@@ -715,7 +715,7 @@
         {
           "slug": "bklit-bklit-ui",
           "displayName": "bklit/bklit-ui",
-          "stars": 2370,
+          "stars": 2376,
           "category": "Community Skills",
           "description": "Build, theme and migrate animated React charts with Bklit UI",
           "locationSource": "virtual_market"
@@ -723,7 +723,7 @@
         {
           "slug": "jaypokale-chisle",
           "displayName": "JayPokale/chisle",
-          "stars": 1415,
+          "stars": 1417,
           "category": "Community Skills",
           "description": "Cuts agent tokens: terse prose, lean code, trimmed tool output",
           "locationSource": "virtual_market"
@@ -731,7 +731,7 @@
         {
           "slug": "conorluddy-ios-simulator-skill",
           "displayName": "conorluddy/ios-simulator-skill",
-          "stars": 1388,
+          "stars": 1390,
           "category": "Community Skills",
           "description": "Control iOS Simulator",
           "locationSource": "virtual_market"
@@ -739,7 +739,7 @@
         {
           "slug": "komako-workshop-digital-oracle",
           "displayName": "komako-workshop/digital-oracle",
-          "stars": 1177,
+          "stars": 1185,
           "category": "Community Skills",
           "description": "Compares Polymarket and Kalshi odds with macroeconomic indicators",
           "locationSource": "virtual_market"
@@ -755,7 +755,7 @@
         {
           "slug": "educlopez-ui-craft",
           "displayName": "educlopez/ui-craft",
-          "stars": 543,
+          "stars": 546,
           "category": "Community Skills",
           "description": "Design judgment for AI agents: detects generic UI, scores screens",
           "locationSource": "virtual_market"
@@ -763,7 +763,7 @@
         {
           "slug": "iart-ai-motion-design-skills",
           "displayName": "iart-ai/motion-design-skills",
-          "stars": 484,
+          "stars": 488,
           "category": "Skills by Binance",
           "description": "Nine motion design skills: After Effects, logo animation, Remotion, beat-sync editing and more",
           "locationSource": "virtual_market"
@@ -771,7 +771,7 @@
         {
           "slug": "makson179-bello",
           "displayName": "Makson179/bello",
-          "stars": 449,
+          "stars": 450,
           "category": "Community Skills",
           "description": "Delegate coding to Bello with supervisor, reviewer and adversary roles",
           "locationSource": "virtual_market"
@@ -795,7 +795,7 @@
         {
           "slug": "9929y-mesh-gradient-generation",
           "displayName": "9929y/mesh-gradient-generation",
-          "stars": 266,
+          "stars": 271,
           "category": "Community Skills",
           "description": "Create editable mesh gradients with Figma and SVG workflows",
           "locationSource": "virtual_market"
@@ -811,7 +811,7 @@
         {
           "slug": "krocean-pphtml-bd",
           "displayName": "Krocean/PPHTML-BD",
-          "stars": 225,
+          "stars": 227,
           "category": "Community Skills",
           "description": "Run interactive HTML pages inside PowerPoint slide shows",
           "locationSource": "virtual_market"
@@ -819,7 +819,7 @@
         {
           "slug": "funboy322-avoid-ai-design",
           "displayName": "funboy322/avoid-ai-design",
-          "stars": 207,
+          "stars": 210,
           "category": "Community Skills",
           "description": "Audits AI-generated frontend for 90 design tells, with a scanner",
           "locationSource": "virtual_market"
@@ -843,7 +843,7 @@
         {
           "slug": "mearlhq-mearl",
           "displayName": "mearlhq/mearl",
-          "stars": 167,
+          "stars": 168,
           "category": "Community Skills",
           "description": "Automate logged-in Chrome, live-mock APIs, control desktop and mobile",
           "locationSource": "virtual_market"
@@ -931,7 +931,7 @@
         {
           "slug": "hermoso-ai-hermoso",
           "displayName": "hermoso-ai/hermoso",
-          "stars": 46,
+          "stars": 48,
           "category": "Community Skills",
           "description": "Ad research, image and video ads, posting, campaign management",
           "locationSource": "virtual_market"
@@ -1049,19 +1049,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "avalonreset-cto-legends",
+          "displayName": "avalonreset/cto-legends",
+          "stars": 14,
+          "category": "Community Skills",
+          "description": "Single-skill CLI router loading isolated agent modules on demand",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "karero-croftweaver",
           "displayName": "karero/croftweaver",
           "stars": 13,
           "category": "Community Skills",
           "description": "Builds small-business websites, then keeps improving their SEO and GEO",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "avalonreset-cto-legends",
-          "displayName": "avalonreset/cto-legends",
-          "stars": 13,
-          "category": "Community Skills",
-          "description": "Single-skill CLI router loading isolated agent modules on demand",
           "locationSource": "virtual_market"
         },
         {
@@ -1324,7 +1324,7 @@
       "topSkill": {
         "slug": "mattpocock-skills",
         "displayName": "mattpocock/skills",
-        "stars": 363572,
+        "stars": 364776,
         "category": "Community Skills",
         "description": "17 dev workflow skills: PRD writing, TDD, codebase architecture, git guardrails, issue triage, refactoring plans, and more",
         "locationSource": "virtual_market"
@@ -1342,7 +1342,7 @@
         {
           "slug": "obra-brainstorming",
           "displayName": "obra/brainstorming",
-          "stars": 346567,
+          "stars": 346984,
           "category": "Community Skills",
           "description": "Generate and explore ideas",
           "locationSource": "github_profile"
@@ -1359,7 +1359,7 @@
       "topSkill": {
         "slug": "obra-brainstorming",
         "displayName": "obra/brainstorming",
-        "stars": 346567,
+        "stars": 346984,
         "category": "Community Skills",
         "description": "Generate and explore ideas",
         "locationSource": "github_profile"
@@ -1377,7 +1377,7 @@
         {
           "slug": "dietrichgebert-ponytail",
           "displayName": "DietrichGebert/ponytail",
-          "stars": 223222,
+          "stars": 223852,
           "category": "Community Skills",
           "description": "Simplify code by stripping unnecessary complexity",
           "locationSource": "virtual_market"
@@ -1385,7 +1385,7 @@
         {
           "slug": "tt-a1i-archify",
           "displayName": "tt-a1i/archify",
-          "stars": 116287,
+          "stars": 116788,
           "category": "Community Skills",
           "description": "Ten interactive HTML diagram types and explainers for anything",
           "locationSource": "virtual_market"
@@ -1393,7 +1393,7 @@
         {
           "slug": "kkkkhazix-aihot",
           "displayName": "kkkkhazix/aihot",
-          "stars": 25008,
+          "stars": 25030,
           "category": "Skills by Binance",
           "description": "Query Chinese AI news, current topics, and daily briefs from AIHOT through anonymous read-only requests; retain dates and original-source links. [Service terms](https://aihot.news/terms) apply separately from the MIT-licensed skill.",
           "locationSource": "virtual_market"
@@ -1401,7 +1401,7 @@
         {
           "slug": "scrapecreators-social-media-research-skills",
           "displayName": "ScrapeCreators/social-media-research-skills",
-          "stars": 10496,
+          "stars": 10532,
           "category": "Community Skills",
           "description": "Research social outliers, comments, competitors, ads, and trends",
           "locationSource": "virtual_market"
@@ -1409,7 +1409,7 @@
         {
           "slug": "huangchihhungleo-claude-real-video",
           "displayName": "HUANGCHIHHUNGLeo/claude-real-video",
-          "stars": 2504,
+          "stars": 2505,
           "category": "Community Skills",
           "description": "Scene-aware keyframes plus transcripts so any LLM watches videos",
           "locationSource": "virtual_market"
@@ -1417,7 +1417,7 @@
         {
           "slug": "fanzr-arch-numerology-skill",
           "displayName": "FANzR-arch/Numerologist_skills",
-          "stars": 2433,
+          "stars": 2440,
           "category": "EverythingSkill / Mystical",
           "description": "Qimen Dunjia & Zi Wei Dou Shu — reduced hallucination, fixed charting steps.",
           "locationSource": "virtual_market"
@@ -1425,7 +1425,7 @@
         {
           "slug": "mims-harvard-tooluniverse",
           "displayName": "mims-harvard/ToolUniverse",
-          "stars": 1992,
+          "stars": 1993,
           "category": "Community Skills",
           "description": "Biomedical research skills for drug discovery, oncology and rare disease",
           "locationSource": "virtual_market"
@@ -1433,7 +1433,7 @@
         {
           "slug": "first-fluke-oh-my-agent",
           "displayName": "first-fluke/oh-my-agent",
-          "stars": 1557,
+          "stars": 1558,
           "category": "Community Skills",
           "description": "Harness skills linked into Claude Code, Codex, Cursor and more",
           "locationSource": "virtual_market"
@@ -1457,7 +1457,7 @@
         {
           "slug": "zhulinsen-alphasift",
           "displayName": "ZhuLinsen/alphasift",
-          "stars": 866,
+          "stars": 870,
           "category": "Community Skills",
           "description": "Quantitative stock screener across seven exchanges with filing guardrails",
           "locationSource": "virtual_market"
@@ -1465,7 +1465,7 @@
         {
           "slug": "bitwize-music-studio-claude-ai-music-skills",
           "displayName": "bitwize-music-studio/claude-ai-music-skills",
-          "stars": 819,
+          "stars": 820,
           "category": "Community Skills",
           "description": "Full-lifecycle AI music album production",
           "locationSource": "virtual_market"
@@ -1473,7 +1473,7 @@
         {
           "slug": "assafkip-claudemy",
           "displayName": "assafkip/claudemy",
-          "stars": 764,
+          "stars": 766,
           "category": "Community Skills",
           "description": "Any topic into 2-minute audio lessons with cited sources",
           "locationSource": "virtual_market"
@@ -1559,19 +1559,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "mikrotik-mcp-mikrotik-mcp",
+          "displayName": "mikrotik-mcp/mikrotik-mcp",
+          "stars": 58,
+          "category": "Skills by Binance",
+          "description": "Select a MikroTik router, inspect its state and verify changes with the bundled MCP server",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "jakedahn-pomodoro",
           "displayName": "jakedahn/pomodoro",
           "stars": 56,
           "category": "Skills by Binance",
           "description": "System Skill Pattern — skills that remember and improve",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "mikrotik-mcp-mikrotik-mcp",
-          "displayName": "mikrotik-mcp/mikrotik-mcp",
-          "stars": 55,
-          "category": "Skills by Binance",
-          "description": "Select a MikroTik router, inspect its state and verify changes with the bundled MCP server",
           "locationSource": "virtual_market"
         },
         {
@@ -1631,19 +1631,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "yinnho-diting",
+          "displayName": "yinnho/diting",
+          "stars": 32,
+          "category": "Community Skills",
+          "description": "Rust web engine for agents: rendering, search, extraction, no Chromium",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "kinlace-parent-recap",
           "displayName": "kinlace/parent-recap",
           "stars": 31,
           "category": "Community Skills",
           "description": "Evening email brief of Finnish school, daycare and club messages",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "yinnho-diting",
-          "displayName": "yinnho/diting",
-          "stars": 31,
-          "category": "Community Skills",
-          "description": "Rust web engine for agents: rendering, search, extraction, no Chromium",
           "locationSource": "virtual_market"
         },
         {
@@ -2018,7 +2018,7 @@
       "topSkill": {
         "slug": "dietrichgebert-ponytail",
         "displayName": "DietrichGebert/ponytail",
-        "stars": 223222,
+        "stars": 223852,
         "category": "Community Skills",
         "description": "Simplify code by stripping unnecessary complexity",
         "locationSource": "virtual_market"
@@ -2036,7 +2036,7 @@
         {
           "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
           "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "stars": 177339,
+          "stars": 177957,
           "category": "Community Skills",
           "description": "UI/UX design patterns and best practices",
           "locationSource": "virtual_market"
@@ -2044,7 +2044,7 @@
         {
           "slug": "thedotmack-claude-mem",
           "displayName": "thedotmack/claude-mem",
-          "stars": 124787,
+          "stars": 124888,
           "category": "Community Skills",
           "description": "Compresses and persists agent memory across sessions",
           "locationSource": "virtual_market"
@@ -2052,7 +2052,7 @@
         {
           "slug": "cloudflare-security-audit-skill",
           "displayName": "cloudflare/security-audit-skill",
-          "stars": 91543,
+          "stars": 91685,
           "category": "Official Skills by",
           "description": "Multi-phase security audits with independently verified, machine-readable findings",
           "locationSource": "github_profile"
@@ -2060,7 +2060,7 @@
         {
           "slug": "blader-humanizer",
           "displayName": "blader/humanizer",
-          "stars": 86302,
+          "stars": 86541,
           "category": "Community Skills",
           "description": "Remove signs of AI-generated writing from text, making it sound more natural and human",
           "locationSource": "github_profile"
@@ -2068,7 +2068,7 @@
         {
           "slug": "cloudai-x-threejs-skills",
           "displayName": "CloudAI-X/threejs-skills",
-          "stars": 5925,
+          "stars": 5967,
           "category": "Community Skills",
           "description": "Three.js skills for creating 3D elements and interactive experiences",
           "locationSource": "virtual_market"
@@ -2076,7 +2076,7 @@
         {
           "slug": "goodnight000-api-anything",
           "displayName": "goodnight000/api-anything",
-          "stars": 4834,
+          "stars": 4859,
           "category": "Community Skills",
           "description": "Call websites as JSON APIs instead of driving a browser",
           "locationSource": "virtual_market"
@@ -2084,7 +2084,7 @@
         {
           "slug": "illyism-seo-skills",
           "displayName": "Illyism/seo-skills",
-          "stars": 2750,
+          "stars": 2753,
           "category": "Community Skills",
           "description": "17 SEO skills for audits, titles, content, and GEO",
           "locationSource": "virtual_market"
@@ -2092,7 +2092,7 @@
         {
           "slug": "fournarin-claymation",
           "displayName": "fournarin/claymation",
-          "stars": 2196,
+          "stars": 2297,
           "category": "Community Skills",
           "description": "Make stop-motion clay scenes, loops and games in Three.js",
           "locationSource": "virtual_market"
@@ -2100,7 +2100,7 @@
         {
           "slug": "alexgaoth-find-reverse-engineered",
           "displayName": "alexgaoth/find-reverse-engineered",
-          "stars": 2040,
+          "stars": 2051,
           "category": "Community Skills",
           "description": "Find open-source reverse-engineered tools for closed apps and devices",
           "locationSource": "virtual_market"
@@ -2108,7 +2108,7 @@
         {
           "slug": "nexscope-ai-ecommerce-skills",
           "displayName": "nexscope-ai/eCommerce-Skills",
-          "stars": 2012,
+          "stars": 2020,
           "category": "Community Skills",
           "description": "150+ ecommerce skills for Amazon, Shopify, Etsy, TikTok sellers",
           "locationSource": "virtual_market"
@@ -2116,7 +2116,7 @@
         {
           "slug": "fastcrw-crw",
           "displayName": "fastcrw/crw",
-          "stars": 1433,
+          "stars": 1432,
           "category": "Skills by Binance",
           "description": "Search, scrape, crawl and extract the web with a self-hostable Rust binary and MCP server",
           "locationSource": "virtual_market"
@@ -2124,7 +2124,7 @@
         {
           "slug": "rorkai-app-store-connect-cli-skills",
           "displayName": "rorkai/app-store-connect-cli-skills",
-          "stars": 1214,
+          "stars": 1215,
           "category": "Community Skills",
           "description": "Automate App Store deployments and management using ASC CLI",
           "locationSource": "github_profile"
@@ -2140,7 +2140,7 @@
         {
           "slug": "marvkr-better-design",
           "displayName": "marvkr/better-design",
-          "stars": 653,
+          "stars": 664,
           "category": "Community Skills",
           "description": "Build and review interfaces with Better Design design systems",
           "locationSource": "github_profile"
@@ -2148,7 +2148,7 @@
         {
           "slug": "lynote-ai-ai-tutor",
           "displayName": "lynote-ai/ai-tutor",
-          "stars": 586,
+          "stars": 617,
           "category": "Skills by Binance",
           "description": "Plan source-grounded study sessions with table-driven action permissions",
           "locationSource": "virtual_market"
@@ -2172,7 +2172,7 @@
         {
           "slug": "bmz404-reelcue",
           "displayName": "bmz404/ReelCue",
-          "stars": 307,
+          "stars": 321,
           "category": "Community Skills",
           "description": "Scores videos with reference-guided original music and timed sound effects.",
           "locationSource": "virtual_market"
@@ -2188,7 +2188,7 @@
         {
           "slug": "kiselas-motion-kit",
           "displayName": "kiselas/motion-kit",
-          "stars": 195,
+          "stars": 198,
           "category": "Community Skills",
           "description": "Code-drawn films, explainers and vertical shorts rendered to MP4",
           "locationSource": "virtual_market"
@@ -2228,7 +2228,7 @@
         {
           "slug": "evergreen-it-dev-folio-wiki",
           "displayName": "evergreen-it-dev/folio-wiki",
-          "stars": 140,
+          "stars": 141,
           "category": "Skills by Binance",
           "description": "Read, edit and link pages of a self-hosted Folio workspace (Markdown in Git) over MCP",
           "locationSource": "virtual_market"
@@ -2244,7 +2244,7 @@
         {
           "slug": "voygr-tech-placecall",
           "displayName": "voygr-tech/placecall",
-          "stars": 128,
+          "stars": 129,
           "category": "Community Skills",
           "description": "Calls US businesses by phone and returns outcome and transcript",
           "locationSource": "virtual_market"
@@ -2268,7 +2268,7 @@
         {
           "slug": "muend-geoai-skills",
           "displayName": "muend/geoai-skills",
-          "stars": 97,
+          "stars": 99,
           "category": "Skills by Binance",
           "description": "18 geospatial AI skills: CRS, leakage and validity checks before claims",
           "locationSource": "virtual_market"
@@ -2322,19 +2322,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "kinprove-genealogy-research-recipes",
+          "displayName": "kinprove/genealogy-research-recipes",
+          "stars": 58,
+          "category": "Community Skills",
+          "description": "Fact-checked recipes for DNA evidence and genealogy record searches",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "anzy-renlab-ai-pronounce-word",
           "displayName": "anzy-renlab-ai/pronounce-word",
           "stars": 58,
           "category": "Skills by Binance",
           "description": "Play sourced developer-jargon pronunciations with local TTS, IPA, and contested alternatives",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "kinprove-genealogy-research-recipes",
-          "displayName": "kinprove/genealogy-research-recipes",
-          "stars": 57,
-          "category": "Community Skills",
-          "description": "Fact-checked recipes for DNA evidence and genealogy record searches",
           "locationSource": "virtual_market"
         },
         {
@@ -3685,7 +3685,7 @@
       "topSkill": {
         "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
         "displayName": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "stars": 177339,
+        "stars": 177957,
         "category": "Community Skills",
         "description": "UI/UX design patterns and best practices",
         "locationSource": "virtual_market"
@@ -3703,7 +3703,7 @@
         {
           "slug": "voltagent-awesome-design-md",
           "displayName": "voltagent/awesome-design-md",
-          "stars": 149891,
+          "stars": 150348,
           "category": "How do I know if a skill is safe to use?",
           "description": "Standards and tools for the DESIGN.md protocol.",
           "locationSource": "github_profile"
@@ -3711,7 +3711,7 @@
         {
           "slug": "k-dense-ai-scientific-agent-skills",
           "displayName": "K-Dense-AI/scientific-agent-skills",
-          "stars": 62310,
+          "stars": 62379,
           "category": "Community Skills",
           "description": "Scientific research and analysis skills",
           "locationSource": "github_profile"
@@ -3719,7 +3719,7 @@
         {
           "slug": "voltagent-awesome-openclaw-skills",
           "displayName": "voltagent/awesome-openclaw-skills",
-          "stars": 54551,
+          "stars": 54557,
           "category": "How do I know if a skill is safe to use?",
           "description": "Open source agent skills for OpenClaw.",
           "locationSource": "github_profile"
@@ -3727,7 +3727,7 @@
         {
           "slug": "voltagent-awesome-agent-skills",
           "displayName": "voltagent/awesome-agent-skills",
-          "stars": 38748,
+          "stars": 38770,
           "category": "How do I know if a skill is safe to use?",
           "description": "Large curated list of agent skills from official teams and the community.",
           "locationSource": "github_profile"
@@ -3735,7 +3735,7 @@
         {
           "slug": "google-cloud-agent-platform-skill-registry",
           "displayName": "google/cloud/agent-platform-skill-registry",
-          "stars": 28038,
+          "stars": 28075,
           "category": "TypeScript Skills",
           "description": "Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills.",
           "locationSource": "github_profile"
@@ -3743,7 +3743,7 @@
         {
           "slug": "mnfst-free-llm-apis",
           "displayName": "mnfst/free-llm-apis",
-          "stars": 16140,
+          "stars": 16183,
           "category": "Skills by Binance",
           "description": "Pick a free LLM provider with a permanent free tier and configure the API key",
           "locationSource": "github_profile"
@@ -3751,7 +3751,7 @@
         {
           "slug": "e2e-inc-e2e",
           "displayName": "e2e-inc/e2e",
-          "stars": 15498,
+          "stars": 15511,
           "category": "Community Skills",
           "description": "Write, run and debug end-to-end tests for web and mobile",
           "locationSource": "github_profile"
@@ -3759,7 +3759,7 @@
         {
           "slug": "deadinternetstudios-100x-engineer-skill",
           "displayName": "DeadInternetStudios/100x-engineer-skill",
-          "stars": 12981,
+          "stars": 13455,
           "category": "Community Skills",
           "description": "Agentic engineering with formal verification and independent model review.",
           "locationSource": "github_profile"
@@ -3767,7 +3767,7 @@
         {
           "slug": "testsprite-testsprite-verify",
           "displayName": "TestSprite/testsprite-verify",
-          "stars": 5226,
+          "stars": 5228,
           "category": "Community Skills",
           "description": "Runs TestSprite end-to-end tests after each feature lands",
           "locationSource": "github_profile"
@@ -3775,7 +3775,7 @@
         {
           "slug": "lusor-ai-skills",
           "displayName": "lusor-ai/skills",
-          "stars": 3303,
+          "stars": 3417,
           "category": "Community Skills",
           "description": "Phone app skills for agents on real iPhone and Android",
           "locationSource": "github_profile"
@@ -3783,31 +3783,31 @@
         {
           "slug": "cocoindex-io-ccc",
           "displayName": "cocoindex-io/ccc",
-          "stars": 3030,
+          "stars": 3032,
           "category": "Community Skills",
           "description": "AST-based semantic code search and incremental indexing for coding agents",
           "locationSource": "github_profile"
         },
         {
-          "slug": "cbrock84-headcount",
-          "displayName": "cbrock84/headcount",
-          "stars": 2672,
-          "category": "Community Skills",
-          "description": "Company departments as installable skills, each citing its sources",
-          "locationSource": "github_profile"
-        },
-        {
           "slug": "everyinfra-seo-skills",
           "displayName": "everyinfra/seo-skills",
-          "stars": 2670,
+          "stars": 2709,
           "category": "Community Skills",
           "description": "Open-source SEO and GEO audits, keyword and SERP research",
           "locationSource": "github_profile"
         },
         {
+          "slug": "cbrock84-headcount",
+          "displayName": "cbrock84/headcount",
+          "stars": 2675,
+          "category": "Community Skills",
+          "description": "Company departments as installable skills, each citing its sources",
+          "locationSource": "github_profile"
+        },
+        {
           "slug": "everyinfra-everyinfra-agent-plugins",
           "displayName": "everyinfra/everyinfra-agent-plugins",
-          "stars": 2583,
+          "stars": 2620,
           "category": "Community Skills",
           "description": "Public data from 100+ platforms, web search, CAPTCHA solving",
           "locationSource": "github_profile"
@@ -3815,7 +3815,7 @@
         {
           "slug": "tinyfish-io-use-tinyfish",
           "displayName": "tinyfish-io/use-tinyfish",
-          "stars": 2376,
+          "stars": 2377,
           "category": "Community Skills",
           "description": "Search the web, read pages, and automate websites",
           "locationSource": "github_profile"
@@ -3823,7 +3823,7 @@
         {
           "slug": "gooseworks-ai-goose-skills",
           "displayName": "gooseworks-ai/goose-skills",
-          "stars": 1435,
+          "stars": 1436,
           "category": "Community Skills",
           "description": "125 growth and GTM skills: ads, content, lead gen, SEO",
           "locationSource": "github_profile"
@@ -3831,7 +3831,7 @@
         {
           "slug": "getsentry-agents-md",
           "displayName": "getsentry/agents-md",
-          "stars": 1284,
+          "stars": 1285,
           "category": "Skills by Sentry",
           "description": "Generate and manage AGENTS.md files",
           "locationSource": "github_profile"
@@ -3839,7 +3839,7 @@
         {
           "slug": "continuum-ai-corp-orca-replay",
           "displayName": "Continuum-AI-Corp/orca-replay",
-          "stars": 1253,
+          "stars": 1254,
           "category": "Community Skills",
           "description": "Answer questions about past agent runs from their recordings",
           "locationSource": "github_profile"
@@ -3847,31 +3847,31 @@
         {
           "slug": "product-on-purpose-pm-skills",
           "displayName": "product-on-purpose/pm-skills",
-          "stars": 899,
+          "stars": 898,
           "category": "Product Management Skills by Product on Purpose",
           "description": "68 product management skills covering discovery, definition, delivery, and iteration, with 6 sub-agents and 12 workflows",
           "locationSource": "github_profile"
         },
         {
-          "slug": "sno-ai-sno-station-skills",
-          "displayName": "sno-ai/sno-station-skills",
-          "stars": 893,
-          "category": "Community Skills",
-          "description": "Claude Code and Codex skills: cross-vendor review, quota handoff",
-          "locationSource": "github_profile"
-        },
-        {
           "slug": "affitor-affiliate-skills",
           "displayName": "affitor/affiliate-skills",
-          "stars": 893,
+          "stars": 896,
           "category": "Skills by Binance",
           "description": "52 affiliate marketing skills: program research, content, landing pages, and tracking",
           "locationSource": "github_profile"
         },
         {
+          "slug": "sno-ai-sno-station-skills",
+          "displayName": "sno-ai/sno-station-skills",
+          "stars": 894,
+          "category": "Community Skills",
+          "description": "Claude Code and Codex skills: cross-vendor review, quota handoff",
+          "locationSource": "github_profile"
+        },
+        {
           "slug": "angular-angular-developer",
           "displayName": "angular/angular-developer",
-          "stars": 760,
+          "stars": 762,
           "category": "Official Skills by",
           "description": "Generate Angular code and architectural guidance for components, services, reactivity",
           "locationSource": "github_profile"
@@ -3885,19 +3885,19 @@
           "locationSource": "github_profile"
         },
         {
-          "slug": "openaccountants-openaccountants",
-          "displayName": "openaccountants/openaccountants",
-          "stars": 587,
+          "slug": "lusor-ai-phone-cli",
+          "displayName": "lusor-ai/phone-cli",
+          "stars": 703,
           "category": "Community Skills",
-          "description": "371 tax classification skills across 134 countries",
+          "description": "Control real iPhones (iOS 27+) and Androids via CLI",
           "locationSource": "github_profile"
         },
         {
-          "slug": "lusor-ai-phone-cli",
-          "displayName": "lusor-ai/phone-cli",
-          "stars": 529,
+          "slug": "openaccountants-openaccountants",
+          "displayName": "openaccountants/openaccountants",
+          "stars": 588,
           "category": "Community Skills",
-          "description": "Control real iPhones (iOS 27+) and Androids via CLI",
+          "description": "371 tax classification skills across 134 countries",
           "locationSource": "github_profile"
         },
         {
@@ -3911,7 +3911,7 @@
         {
           "slug": "testdino-hq-playwright-skill",
           "displayName": "testdino-hq/playwright-skill",
-          "stars": 445,
+          "stars": 448,
           "category": "Community Skills",
           "description": "70+ production-tested Playwright automation testing patterns: E2E, POM, CI/CD, migrations, CLI",
           "locationSource": "github_profile"
@@ -3919,7 +3919,7 @@
         {
           "slug": "clickhouse-loom-memory",
           "displayName": "clickhouse/loom-memory",
-          "stars": 414,
+          "stars": 416,
           "category": "Official Skills by",
           "description": "Save and recall ClickHouse Loom memories linked to your code",
           "locationSource": "github_profile"
@@ -3943,7 +3943,7 @@
         {
           "slug": "coderabbitai-skills",
           "displayName": "coderabbitai/skills",
-          "stars": 273,
+          "stars": 275,
           "category": "Community Skills",
           "description": "Code review and PR autofix workflows for coding agents",
           "locationSource": "github_profile"
@@ -3951,9 +3951,17 @@
         {
           "slug": "flatlogic-cadground",
           "displayName": "flatlogic/cadground",
-          "stars": 237,
+          "stars": 238,
           "category": "Skills by Binance",
           "description": "Inspect and measure real-world 3D scans and reconstruct editable CAD with a virtual drone.",
+          "locationSource": "github_profile"
+        },
+        {
+          "slug": "firecrawl-firecrawl",
+          "displayName": "firecrawl/firecrawl",
+          "stars": 224,
+          "category": "Skills by Firecrawl",
+          "description": "Search, scrape, crawl, map, and interact with the web from the Firecrawl CLI",
           "locationSource": "github_profile"
         },
         {
@@ -3962,14 +3970,6 @@
           "stars": 223,
           "category": "Community Skills",
           "description": "Drive your signed-in Chromium browser through FSB's MCP tools",
-          "locationSource": "github_profile"
-        },
-        {
-          "slug": "firecrawl-firecrawl",
-          "displayName": "firecrawl/firecrawl",
-          "stars": 223,
-          "category": "Skills by Firecrawl",
-          "description": "Search, scrape, crawl, map, and interact with the web from the Firecrawl CLI",
           "locationSource": "github_profile"
         },
         {
@@ -3983,7 +3983,7 @@
         {
           "slug": "veniceai-venice-api-overview",
           "displayName": "veniceai/venice-api-overview",
-          "stars": 203,
+          "stars": 205,
           "category": "Official Skills by",
           "description": "API basics, auth modes, pricing, and versioning",
           "locationSource": "github_profile"
@@ -4029,6 +4029,14 @@
           "locationSource": "github_profile"
         },
         {
+          "slug": "varghq-how-to-make-ai-video",
+          "displayName": "varghq/how-to-make-ai-video",
+          "stars": 158,
+          "category": "Skills by Binance",
+          "description": "How to make any AI video: find the skill, the options to show and the steps. No key needed.",
+          "locationSource": "github_profile"
+        },
+        {
           "slug": "hyperfx-ai-marketing-skills",
           "displayName": "hyperfx-ai/marketing-skills",
           "stars": 157,
@@ -4042,14 +4050,6 @@
           "stars": 155,
           "category": "Official Skills by",
           "description": "Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades",
-          "locationSource": "github_profile"
-        },
-        {
-          "slug": "varghq-how-to-make-ai-video",
-          "displayName": "varghq/how-to-make-ai-video",
-          "stars": 155,
-          "category": "Skills by Binance",
-          "description": "How to make any AI video: find the skill, the options to show and the steps. No key needed.",
           "locationSource": "github_profile"
         },
         {
@@ -4103,7 +4103,7 @@
         {
           "slug": "prisma-skills",
           "displayName": "prisma/skills",
-          "stars": 91,
+          "stars": 93,
           "category": "Community Skills",
           "description": "Official Prisma skills: ORM, Postgres, Compute and migrations",
           "locationSource": "github_profile"
@@ -4277,6 +4277,14 @@
           "locationSource": "github_profile"
         },
         {
+          "slug": "virlo-ai-openshortform",
+          "displayName": "Virlo-AI/openshortform",
+          "stars": 15,
+          "category": "Community Skills",
+          "description": "Audit short videos and research trends across social platforms",
+          "locationSource": "github_profile"
+        },
+        {
           "slug": "allxsmith-bestax",
           "displayName": "allxsmith/bestax",
           "stars": 15,
@@ -4290,14 +4298,6 @@
           "stars": 14,
           "category": "Official Skills by",
           "description": "Real-time search tools for Python agents with native support for popular agent SDKs",
-          "locationSource": "github_profile"
-        },
-        {
-          "slug": "virlo-ai-openshortform",
-          "displayName": "Virlo-AI/openshortform",
-          "stars": 14,
-          "category": "Community Skills",
-          "description": "Audit short videos and research trends across social platforms",
           "locationSource": "github_profile"
         },
         {
@@ -5160,7 +5160,7 @@
       "topSkill": {
         "slug": "voltagent-awesome-design-md",
         "displayName": "voltagent/awesome-design-md",
-        "stars": 149891,
+        "stars": 150348,
         "category": "How do I know if a skill is safe to use?",
         "description": "Standards and tools for the DESIGN.md protocol.",
         "locationSource": "github_profile"
@@ -5178,7 +5178,7 @@
         {
           "slug": "leonxlnx-taste-skill",
           "displayName": "Leonxlnx/taste-skill",
-          "stars": 135920,
+          "stars": 136280,
           "category": "Community Skills",
           "description": "High-agency frontend skill that gives AI good taste with tunable design variance, motion intensity, and visual density to stop generic UI slop",
           "locationSource": "virtual_market"
@@ -5186,7 +5186,7 @@
         {
           "slug": "career-ops-hq-career-ops",
           "displayName": "career-ops-hq/career-ops",
-          "stars": 92015,
+          "stars": 92257,
           "category": "Community Skills",
           "description": "Scores jobs against your CV, tailors resumes, tracks applications",
           "locationSource": "virtual_market"
@@ -5194,7 +5194,7 @@
         {
           "slug": "magicuidesign-magic-ui",
           "displayName": "magicuidesign/magic-ui",
-          "stars": 25004,
+          "stars": 25050,
           "category": "Community Skills",
           "description": "Build animated React and Tailwind UIs with Magic UI",
           "locationSource": "virtual_market"
@@ -5202,7 +5202,7 @@
         {
           "slug": "wanshuiyin-auto-claude-code-research-in-sleep",
           "displayName": "wanshuiyin/Auto-claude-code-research-in-sleep",
-          "stars": 21586,
+          "stars": 21610,
           "category": "Community Skills",
           "description": "Autonomous ML research with cross-model review loops and GPU deployment",
           "locationSource": "virtual_market"
@@ -5210,7 +5210,7 @@
         {
           "slug": "dreammis-social-auto-upload",
           "displayName": "dreammis/social-auto-upload",
-          "stars": 17959,
+          "stars": 17969,
           "category": "Community Skills",
           "description": "Cross-platform publishing CLI and skills for 17 social platforms",
           "locationSource": "virtual_market"
@@ -5218,7 +5218,7 @@
         {
           "slug": "kaomei-stickman-video-director",
           "displayName": "kaomei/stickman-video-director",
-          "stars": 15839,
+          "stars": 16085,
           "category": "Skills by Binance",
           "description": "Turn scripts or topics into voiced, captioned 2D stickman videos across 18 visual styles locally.",
           "locationSource": "virtual_market"
@@ -5226,7 +5226,7 @@
         {
           "slug": "deanchensj-jiangshan-atlas",
           "displayName": "deanchensj/jiangshan-atlas",
-          "stars": 11470,
+          "stars": 11497,
           "category": "Skills by Binance",
           "description": "Locate Chinese historical events, classical poems, ancient places, and figure trajectories",
           "locationSource": "virtual_market"
@@ -5234,7 +5234,7 @@
         {
           "slug": "sawyerhood-dev-browser",
           "displayName": "sawyerhood/dev-browser",
-          "stars": 6799,
+          "stars": 6800,
           "category": "Skills by Binance",
           "description": "Web browser capability for agents",
           "locationSource": "virtual_market"
@@ -5242,7 +5242,7 @@
         {
           "slug": "rebelytics-task-observer",
           "displayName": "rebelytics/task-observer",
-          "stars": 4322,
+          "stars": 4329,
           "category": "Community Skills",
           "description": "Meta-skill for continuous skill improvement & automatic skill creation.",
           "locationSource": "virtual_market"
@@ -5250,7 +5250,7 @@
         {
           "slug": "hughyau-qiushi-skill",
           "displayName": "HughYau/qiushi-skill",
-          "stars": 4021,
+          "stars": 4022,
           "category": "EverythingSkill / Tool",
           "description": "One guiding principle + nine methodology weapons distilled from Mao's thought — arm your AI's brain.",
           "locationSource": "virtual_market"
@@ -5258,7 +5258,7 @@
         {
           "slug": "foryourhealth111-pixel-vibe-skills",
           "displayName": "foryourhealth111-pixel/Vibe-Skills",
-          "stars": 3901,
+          "stars": 3903,
           "category": "Community Skills",
           "description": "A skills governed plug-and-play harness for staged, test-driven skill orchestration",
           "locationSource": "virtual_market"
@@ -5266,7 +5266,7 @@
         {
           "slug": "lackeyjb-playwright-skill",
           "displayName": "lackeyjb/playwright-skill",
-          "stars": 3392,
+          "stars": 3393,
           "category": "Community Skills",
           "description": "Browser automation with Playwright",
           "locationSource": "virtual_market"
@@ -5274,7 +5274,7 @@
         {
           "slug": "ericjujianzou-rederive",
           "displayName": "EricJujianZou/rederive",
-          "stars": 2822,
+          "stars": 2830,
           "category": "Community Skills",
           "description": "Understand any codebase by re-designing its decisions from first principles",
           "locationSource": "virtual_market"
@@ -5282,7 +5282,7 @@
         {
           "slug": "ajnart-self-host",
           "displayName": "ajnart/self-host",
-          "stars": 1629,
+          "stars": 1646,
           "category": "Skills by Binance",
           "description": "Agent installs self-hosted apps and sets up admin accounts, API keys and app links",
           "locationSource": "github_profile"
@@ -5290,7 +5290,7 @@
         {
           "slug": "martindelophy-edit-timeline-studio",
           "displayName": "MartinDelophy/edit-timeline-studio",
-          "stars": 1099,
+          "stars": 1102,
           "category": "Community Skills",
           "description": "Create editable video timelines with captions, voiceovers, and verified exports.",
           "locationSource": "virtual_market"
@@ -5298,7 +5298,7 @@
         {
           "slug": "lawve-ai-awesome-legal-skills",
           "displayName": "lawve-ai/awesome-legal-skills",
-          "stars": 1059,
+          "stars": 1060,
           "category": "Community Skills",
           "description": "Curated agent skills for automating legal workflows",
           "locationSource": "virtual_market"
@@ -5330,7 +5330,7 @@
         {
           "slug": "gitroomhq-postiz-agent",
           "displayName": "gitroomhq/postiz-agent",
-          "stars": 635,
+          "stars": 638,
           "category": "Community Skills",
           "description": "Schedule social media posts across 28+ platforms programmatically",
           "locationSource": "virtual_market"
@@ -5354,7 +5354,7 @@
         {
           "slug": "cosmoblk-email-marketing-bible",
           "displayName": "CosmoBlk/email-marketing-bible",
-          "stars": 405,
+          "stars": 407,
           "category": "Community Skills",
           "description": "55K-word email marketing guide as an AI skill",
           "locationSource": "virtual_market"
@@ -5370,7 +5370,7 @@
         {
           "slug": "orwa-mahmoud-nightshift",
           "displayName": "orwa-mahmoud/nightshift",
-          "stars": 367,
+          "stars": 368,
           "category": "Community Skills",
           "description": "Punch list, clock-out gate and receipts for long agent runs",
           "locationSource": "virtual_market"
@@ -5386,7 +5386,7 @@
         {
           "slug": "talkstream-ru-text",
           "displayName": "talkstream/ru-text",
-          "stars": 331,
+          "stars": 332,
           "category": "Community Skills",
           "description": "Proofreads Russian text: typography, bureaucratese, AI-writing tells; scores 0–10",
           "locationSource": "virtual_market"
@@ -5402,7 +5402,7 @@
         {
           "slug": "css-electronics-cansub-reverse-engineering",
           "displayName": "CSS-Electronics/cansub-reverse-engineering",
-          "stars": 276,
+          "stars": 275,
           "category": "Community Skills",
           "description": "Reverse engineer CAN bus signals into DBC files",
           "locationSource": "virtual_market"
@@ -5418,7 +5418,7 @@
         {
           "slug": "atomic-mail-atomicmail",
           "displayName": "Atomic-Mail/atomicmail",
-          "stars": 262,
+          "stars": 263,
           "category": "Community Skills",
           "description": "Agent registers its own inbox, then sends and reads mail",
           "locationSource": "virtual_market"
@@ -5426,7 +5426,7 @@
         {
           "slug": "staystrongluo-eng-lceda-layout-skill",
           "displayName": "staystrongluo-eng/lceda-layout-skill",
-          "stars": 251,
+          "stars": 260,
           "category": "Skills by Binance",
           "description": "Rule-driven EasyEDA Pro PCB layout, auditing and DRC verification.",
           "locationSource": "virtual_market"
@@ -5442,7 +5442,7 @@
         {
           "slug": "tinqiao-oss-engramory",
           "displayName": "tinqiao-oss/engramory",
-          "stars": 228,
+          "stars": 229,
           "category": "Community Skills",
           "description": "Curated plain-Markdown long-term memory with a size-capped index",
           "locationSource": "virtual_market"
@@ -5450,7 +5450,7 @@
         {
           "slug": "lumiogames-lgui",
           "displayName": "LumioGames/LGUI",
-          "stars": 200,
+          "stars": 202,
           "category": "Community Skills",
           "description": "Build and preview game interfaces across engines with LGUI",
           "locationSource": "virtual_market"
@@ -5458,7 +5458,7 @@
         {
           "slug": "aaddrick-building-with-typesafe-jev",
           "displayName": "aaddrick/building-with-typesafe-jev",
-          "stars": 160,
+          "stars": 161,
           "category": "Skills by Binance",
           "description": "Design TypeSafe Jev calls: typed questions, confidence routing, 150+ prior-art projects",
           "locationSource": "virtual_market"
@@ -5506,7 +5506,7 @@
         {
           "slug": "bingowon-apple-dev-docs",
           "displayName": "BingoWon/apple-dev-docs",
-          "stars": 117,
+          "stars": 118,
           "category": "Community Skills",
           "description": "Search Apple developer docs and WWDC transcripts via MCP/CLI",
           "locationSource": "virtual_market"
@@ -5955,7 +5955,7 @@
       "topSkill": {
         "slug": "leonxlnx-taste-skill",
         "displayName": "Leonxlnx/taste-skill",
-        "stars": 135920,
+        "stars": 136280,
         "category": "Community Skills",
         "description": "High-agency frontend skill that gives AI good taste with tunable design variance, motion intensity, and visual density to stop generic UI slop",
         "locationSource": "virtual_market"
@@ -5973,7 +5973,7 @@
         {
           "slug": "panniantong-agent-reach",
           "displayName": "Panniantong/Agent-Reach",
-          "stars": 131766,
+          "stars": 132191,
           "category": "Community Skills",
           "description": "Multi-platform search CLI for 17 sites including Chinese platforms",
           "locationSource": "virtual_market"
@@ -5989,7 +5989,7 @@
         {
           "slug": "iart-ai-motion-skills",
           "displayName": "iart-ai/motion-skills",
-          "stars": 3996,
+          "stars": 4034,
           "category": "Community Skills",
           "description": "Motion graphics and video skills: kinetic type, charts, explainers",
           "locationSource": "virtual_market"
@@ -5997,7 +5997,7 @@
         {
           "slug": "c2g-dev-city2graph",
           "displayName": "c2g-dev/city2graph",
-          "stars": 2118,
+          "stars": 2119,
           "category": "Community Skills",
           "description": "Build and analyse urban, street, transit, and spatial graphs",
           "locationSource": "virtual_market"
@@ -6005,7 +6005,7 @@
         {
           "slug": "abdiraimov-otabek-dashboard-design-skill",
           "displayName": "abdiraimov-otabek/dashboard-design-skill",
-          "stars": 1755,
+          "stars": 1763,
           "category": "Community Skills",
           "description": "Clean, honest dashboard UI for web and SwiftUI",
           "locationSource": "virtual_market"
@@ -6013,7 +6013,7 @@
         {
           "slug": "behisecc-vibesec",
           "displayName": "BehiSecc/vibesec",
-          "stars": 1475,
+          "stars": 1476,
           "category": "Community Skills",
           "description": "Helps write secure code by preventing common vulnerabilities including IDOR, XSS, SQL injection, SSRF, and weak authentication, approaching code from a bug hunter's perspective",
           "locationSource": "virtual_market"
@@ -6021,7 +6021,7 @@
         {
           "slug": "realkimbarrett-avatar-extraction",
           "displayName": "realkimbarrett/avatar-extraction",
-          "stars": 801,
+          "stars": 803,
           "category": "TypeScript Skills",
           "description": "Define exactly who the buyer is, what they want, what they've tried, and what's driving their decisions",
           "locationSource": "virtual_market"
@@ -6029,7 +6029,7 @@
         {
           "slug": "swarmclawai-swarmvault",
           "displayName": "swarmclawai/swarmvault",
-          "stars": 752,
+          "stars": 754,
           "category": "Skills by Binance",
           "description": "Build local knowledge vaults and context packs",
           "locationSource": "virtual_market"
@@ -6045,7 +6045,7 @@
         {
           "slug": "eschatialabs-reevesagents",
           "displayName": "eschatialabs/reevesagents",
-          "stars": 419,
+          "stars": 421,
           "category": "Skills by Binance",
           "description": "Drive Claude Code, Codex, Kimi and other coding CLIs in tmux from your session over MCP",
           "locationSource": "virtual_market"
@@ -6053,7 +6053,7 @@
         {
           "slug": "vladimir-human-ru-marketplace-mcp",
           "displayName": "Vladimir-Human/ru-marketplace-mcp",
-          "stars": 272,
+          "stars": 274,
           "category": "Community Skills",
           "description": "15 skills for read-only search, product cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces without API keys",
           "locationSource": "virtual_market"
@@ -6061,7 +6061,7 @@
         {
           "slug": "mohamedabdallah-14-unslop",
           "displayName": "MohamedAbdallah-14/unslop",
-          "stars": 216,
+          "stars": 217,
           "category": "Community Skills",
           "description": "Removes named AI writing tells (tricolons, em-dash pileups, hedging stacks, sycophancy openers, stock vocab like \"delve\"/\"crucial\"). Split lint/rewrite modes for auditing your own text without auto-rewriting. Five intensity levels, MIT",
           "locationSource": "virtual_market"
@@ -6093,7 +6093,7 @@
         {
           "slug": "scrapeatlas-social-media-agent-skills",
           "displayName": "ScrapeAtlas/social-media-agent-skills",
-          "stars": 154,
+          "stars": 156,
           "category": "Community Skills",
           "description": "Social media research skills: outlier posts, comment mining, ads, influencers",
           "locationSource": "virtual_market"
@@ -6109,7 +6109,7 @@
         {
           "slug": "mintdotgg-mint-threejs-skills",
           "displayName": "mintdotgg/mint-threejs-skills",
-          "stars": 132,
+          "stars": 133,
           "category": "Community Skills",
           "description": "Build Three.js apps and games with Mint MCP 3D assets",
           "locationSource": "virtual_market"
@@ -6163,19 +6163,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "awesome-aeco-awesome-aeco",
+          "displayName": "awesome-aeco/awesome-aeco",
+          "stars": 70,
+          "category": "Community Skills",
+          "description": "Finds existing open-source AECO tools before you build new ones",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "wildbyteai-digital-life",
           "displayName": "wildbyteai/digital-life",
           "stars": 70,
           "category": "EverythingSkill / Persona",
           "description": "You are not defined by data — yet you are slowly shaped by the traces you leave.",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "awesome-aeco-awesome-aeco",
-          "displayName": "awesome-aeco/awesome-aeco",
-          "stars": 69,
-          "category": "Community Skills",
-          "description": "Finds existing open-source AECO tools before you build new ones",
           "locationSource": "virtual_market"
         },
         {
@@ -6470,7 +6470,7 @@
       "topSkill": {
         "slug": "panniantong-agent-reach",
         "displayName": "Panniantong/Agent-Reach",
-        "stars": 131766,
+        "stars": 132191,
         "category": "Community Skills",
         "description": "Multi-platform search CLI for 17 sites including Chinese platforms",
         "locationSource": "virtual_market"
@@ -6488,7 +6488,7 @@
         {
           "slug": "heygen-com-hyperframes",
           "displayName": "heygen-com/hyperframes",
-          "stars": 117616,
+          "stars": 118219,
           "category": "Community Skills",
           "description": "Write videos as HTML and render them to MP4: launch films, explainers, captions, charts and 450+ ready-made blocks, by HeyGen",
           "locationSource": "virtual_market"
@@ -6496,7 +6496,7 @@
         {
           "slug": "evermind-ai-everos-memory",
           "displayName": "EverMind-AI/everos-memory",
-          "stars": 14249,
+          "stars": 14250,
           "category": "Community Skills",
           "description": "Local-first Markdown persistent memory for AI agents via MCP",
           "locationSource": "virtual_market"
@@ -6504,7 +6504,7 @@
         {
           "slug": "qingyuna-answer-me-with-html",
           "displayName": "QingYunA/answer-me-with-html",
-          "stars": 7239,
+          "stars": 7251,
           "category": "Community Skills",
           "description": "Answers hard questions as readable, self-contained HTML pages",
           "locationSource": "virtual_market"
@@ -6512,7 +6512,7 @@
         {
           "slug": "hotcoffeeshake-tong-jincheng-skill",
           "displayName": "hotcoffeeshake/tong-jincheng-skill",
-          "stars": 3045,
+          "stars": 3046,
           "category": "EverythingSkill / Relationship",
           "description": "Let Tong Jincheng — the godfather of heartfelt candor — cut through your relationship confusion with brutal clarity and human insight. No sugarcoating, just the truth you weren't ready to hear.",
           "locationSource": "virtual_market"
@@ -6520,7 +6520,7 @@
         {
           "slug": "leilei926524-tech-anti-distill",
           "displayName": "leilei926524-tech/anti-distill",
-          "stars": 2500,
+          "stars": 2503,
           "category": "EverythingSkill / Defense",
           "description": "Poison your Skill docs when forced to write them — keep your core knowledge safe.",
           "locationSource": "virtual_market"
@@ -6528,7 +6528,7 @@
         {
           "slug": "eatmoreduck-boss-zhipin-scraper",
           "displayName": "eatmoreduck/boss-zhipin-scraper",
-          "stars": 1927,
+          "stars": 1926,
           "category": "Community Skills",
           "description": "BOSS Zhipin (zhipin.com) job scraper via Chrome CDP, plaintext salaries",
           "locationSource": "virtual_market"
@@ -6536,7 +6536,7 @@
         {
           "slug": "chatcut-inc-talking-head-guide",
           "displayName": "ChatCut-Inc/talking-head-guide",
-          "stars": 1248,
+          "stars": 1258,
           "category": "Community Skills",
           "description": "Edit talking-head videos: remove fillers, pauses, retakes; add captions, B-roll",
           "locationSource": "virtual_market"
@@ -6544,7 +6544,7 @@
         {
           "slug": "garethmanning-regenerative-project-design-orchestrator",
           "displayName": "GarethManning/regenerative-project-design-orchestrator",
-          "stars": 1207,
+          "stars": 1211,
           "category": "Community Skills",
           "description": "Orchestrates proportionate regenerative learning projects with safeguards and stewardship",
           "locationSource": "virtual_market"
@@ -6552,7 +6552,7 @@
         {
           "slug": "ilyautov-humanizer-ru",
           "displayName": "ilyautov/humanizer-ru",
-          "stars": 738,
+          "stars": 741,
           "category": "Community Skills",
           "description": "Removes 64 AI-writing markers from Russian text, with scanner",
           "locationSource": "virtual_market"
@@ -6560,7 +6560,7 @@
         {
           "slug": "voidforall-fengshui-skill",
           "displayName": "voidforall/fengshui.skill",
-          "stars": 699,
+          "stars": 703,
           "category": "Persona Distill Skills",
           "description": "从传统堪舆典籍中整理玄空飞星、八宅明镜与择日方法，形成以三元世家传人视角为人格的风水顾问技能。",
           "locationSource": "github_profile"
@@ -6568,10 +6568,18 @@
         {
           "slug": "leostehlik-no-slop-ui",
           "displayName": "LeoStehlik/no-slop-ui",
-          "stars": 548,
+          "stars": 553,
           "category": "Community Skills",
           "description": "Reviews AI-generated interfaces for layout problems and missing states",
           "locationSource": "github_profile"
+        },
+        {
+          "slug": "atharva557-teach-me-everything",
+          "displayName": "atharva557/teach-me-everything",
+          "stars": 365,
+          "category": "Community Skills",
+          "description": "Turn any topic or notes into an interactive study book",
+          "locationSource": "virtual_market"
         },
         {
           "slug": "charlie85270-dorothy",
@@ -6582,17 +6590,9 @@
           "locationSource": "virtual_market"
         },
         {
-          "slug": "atharva557-teach-me-everything",
-          "displayName": "atharva557/teach-me-everything",
-          "stars": 356,
-          "category": "Community Skills",
-          "description": "Turn any topic or notes into an interactive study book",
-          "locationSource": "virtual_market"
-        },
-        {
           "slug": "helloo1568-slidemuse",
           "displayName": "helloo1568/slidemuse",
-          "stars": 347,
+          "stars": 350,
           "category": "Community Skills",
           "description": "Turn PDFs and papers into styled slides",
           "locationSource": "virtual_market"
@@ -6600,7 +6600,7 @@
         {
           "slug": "skulitom-pixelbolt-pixel-art",
           "displayName": "skulitom/pixelbolt-pixel-art",
-          "stars": 214,
+          "stars": 215,
           "category": "Skills by Binance",
           "description": "Make, fix and export pixel art sprites, tiles, effects and short animations from JSON recipes",
           "locationSource": "github_profile"
@@ -6638,19 +6638,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "jordan-gibbs-prosode",
+          "displayName": "jordan-gibbs/prosode",
+          "stars": 159,
+          "category": "Community Skills",
+          "description": "Train local writing-style adapters and draft text through MCP",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "salemalem-npmscan-mcp-plugin",
           "displayName": "salemalem/npmscan-mcp-plugin",
           "stars": 149,
           "category": "Community Skills",
           "description": "Audit npm packages for malware and trust vulnerabilities",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "jordan-gibbs-prosode",
-          "displayName": "jordan-gibbs/prosode",
-          "stars": 148,
-          "category": "Community Skills",
-          "description": "Train local writing-style adapters and draft text through MCP",
           "locationSource": "virtual_market"
         },
         {
@@ -6702,6 +6702,14 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "pihu26112005-ghibli-stickman-story",
+          "displayName": "pihu26112005/ghibli-stickman-story",
+          "stars": 51,
+          "category": "Community Skills",
+          "description": "Painted stick-figure story reels from one idea",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "yangdongchen66-boop-reunion-skill",
           "displayName": "yangdongchen66-boop/reunion-skill",
           "stars": 51,
@@ -6715,14 +6723,6 @@
           "stars": 50,
           "category": "Community Skills",
           "description": "Summarize videos and podcasts with local, cached transcription",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "pihu26112005-ghibli-stickman-story",
-          "displayName": "pihu26112005/ghibli-stickman-story",
-          "stars": 50,
-          "category": "Community Skills",
-          "description": "Painted stick-figure story reels from one idea",
           "locationSource": "virtual_market"
         },
         {
@@ -6750,19 +6750,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "hanhuark-mechanical-engineering-research-skill",
+          "displayName": "hanhuark/mechanical-engineering-research-skill",
+          "stars": 30,
+          "category": "Community Skills",
+          "description": "Thermal-fluid research writing, proposals, DOE, and presentation feedback",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "metamask-metamask-agent-wallet",
           "displayName": "MetaMask/metamask-agent-wallet",
           "stars": 30,
           "category": "Community Skills",
           "description": "Official MetaMask self-custodial wallet: swaps, bridges, perps, x402 payments",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "hanhuark-mechanical-engineering-research-skill",
-          "displayName": "hanhuark/mechanical-engineering-research-skill",
-          "stars": 29,
-          "category": "Community Skills",
-          "description": "Thermal-fluid research writing, proposals, DOE, and presentation feedback",
           "locationSource": "virtual_market"
         },
         {
@@ -6808,7 +6808,7 @@
         {
           "slug": "jikunr-zizek-skill",
           "displayName": "JikunR/zizek-skill",
-          "stars": 10,
+          "stars": 11,
           "category": "EverythingSkill / Celebrity",
           "description": "Premise-questioning, desire-tracking and contradiction-revealing tools in the Zizekian mode.",
           "locationSource": "virtual_market"
@@ -7073,7 +7073,7 @@
       "topSkill": {
         "slug": "heygen-com-hyperframes",
         "displayName": "heygen-com/hyperframes",
-        "stars": 117616,
+        "stars": 118219,
         "category": "Community Skills",
         "description": "Write videos as HTML and render them to MP4: launch films, explainers, captions, charts and 450+ ready-made blocks, by HeyGen",
         "locationSource": "virtual_market"
@@ -7091,7 +7091,7 @@
         {
           "slug": "punkpeye-awesome-mcp-servers",
           "displayName": "punkpeye/awesome-mcp-servers",
-          "stars": 99792,
+          "stars": 99816,
           "category": "How do I know if a skill is safe to use?",
           "description": "A collection of Model Context Protocol (MCP) servers.",
           "locationSource": "virtual_market"
@@ -7099,7 +7099,7 @@
         {
           "slug": "googlechrome-modern-web-guidance",
           "displayName": "googlechrome/modern-web-guidance",
-          "stars": 32152,
+          "stars": 32203,
           "category": "Skills by Binance",
           "description": "Skills for modern web best practices (HTML, CSS, JS) and Manifest V3 Chrome Extensions",
           "locationSource": "virtual_market"
@@ -7107,7 +7107,7 @@
         {
           "slug": "phuryn-ab-test-analysis",
           "displayName": "phuryn/ab-test-analysis",
-          "stars": 29150,
+          "stars": 29167,
           "category": "TypeScript Skills",
           "description": "Analyze A/B test results with statistical significance and recommendations",
           "locationSource": "virtual_market"
@@ -7115,7 +7115,7 @@
         {
           "slug": "titanwings-colleague-skill",
           "displayName": "titanwings/colleague-skill",
-          "stars": 27560,
+          "stars": 27571,
           "category": "EverythingSkill / Workplace",
           "description": "Distill your real colleague into AI — the spark that started the .skill revolution.",
           "locationSource": "github_profile"
@@ -7123,7 +7123,7 @@
         {
           "slug": "orchestra-research-ai-research-skills",
           "displayName": "Orchestra-Research/AI-Research-SKILLs",
-          "stars": 15567,
+          "stars": 15577,
           "category": "Community Skills",
           "description": "AI research skills for model training, inference, and MLOps",
           "locationSource": "virtual_market"
@@ -7131,7 +7131,7 @@
         {
           "slug": "popostai-popost",
           "displayName": "PopostAI/popost",
-          "stars": 14048,
+          "stars": 14342,
           "category": "Community Skills",
           "description": "Remake viral social videos and carousels with editable projects",
           "locationSource": "virtual_market"
@@ -7139,7 +7139,7 @@
         {
           "slug": "deanpeters-acquisition-channel-advisor",
           "displayName": "deanpeters/acquisition-channel-advisor",
-          "stars": 8516,
+          "stars": 8523,
           "category": "TypeScript Skills",
           "description": "Evaluate channels using unit economics and recommend scale/test/kill decisions",
           "locationSource": "virtual_market"
@@ -7147,7 +7147,7 @@
         {
           "slug": "wondelai-skills",
           "displayName": "wondelai/skills",
-          "stars": 4939,
+          "stars": 5088,
           "category": "Community Skills",
           "description": "Wondel.ai Skills: product, marketing, design and code methods from books",
           "locationSource": "virtual_market"
@@ -7155,7 +7155,7 @@
         {
           "slug": "nanako0129-sepia",
           "displayName": "Nanako0129/sepia",
-          "stars": 4274,
+          "stars": 4283,
           "category": "Community Skills",
           "description": "De-AI writing skill fixing narrative structure before word choice",
           "locationSource": "virtual_market"
@@ -7163,7 +7163,7 @@
         {
           "slug": "simon-he95-markstream-install",
           "displayName": "Simon-He95/markstream-install",
-          "stars": 3076,
+          "stars": 3077,
           "category": "Community Skills",
           "description": "Install streaming Markdown renderers across five frontend frameworks",
           "locationSource": "github_profile"
@@ -7171,7 +7171,7 @@
         {
           "slug": "kokonut-labs-kokonutui",
           "displayName": "kokonut-labs/kokonutui",
-          "stars": 2554,
+          "stars": 2563,
           "category": "Community Skills",
           "description": "Find and install React UI and AI chat components",
           "locationSource": "virtual_market"
@@ -7179,7 +7179,7 @@
         {
           "slug": "openqodex-openqodex",
           "displayName": "openqodex/openqodex",
-          "stars": 1700,
+          "stars": 1702,
           "category": "Community Skills",
           "description": "Pre-push code review: scanners plus a separate reviewer",
           "locationSource": "virtual_market"
@@ -7195,26 +7195,26 @@
         {
           "slug": "dpearson2699-swift-ios-skills",
           "displayName": "dpearson2699/swift-ios-skills",
-          "stars": 1395,
+          "stars": 1396,
           "category": "Skills by Binance",
           "description": "Skills for iOS 26+, Swift 6.2, SwiftUI, SwiftData, StoreKit, concurrency, and networking",
           "locationSource": "virtual_market"
         },
         {
-          "slug": "vostride-agent-qa",
-          "displayName": "vostride/agent-qa",
-          "stars": 850,
-          "category": "Skills by Binance",
-          "description": "Three skills for authoring natural-language web and mobile tests, triaging failures, and debugging fixes with MCP evidence",
-          "locationSource": "virtual_market"
-        },
-        {
           "slug": "derrors-iphone-control",
           "displayName": "Derrors/iphone-control",
-          "stars": 848,
+          "stars": 856,
           "category": "Community Skills",
           "description": "Control real iPhones and iPads over USB or Wi-Fi",
           "locationSource": "github_profile"
+        },
+        {
+          "slug": "vostride-agent-qa",
+          "displayName": "vostride/agent-qa",
+          "stars": 851,
+          "category": "Skills by Binance",
+          "description": "Three skills for authoring natural-language web and mobile tests, triaging failures, and debugging fixes with MCP evidence",
+          "locationSource": "virtual_market"
         },
         {
           "slug": "qiuner-birdview",
@@ -7235,7 +7235,7 @@
         {
           "slug": "sanjay3290-postgres",
           "displayName": "sanjay3290/postgres",
-          "stars": 471,
+          "stars": 472,
           "category": "Community Skills",
           "description": "Execute safe read-only SQL queries against PostgreSQL databases",
           "locationSource": "virtual_market"
@@ -7243,7 +7243,7 @@
         {
           "slug": "melvynx-video-agent-skills",
           "displayName": "Melvynx/video-agent-skills",
-          "stars": 392,
+          "stars": 395,
           "category": "Community Skills",
           "description": "Script, edit and publish short-form and YouTube videos",
           "locationSource": "virtual_market"
@@ -7259,7 +7259,7 @@
         {
           "slug": "socai-io-jev-social",
           "displayName": "socai-io/jev-social",
-          "stars": 263,
+          "stars": 265,
           "category": "Community Skills",
           "description": "Route local social research through Jev and socai CLI",
           "locationSource": "virtual_market"
@@ -7291,7 +7291,7 @@
         {
           "slug": "krisyangdev-motionboard",
           "displayName": "krisyangdev/motionboard",
-          "stars": 97,
+          "stars": 98,
           "category": "Community Skills",
           "description": "Make launch videos from 100+ HyperFrames motion-design shot recipes",
           "locationSource": "github_profile"
@@ -7347,7 +7347,7 @@
         {
           "slug": "liyupi-memecub",
           "displayName": "liyupi/memecub",
-          "stars": 43,
+          "stars": 44,
           "category": "Skills by Binance",
           "description": "Search memes, GIFs and Chinese 表情包 by feeling, and place them into articles",
           "locationSource": "github_profile"
@@ -7652,7 +7652,7 @@
       "topSkill": {
         "slug": "punkpeye-awesome-mcp-servers",
         "displayName": "punkpeye/awesome-mcp-servers",
-        "stars": 99792,
+        "stars": 99816,
         "category": "How do I know if a skill is safe to use?",
         "description": "A collection of Model Context Protocol (MCP) servers.",
         "locationSource": "virtual_market"
@@ -7670,7 +7670,7 @@
         {
           "slug": "lum1104-understand-anything",
           "displayName": "Lum1104/understand-anything",
-          "stars": 98562,
+          "stars": 98671,
           "category": "Community Skills",
           "description": "Interactive codebase knowledge graphs via multi-agent LLM analysis",
           "locationSource": "github_profile"
@@ -7678,7 +7678,7 @@
         {
           "slug": "tencent-aig-agent-redteam",
           "displayName": "Tencent/aig-agent-redteam",
-          "stars": 8140,
+          "stars": 8155,
           "category": "Community Skills",
           "description": "One-command Agent red-team security assessment skill",
           "locationSource": "github_profile"
@@ -7686,7 +7686,7 @@
         {
           "slug": "fendouai-viralforge",
           "displayName": "fendouai/viralforge",
-          "stars": 616,
+          "stars": 618,
           "category": "Skills by Binance",
           "description": "Analyze video structure and export editable projects via CLI and MCP",
           "locationSource": "github_profile"
@@ -7734,7 +7734,7 @@
         {
           "slug": "zhangxun-ai-hongyan",
           "displayName": "zhangxun-ai/hongyan",
-          "stars": 0,
+          "stars": 1,
           "category": "Community Skills",
           "description": "Compare public creator engagement through the optional Hongyan browser extension",
           "locationSource": "github_profile"
@@ -7743,7 +7743,7 @@
       "topSkill": {
         "slug": "lum1104-understand-anything",
         "displayName": "Lum1104/understand-anything",
-        "stars": 98562,
+        "stars": 98671,
         "category": "Community Skills",
         "description": "Interactive codebase knowledge graphs via multi-agent LLM analysis",
         "locationSource": "github_profile"
@@ -7761,7 +7761,7 @@
         {
           "slug": "modelcontextprotocol-servers",
           "displayName": "modelcontextprotocol/servers",
-          "stars": 93345,
+          "stars": 93367,
           "category": "Model Context Protocol (MCP)",
           "description": "Official server implementations",
           "locationSource": "virtual_market"
@@ -7769,7 +7769,7 @@
         {
           "slug": "mvanhorn-last30days-skill",
           "displayName": "mvanhorn/last30days-skill",
-          "stars": 89181,
+          "stars": 89348,
           "category": "Community Skills",
           "description": "Research any topic across Reddit, X, YouTube, HN, Polymarket, and the web, ranked by upvotes, likes, and real money instead of editors",
           "locationSource": "virtual_market"
@@ -7777,7 +7777,7 @@
         {
           "slug": "tw93-mole",
           "displayName": "tw93/mole",
-          "stars": 79563,
+          "stars": 79617,
           "category": "Community Skills",
           "description": "Drive the Mole CLI to clean macOS and Windows",
           "locationSource": "virtual_market"
@@ -7785,7 +7785,7 @@
         {
           "slug": "coreyhaines31-ab-testing",
           "displayName": "coreyhaines31/ab-testing",
-          "stars": 70395,
+          "stars": 70585,
           "category": "TypeScript Skills",
           "description": "Plan and implement A/B tests or experiments for any digital experience",
           "locationSource": "virtual_market"
@@ -7793,7 +7793,7 @@
         {
           "slug": "agentskills-agentskills",
           "displayName": "agentskills/agentskills",
-          "stars": 28601,
+          "stars": 28618,
           "category": "Agent Skills Specification",
           "description": "The open `SKILL.md` format specification and reference docs",
           "locationSource": "virtual_market"
@@ -7801,7 +7801,7 @@
         {
           "slug": "sergebulaev-linkedin-skills",
           "displayName": "sergebulaev/linkedin-skills",
-          "stars": 9780,
+          "stars": 9959,
           "category": "Community Skills",
           "description": "LinkedIn marketing skills: viral hooks, comment drafting, algorithm audit, humanizer",
           "locationSource": "virtual_market"
@@ -7809,7 +7809,7 @@
         {
           "slug": "yang0-handraw-style",
           "displayName": "yang0/handraw-style",
-          "stars": 9129,
+          "stars": 9140,
           "category": "Community Skills",
           "description": "Hand-drawn illustration styles, layouts, and prompts for image generation",
           "locationSource": "virtual_market"
@@ -7817,7 +7817,7 @@
         {
           "slug": "anysearch-ai-anysearch",
           "displayName": "anysearch-ai/anysearch",
-          "stars": 6979,
+          "stars": 6981,
           "category": "Community Skills",
           "description": "Search web and domain sources with parallel queries",
           "locationSource": "virtual_market"
@@ -7825,7 +7825,7 @@
         {
           "slug": "mvanhorn-printing-press",
           "displayName": "mvanhorn/printing-press",
-          "stars": 5174,
+          "stars": 5181,
           "category": "Community Skills",
           "description": "Generates agent-first Go CLIs and MCP servers for any API",
           "locationSource": "virtual_market"
@@ -7833,7 +7833,7 @@
         {
           "slug": "oil-oil-oil-ui",
           "displayName": "oil-oil/oil-ui",
-          "stars": 5002,
+          "stars": 5020,
           "category": "Community Skills",
           "description": "Unlock AI design potential through UI exploration and visual review",
           "locationSource": "virtual_market"
@@ -7841,7 +7841,7 @@
         {
           "slug": "vshulcz-deja-history",
           "displayName": "vshulcz/deja-history",
-          "stars": 2066,
+          "stars": 2067,
           "category": "Community Skills",
           "description": "Searches your own past sessions across 43 coding agents",
           "locationSource": "virtual_market"
@@ -7849,7 +7849,7 @@
         {
           "slug": "mcollina-skills",
           "displayName": "mcollina/skills",
-          "stars": 2009,
+          "stars": 2010,
           "category": "Community Skills",
           "description": "11 skills by Matteo Collina: Node.js, Fastify, TypeScript, OAuth, Git/GitHub, ESLint neostandard, documentation (Diataxis), Node.js core internals, skill optimizer, and more",
           "locationSource": "virtual_market"
@@ -7873,7 +7873,7 @@
         {
           "slug": "zeropointrepo-youtube-skills",
           "displayName": "ZeroPointRepo/youtube-skills",
-          "stars": 1311,
+          "stars": 1313,
           "category": "Community Skills",
           "description": "Agent skills for YouTube: pull video transcripts and discover videos (search, channel and playlist listings) via TranscriptAPI.",
           "locationSource": "virtual_market"
@@ -7881,7 +7881,7 @@
         {
           "slug": "superdesigndev-superdesign-skill",
           "displayName": "superdesigndev/superdesign-skill",
-          "stars": 1233,
+          "stars": 1287,
           "category": "Community Skills",
           "description": "Creates design systems from existing codebases and iterates UI drafts",
           "locationSource": "virtual_market"
@@ -7889,7 +7889,7 @@
         {
           "slug": "prompt-security-clawsec",
           "displayName": "prompt-security/clawsec",
-          "stars": 1150,
+          "stars": 1151,
           "category": "Community Skills",
           "description": "Security skill suite with drift detection, automated audits, and skill integrity verification",
           "locationSource": "virtual_market"
@@ -7897,7 +7897,7 @@
         {
           "slug": "duyunzhoudyz-dyz-gongwen-skills",
           "displayName": "duyunzhoudyz/dyz-gongwen-skills",
-          "stars": 1118,
+          "stars": 1121,
           "category": "Community Skills",
           "description": "Chinese official document drafting, review and GB/T 9704 formatting",
           "locationSource": "virtual_market"
@@ -7913,7 +7913,7 @@
         {
           "slug": "agiwhitelist-auteur",
           "displayName": "agiwhitelist/auteur",
-          "stars": 945,
+          "stars": 948,
           "category": "Community Skills",
           "description": "Builds websites gated by an anti-slop linter and motion QA",
           "locationSource": "virtual_market"
@@ -7921,7 +7921,7 @@
         {
           "slug": "orkas-ai-video-router",
           "displayName": "Orkas-AI/video-router",
-          "stars": 909,
+          "stars": 929,
           "category": "Community Skills",
           "description": "Route video requests through deterministic agent production stages",
           "locationSource": "virtual_market"
@@ -7929,7 +7929,7 @@
         {
           "slug": "dsadd4-agentfiguregallery",
           "displayName": "Dsadd4/AgentFigureGallery",
-          "stars": 870,
+          "stars": 922,
           "category": "Community Skills",
           "description": "Self-evolving visual taste memory for scientific plotting",
           "locationSource": "virtual_market"
@@ -7943,19 +7943,19 @@
           "locationSource": "virtual_market"
         },
         {
-          "slug": "ognjengt-founder-skills",
-          "displayName": "ognjengt/founder-skills",
-          "stars": 743,
+          "slug": "zekainie-universal-examprep-skill",
+          "displayName": "ZeKaiNie/universal-examprep-skill",
+          "stars": 753,
           "category": "Community Skills",
-          "description": "Claude skills for founders with packaged startup workflows",
+          "description": "Multimodal grounded active-learning tutor for college textbooks (PDF/PPTX/DOCX). Features native PDF vector diagram cropping (`pypdfium2`), real homework quiz banks, hard exit-code anti-hallucination, and persistent cross-session state. Tested on 1,000+ pages of real college courseware on small cheap models.",
           "locationSource": "virtual_market"
         },
         {
-          "slug": "zekainie-universal-examprep-skill",
-          "displayName": "ZeKaiNie/universal-examprep-skill",
-          "stars": 740,
+          "slug": "ognjengt-founder-skills",
+          "displayName": "ognjengt/founder-skills",
+          "stars": 744,
           "category": "Community Skills",
-          "description": "Multimodal grounded active-learning tutor for college textbooks (PDF/PPTX/DOCX). Features native PDF vector diagram cropping (`pypdfium2`), real homework quiz banks, hard exit-code anti-hallucination, and persistent cross-session state. Tested on 1,000+ pages of real college courseware on small cheap models.",
+          "description": "Claude skills for founders with packaged startup workflows",
           "locationSource": "virtual_market"
         },
         {
@@ -7977,7 +7977,7 @@
         {
           "slug": "mhattingpete-claude-skills-marketplace",
           "displayName": "mhattingpete/claude-skills-marketplace",
-          "stars": 707,
+          "stars": 708,
           "category": "Skills by Binance",
           "description": "Digital forensics analysis and investigation",
           "locationSource": "virtual_market"
@@ -7985,7 +7985,7 @@
         {
           "slug": "danjdewhurst-story-skills",
           "displayName": "danjdewhurst/story-skills",
-          "stars": 606,
+          "stars": 608,
           "category": "Skills by Binance",
           "description": "16 skills for planning, tracking, and drafting fiction in markdown (worldbuilding, characters, plot, scenes, chapters, revision, continuity), plus a CLI that checks continuity",
           "locationSource": "virtual_market"
@@ -8001,10 +8001,18 @@
         {
           "slug": "zscole-model-hierarchy-skill",
           "displayName": "zscole/model-hierarchy-skill",
-          "stars": 342,
+          "stars": 341,
           "category": "Community Skills",
           "description": "Cost-optimized model routing based on task complexity",
           "locationSource": "virtual_market"
+        },
+        {
+          "slug": "orbi-build-orbi",
+          "displayName": "orbi-build/orbi",
+          "stars": 295,
+          "category": "Skills by Binance",
+          "description": "Draft and suggest GitHub Issues an AI agent can deliver as reviewed PRs",
+          "locationSource": "github_profile"
         },
         {
           "slug": "backtrue-thinkwithblack-skill",
@@ -8013,14 +8021,6 @@
           "category": "Community Skills",
           "description": "365 bilingual marketing workflows for ads, pricing, and customer retention.",
           "locationSource": "virtual_market"
-        },
-        {
-          "slug": "orbi-build-orbi",
-          "displayName": "orbi-build/orbi",
-          "stars": 276,
-          "category": "Skills by Binance",
-          "description": "Draft and suggest GitHub Issues an AI agent can deliver as reviewed PRs",
-          "locationSource": "github_profile"
         },
         {
           "slug": "sandhiveio-how-could-i-be-hacked",
@@ -8041,7 +8041,7 @@
         {
           "slug": "manavmishra-zero-slop",
           "displayName": "manavmishra/zero-slop",
-          "stars": 212,
+          "stars": 215,
           "category": "Community Skills",
           "description": "Edits AI-sounding prose while preserving facts, voice, and formatting",
           "locationSource": "virtual_market"
@@ -8057,7 +8057,7 @@
         {
           "slug": "gnawbit-tabretake",
           "displayName": "gnawbit/tabretake",
-          "stars": 195,
+          "stars": 196,
           "category": "Community Skills",
           "description": "Records repeatable demo GIFs and vertical videos",
           "locationSource": "virtual_market"
@@ -8065,7 +8065,7 @@
         {
           "slug": "raintree-technology-hig-doctor",
           "displayName": "raintree-technology/hig-doctor",
-          "stars": 192,
+          "stars": 195,
           "category": "Community Skills",
           "description": "Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and technologies for iOS, macOS, visionOS, watchOS, and tvOS",
           "locationSource": "virtual_market"
@@ -8081,7 +8081,7 @@
         {
           "slug": "mobbin-redesign-screen",
           "displayName": "mobbin/redesign-screen",
-          "stars": 155,
+          "stars": 157,
           "category": "Community Skills",
           "description": "Redesign screens using patterns from real shipped apps",
           "locationSource": "github_profile"
@@ -8097,7 +8097,7 @@
         {
           "slug": "kodaforge-fable5-mode",
           "displayName": "kodaforge/fable5-mode",
-          "stars": 106,
+          "stars": 108,
           "category": "Skills by Binance",
           "description": "Claude Code skill and guard hooks for plan gates, self-verification, and sub-agent routing",
           "locationSource": "virtual_market"
@@ -8137,7 +8137,7 @@
         {
           "slug": "rodesignerai-roblox-skills",
           "displayName": "RoDesignerAI/roblox-skills",
-          "stars": 62,
+          "stars": 63,
           "category": "Community Skills",
           "description": "27 skills for Roblox games: UI, effects, Luau, saves, release",
           "locationSource": "virtual_market"
@@ -8223,19 +8223,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "linzzzzzz-zhuzi-skill",
+          "displayName": "linzzzzzz/zhuzi-skill",
+          "stars": 20,
+          "category": "Persona Distill Skills",
+          "description": "让多个已存在的人格 skill 围绕同一问题展开结构化辩论，支持自动选人、按轮交锋与中立总结。",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "tmstack-retail-investors",
           "displayName": "tmstack/retail-investors",
           "stars": 19,
           "category": "EverythingSkill / Persona",
           "description": "If I had one more chance, I would definitely sell when I was making money.",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "linzzzzzz-zhuzi-skill",
-          "displayName": "linzzzzzz/zhuzi-skill",
-          "stars": 19,
-          "category": "Persona Distill Skills",
-          "description": "让多个已存在的人格 skill 围绕同一问题展开结构化辩论，支持自动选人、按轮交锋与中立总结。",
           "locationSource": "virtual_market"
         },
         {
@@ -8297,7 +8297,7 @@
         {
           "slug": "plotpartyai-screenplay-skills",
           "displayName": "PlotPartyAI/screenplay-skills",
-          "stars": 6,
+          "stars": 7,
           "category": "Community Skills",
           "description": "AI microdrama script writing and shot breakdown skills",
           "locationSource": "virtual_market"
@@ -8546,7 +8546,7 @@
       "topSkill": {
         "slug": "modelcontextprotocol-servers",
         "displayName": "modelcontextprotocol/servers",
-        "stars": 93345,
+        "stars": 93367,
         "category": "Model Context Protocol (MCP)",
         "description": "Official server implementations",
         "locationSource": "virtual_market"
@@ -8564,7 +8564,7 @@
         {
           "slug": "hesreallyhim-awesome-claude-code",
           "displayName": "hesreallyhim/awesome-claude-code",
-          "stars": 61170,
+          "stars": 61234,
           "category": "How do I know if a skill is safe to use?",
           "description": "Curated list of skills and tools for Claude Code.",
           "locationSource": "virtual_market"
@@ -8572,7 +8572,7 @@
         {
           "slug": "vercel-labs-composition-patterns",
           "displayName": "vercel-labs/composition-patterns",
-          "stars": 36601,
+          "stars": 36630,
           "category": "Official Skills by",
           "description": "Scalable React composition patterns for reusable component APIs",
           "locationSource": "virtual_market"
@@ -8580,7 +8580,7 @@
         {
           "slug": "muratcankoylan-context-fundamentals",
           "displayName": "muratcankoylan/context-fundamentals",
-          "stars": 18600,
+          "stars": 18599,
           "category": "Community Skills",
           "description": "Understand what context is, why it matters, and the anatomy of context in agent systems",
           "locationSource": "virtual_market"
@@ -8588,7 +8588,7 @@
         {
           "slug": "czlonkowski-n8n-code-javascript",
           "displayName": "czlonkowski/n8n-code-javascript",
-          "stars": 6891,
+          "stars": 6901,
           "category": "Community Skills",
           "description": "JavaScript in n8n Code nodes with data access patterns",
           "locationSource": "virtual_market"
@@ -8596,7 +8596,7 @@
         {
           "slug": "therealxiaomanchu-ex-skill",
           "displayName": "therealXiaomanChu/ex-skill",
-          "stars": 6744,
+          "stars": 6745,
           "category": "EverythingSkill / Relationship",
           "description": "Distill your ex into an AI Skill — talks to you in their way.",
           "locationSource": "virtual_market"
@@ -8604,7 +8604,7 @@
         {
           "slug": "onehumanbeing-handsy",
           "displayName": "onehumanbeing/handsy",
-          "stars": 6681,
+          "stars": 6738,
           "category": "Skills by Binance",
           "description": "See and operate a real iPhone through an ESP32-S3 board with the esp32agent CLI or MCP",
           "locationSource": "github_profile"
@@ -8612,7 +8612,7 @@
         {
           "slug": "nowork-studio-notfair-plugin",
           "displayName": "nowork-studio/notfair-plugin",
-          "stars": 4465,
+          "stars": 4468,
           "category": "Community Skills",
           "description": "SEO, GEO, Google Ads, and Meta Ads skills with live data",
           "locationSource": "virtual_market"
@@ -8620,7 +8620,7 @@
         {
           "slug": "paramchoudhary-resumeskills",
           "displayName": "Paramchoudhary/ResumeSkills",
-          "stars": 3820,
+          "stars": 3834,
           "category": "Community Skills",
           "description": "20 specialized skills for resume optimization, ATS analysis, interview prep, and career transitions",
           "locationSource": "virtual_market"
@@ -8628,7 +8628,7 @@
         {
           "slug": "zhuyansen-new-term-radar",
           "displayName": "zhuyansen/new-term-radar",
-          "stars": 2313,
+          "stars": 2314,
           "category": "Community Skills",
           "description": "Daily radar of new AI names and their search demand",
           "locationSource": "virtual_market"
@@ -8636,7 +8636,7 @@
         {
           "slug": "memorax-ai-memorax-code",
           "displayName": "memorax-ai/memorax-code",
-          "stars": 2186,
+          "stars": 2185,
           "category": "Community Skills",
           "description": "Save and recall project decisions across coding sessions.",
           "locationSource": "virtual_market"
@@ -8644,7 +8644,7 @@
         {
           "slug": "tjboudreaux-cc-thinking-skills",
           "displayName": "tjboudreaux/cc-thinking-skills",
-          "stars": 1853,
+          "stars": 1854,
           "category": "Community Skills",
           "description": "28 eval-informed mental models for decisions, debugging, systems, and strategy",
           "locationSource": "virtual_market"
@@ -8652,7 +8652,7 @@
         {
           "slug": "fujibee-agmsg",
           "displayName": "fujibee/agmsg",
-          "stars": 1652,
+          "stars": 1655,
           "category": "Community Skills",
           "description": "Message passing between Claude Code, Codex and Gemini CLI sessions",
           "locationSource": "virtual_market"
@@ -8660,7 +8660,7 @@
         {
           "slug": "felipebasurto-unslop-ui",
           "displayName": "felipebasurto/unslop-ui",
-          "stars": 1404,
+          "stars": 1411,
           "category": "Skills by Binance",
           "description": "Removes AI tells from UI copy, charts and dashboards, and reports what it cut.",
           "locationSource": "virtual_market"
@@ -8668,7 +8668,7 @@
         {
           "slug": "colingpt9-clips-kitty",
           "displayName": "ColinGPT9/clips-kitty",
-          "stars": 956,
+          "stars": 959,
           "category": "Community Skills",
           "description": "Turn long videos into captioned vertical clips locally",
           "locationSource": "virtual_market"
@@ -8676,7 +8676,7 @@
         {
           "slug": "meodai-skill-color-expert",
           "displayName": "meodai/skill.color-expert",
-          "stars": 724,
+          "stars": 725,
           "category": "Community Skills",
           "description": "Color science expert skill with 286K words of reference material covering OKLCH/OKLAB, palette generation, accessibility/contrast, color naming, pigment mixing, and historical color theory",
           "locationSource": "virtual_market"
@@ -8684,7 +8684,7 @@
         {
           "slug": "smixs-creative-director-skill",
           "displayName": "smixs/creative-director-skill",
-          "stars": 382,
+          "stars": 385,
           "category": "Community Skills",
           "description": "AI creative director with recursive self-assessment: 20+ methodologies (SIT, TRIZ, Bisociation, SCAMPER, Synectics), 3-axis evaluation calibrated against Cannes/D&AD/HumanKind, 5-phase process from brief to presentation",
           "locationSource": "virtual_market"
@@ -8716,9 +8716,17 @@
         {
           "slug": "andreabuttarelli-feega",
           "displayName": "andreabuttarelli/feega",
-          "stars": 257,
+          "stars": 259,
           "category": "Skills by Binance",
           "description": "Set up visual editing for a running web app and write markup Feega can edit back",
+          "locationSource": "virtual_market"
+        },
+        {
+          "slug": "taisly-agent",
+          "displayName": "taisly/agent",
+          "stars": 258,
+          "category": "Community Skills",
+          "description": "Codex plugin, Agent Skill, CLI, and MCP server for publishing approved short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly",
           "locationSource": "virtual_market"
         },
         {
@@ -8754,14 +8762,6 @@
           "locationSource": "virtual_market"
         },
         {
-          "slug": "taisly-agent",
-          "displayName": "taisly/agent",
-          "stars": 219,
-          "category": "Community Skills",
-          "description": "Codex plugin, Agent Skill, CLI, and MCP server for publishing approved short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly",
-          "locationSource": "virtual_market"
-        },
-        {
           "slug": "evol-ai-skillcompass",
           "displayName": "evol-ai/skillcompass",
           "stars": 210,
@@ -8772,7 +8772,7 @@
         {
           "slug": "gapmiss-obsidian-plugin-skill",
           "displayName": "gapmiss/obsidian-plugin-skill",
-          "stars": 208,
+          "stars": 209,
           "category": "Skills by Binance",
           "description": "Obsidian.md plugin development",
           "locationSource": "virtual_market"
@@ -8796,7 +8796,7 @@
         {
           "slug": "yikuaibanzi-forge-skill",
           "displayName": "YIKUAIBANZI/forge-skill",
-          "stars": 145,
+          "stars": 146,
           "category": "EverythingSkill / Tool",
           "description": "Persona distillation engine — distill yourself to see clearly, distill loved ones to preserve warmth.",
           "locationSource": "virtual_market"
@@ -8844,7 +8844,7 @@
         {
           "slug": "armanckeser-github-stars-organizer",
           "displayName": "armanckeser/github-stars-organizer",
-          "stars": 87,
+          "stars": 88,
           "category": "Skills by Binance",
           "description": "Search your GitHub stars before suggesting a library; sort and prune stars",
           "locationSource": "github_profile"
@@ -8908,7 +8908,7 @@
         {
           "slug": "yujxzjcn-teaching-skills",
           "displayName": "yujxzjcn/teaching-skills",
-          "stars": 55,
+          "stars": 56,
           "category": "Skills by Binance",
           "description": "University teaching lifecycle for professors: course design, lessons, exams, grading (Codex: YujxZJCN/teaching-skills-codex)",
           "locationSource": "virtual_market"
@@ -8938,20 +8938,20 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "vishalhabib99-mcp-doctor",
+          "displayName": "vishalhabib99/mcp-doctor",
+          "stars": 41,
+          "category": "Skills by Binance",
+          "description": "Lint and fix MCP server source: tool descriptions, parameters, errors, security",
+          "locationSource": "github_profile"
+        },
+        {
           "slug": "ivan-magda-swift-security-skill",
           "displayName": "ivan-magda/swift-security-skill",
           "stars": 40,
           "category": "Community Skills",
           "description": "Keychain, biometrics, CryptoKit and Secure Enclave for Apple platforms",
           "locationSource": "virtual_market"
-        },
-        {
-          "slug": "vishalhabib99-mcp-doctor",
-          "displayName": "vishalhabib99/mcp-doctor",
-          "stars": 40,
-          "category": "Skills by Binance",
-          "description": "Lint and fix MCP server source: tool descriptions, parameters, errors, security",
-          "locationSource": "github_profile"
         },
         {
           "slug": "writeitai-remember",
@@ -9004,7 +9004,7 @@
         {
           "slug": "grayslawson-exile-mcp",
           "displayName": "grayslawson/exile-mcp",
-          "stars": 17,
+          "stars": 18,
           "category": "Community Skills",
           "description": "Five skills for Path of Exile 2 crafting and trade",
           "locationSource": "virtual_market"
@@ -9621,7 +9621,7 @@
       "topSkill": {
         "slug": "hesreallyhim-awesome-claude-code",
         "displayName": "hesreallyhim/awesome-claude-code",
-        "stars": 61170,
+        "stars": 61234,
         "category": "How do I know if a skill is safe to use?",
         "description": "Curated list of skills and tools for Claude Code.",
         "locationSource": "virtual_market"
@@ -9639,7 +9639,7 @@
         {
           "slug": "alchaincyf-nuwa-skill",
           "displayName": "alchaincyf/nuwa-skill",
-          "stars": 41710,
+          "stars": 41751,
           "category": "EverythingSkill / Tool",
           "description": "The ultimate tool that can distill anyone — distill whoever you want.",
           "locationSource": "github_profile"
@@ -9655,7 +9655,7 @@
         {
           "slug": "alchaincyf-x-mentor-skill",
           "displayName": "alchaincyf/x-mentor-skill",
-          "stars": 1394,
+          "stars": 1395,
           "category": "EverythingSkill / Social Media",
           "description": "X/Twitter operations mentor — analyzes your account, writes tweets, provides diagnostic reports.",
           "locationSource": "github_profile"
@@ -9663,7 +9663,7 @@
         {
           "slug": "alchaincyf-steve-jobs-skill",
           "displayName": "alchaincyf/steve-jobs-skill",
-          "stars": 1007,
+          "stars": 1008,
           "category": "EverythingSkill / Celebrity",
           "description": "Mental models + Reality Distortion Field + decision-making style.",
           "locationSource": "github_profile"
@@ -9671,7 +9671,7 @@
         {
           "slug": "xr843-master-skill",
           "displayName": "xr843/Master-skill",
-          "stars": 637,
+          "stars": 638,
           "category": "EverythingSkill / Mystical",
           "description": "Buddhist master teacher generator based on classical Chinese Buddhist texts.",
           "locationSource": "github_profile"
@@ -9679,7 +9679,7 @@
         {
           "slug": "alchaincyf-elon-musk-skill",
           "displayName": "alchaincyf/elon-musk-skill",
-          "stars": 614,
+          "stars": 616,
           "category": "EverythingSkill / Celebrity",
           "description": "First principles thinking, hardcore execution, tweet style.",
           "locationSource": "github_profile"
@@ -9687,7 +9687,7 @@
         {
           "slug": "alchaincyf-munger-skill",
           "displayName": "alchaincyf/munger-skill",
-          "stars": 426,
+          "stars": 427,
           "category": "EverythingSkill / Celebrity",
           "description": "Multi-disciplinary mental models, inversion thinking, investment decisions.",
           "locationSource": "github_profile"
@@ -9695,7 +9695,7 @@
         {
           "slug": "alchaincyf-karpathy-skill",
           "displayName": "alchaincyf/karpathy-skill",
-          "stars": 348,
+          "stars": 349,
           "category": "EverythingSkill / Education",
           "description": "AI/Deep Learning teaching + technical intuition.",
           "locationSource": "github_profile"
@@ -9703,7 +9703,7 @@
         {
           "slug": "alchaincyf-feynman-skill",
           "displayName": "alchaincyf/feynman-skill",
-          "stars": 342,
+          "stars": 343,
           "category": "EverythingSkill / Education",
           "description": "Teaching methods, breaking down complex problems, physics & learning.",
           "locationSource": "github_profile"
@@ -9711,7 +9711,7 @@
         {
           "slug": "alchaincyf-naval-skill",
           "displayName": "alchaincyf/naval-skill",
-          "stars": 289,
+          "stars": 290,
           "category": "EverythingSkill / Celebrity",
           "description": "Wealth, happiness, life philosophy — podcast-level wisdom.",
           "locationSource": "github_profile"
@@ -9719,7 +9719,7 @@
         {
           "slug": "alchaincyf-trump-skill",
           "displayName": "alchaincyf/trump-skill",
-          "stars": 282,
+          "stars": 283,
           "category": "EverythingSkill / Celebrity",
           "description": "Negotiation style, tweet artistry, reality distortion (verified super accurate).",
           "locationSource": "github_profile"
@@ -9727,7 +9727,7 @@
         {
           "slug": "xianyu110-ecommerce-image-skills",
           "displayName": "xianyu110/ecommerce-image-skills",
-          "stars": 275,
+          "stars": 276,
           "category": "Skills by Binance",
           "description": "12 skills for ecommerce product images (Amazon main image, A+, banners)",
           "locationSource": "github_profile"
@@ -9743,7 +9743,7 @@
         {
           "slug": "xianyu110-ecommerce-video-skills",
           "displayName": "xianyu110/ecommerce-video-skills",
-          "stars": 234,
+          "stars": 235,
           "category": "Skills by Binance",
           "description": "12 skills for ecommerce short videos with local ffmpeg rendering",
           "locationSource": "github_profile"
@@ -9751,7 +9751,7 @@
         {
           "slug": "alchaincyf-zhang-yiming-skill",
           "displayName": "alchaincyf/zhang-yiming-skill",
-          "stars": 192,
+          "stars": 193,
           "category": "EverythingSkill / Celebrity",
           "description": "Algorithm thinking, organizational management, product iteration.",
           "locationSource": "github_profile"
@@ -9767,7 +9767,7 @@
         {
           "slug": "alchaincyf-taleb-skill",
           "displayName": "alchaincyf/taleb-skill",
-          "stars": 140,
+          "stars": 141,
           "category": "EverythingSkill / Celebrity",
           "description": "Black Swan, Antifragile, risk assessment expert.",
           "locationSource": "github_profile"
@@ -9775,7 +9775,7 @@
         {
           "slug": "alchaincyf-mrbeast-skill",
           "displayName": "alchaincyf/mrbeast-skill",
-          "stars": 135,
+          "stars": 136,
           "category": "EverythingSkill / Social Media",
           "description": "Viral content creation + growth hacking from YouTube's biggest creator.",
           "locationSource": "github_profile"
@@ -9832,7 +9832,7 @@
       "topSkill": {
         "slug": "alchaincyf-nuwa-skill",
         "displayName": "alchaincyf/nuwa-skill",
-        "stars": 41710,
+        "stars": 41751,
         "category": "EverythingSkill / Tool",
         "description": "The ultimate tool that can distill anyone — distill whoever you want.",
         "locationSource": "github_profile"
@@ -9850,7 +9850,7 @@
         {
           "slug": "mukul975-anthropic-cybersecurity-skills",
           "displayName": "mukul975/Anthropic-Cybersecurity-Skills",
-          "stars": 38442,
+          "stars": 38465,
           "category": "Community Skills",
           "description": "753 cybersecurity skills across 38 domains: cloud security, pentesting, red teaming, DFIR, malware analysis, threat intel, and more (MITRE ATT&CK mapped)",
           "locationSource": "github_profile"
@@ -9858,7 +9858,7 @@
         {
           "slug": "agricidaniel-claude-seo",
           "displayName": "AgriciDaniel/claude-seo",
-          "stars": 37421,
+          "stars": 37480,
           "category": "Community Skills",
           "description": "Universal SEO skill for comprehensive website analysis and optimization",
           "locationSource": "virtual_market"
@@ -9866,7 +9866,7 @@
         {
           "slug": "notdog1998-yourself-skill",
           "displayName": "notdog1998/yourself-skill",
-          "stars": 3596,
+          "stars": 3597,
           "category": "EverythingSkill / Persona",
           "description": "Distill yourself into AI — digital immortality / second brain.",
           "locationSource": "virtual_market"
@@ -9874,7 +9874,7 @@
         {
           "slug": "chrisryugj-kordoc",
           "displayName": "chrisryugj/kordoc",
-          "stars": 3441,
+          "stars": 3442,
           "category": "Community Skills",
           "description": "Convert Korean HWP/HWPX documents to Markdown, fill forms, generate HWPX",
           "locationSource": "virtual_market"
@@ -9890,7 +9890,7 @@
         {
           "slug": "redhat-et-ripwire",
           "displayName": "redhat-et/ripwire",
-          "stars": 2664,
+          "stars": 2666,
           "category": "Community Skills",
           "description": "Ranked call-graph map, blast radius and quality-delta checks for agents",
           "locationSource": "virtual_market"
@@ -9898,7 +9898,7 @@
         {
           "slug": "dmoshehun-prog-learn-from-materials",
           "displayName": "dmoshehun-prog/learn-from-materials",
-          "stars": 1727,
+          "stars": 1729,
           "category": "Community Skills",
           "description": "Turn documents into source-grounded interactive learning pages for AI agents",
           "locationSource": "virtual_market"
@@ -9906,7 +9906,7 @@
         {
           "slug": "hyhmrright-brooks-review",
           "displayName": "hyhmrright/brooks-review",
-          "stars": 1635,
+          "stars": 1637,
           "category": "Community Skills",
           "description": "Reviews code against architectural principles from classic engineering books",
           "locationSource": "virtual_market"
@@ -9938,7 +9938,7 @@
         {
           "slug": "emotixco-claude-skills-founder",
           "displayName": "emotixco/claude-skills-founder",
-          "stars": 1110,
+          "stars": 1108,
           "category": "Community Skills",
           "description": "Validate ideas, research competitors, price, pitch, and plan launches.",
           "locationSource": "virtual_market"
@@ -9986,7 +9986,7 @@
         {
           "slug": "0xs4n4tg-kinetograph",
           "displayName": "0xs4n4tg/kinetograph",
-          "stars": 596,
+          "stars": 597,
           "category": "Skills by Binance",
           "description": "Write, check and render Remotion-style TypeScript videos without a browser",
           "locationSource": "virtual_market"
@@ -9994,7 +9994,7 @@
         {
           "slug": "federicodeponte-autonomous-research",
           "displayName": "federicodeponte/autonomous-research",
-          "stars": 569,
+          "stars": 567,
           "category": "Community Skills",
           "description": "One topic line to a cited paper, every DOI checked",
           "locationSource": "github_profile"
@@ -10034,7 +10034,7 @@
         {
           "slug": "hyacehila-humanizer-zh-next",
           "displayName": "Hyacehila/humanizer-zh-next",
-          "stars": 297,
+          "stars": 299,
           "category": "Community Skills",
           "description": "Chinese writing editor with academic and grant proposal modes",
           "locationSource": "virtual_market"
@@ -10058,7 +10058,7 @@
         {
           "slug": "jthack-ffuf-claude-skill",
           "displayName": "jthack/ffuf-claude-skill",
-          "stars": 221,
+          "stars": 222,
           "category": "Community Skills",
           "description": "Web fuzzing with ffuf",
           "locationSource": "virtual_market"
@@ -10066,7 +10066,7 @@
         {
           "slug": "chszlab-aae",
           "displayName": "CHSZLab/aae",
-          "stars": 191,
+          "stars": 192,
           "category": "Community Skills",
           "description": "Hypothesis-driven performance optimization with verified patches and PDF reports",
           "locationSource": "virtual_market"
@@ -10146,7 +10146,7 @@
         {
           "slug": "398894496-arch-krouter",
           "displayName": "398894496-arch/krouter",
-          "stars": 84,
+          "stars": 85,
           "category": "Community Skills",
           "description": "Local plain-Markdown agent memory that cites pages and refuses absence.",
           "locationSource": "virtual_market"
@@ -10162,7 +10162,7 @@
         {
           "slug": "komako-workshop-find-design-skills",
           "displayName": "komako-workshop/find-design-skills",
-          "stars": 67,
+          "stars": 71,
           "category": "Community Skills",
           "description": "Search and compare 800+ tested open-source design skills",
           "locationSource": "virtual_market"
@@ -10226,7 +10226,7 @@
         {
           "slug": "wedsamuel1230-embedded-engineering-skills",
           "displayName": "wedsamuel1230/embedded-engineering-skills",
-          "stars": 38,
+          "stars": 39,
           "category": "Community Skills",
           "description": "27 embedded engineering skills covering bring-up, power rails, EMC, OTA and production test",
           "locationSource": "virtual_market"
@@ -10611,7 +10611,7 @@
       "topSkill": {
         "slug": "mukul975-anthropic-cybersecurity-skills",
         "displayName": "mukul975/Anthropic-Cybersecurity-Skills",
-        "stars": 38442,
+        "stars": 38465,
         "category": "Community Skills",
         "description": "753 cybersecurity skills across 38 domains: cloud security, pentesting, red teaming, DFIR, malware analysis, threat intel, and more (MITRE ATT&CK mapped)",
         "locationSource": "github_profile"
@@ -10629,7 +10629,7 @@
         {
           "slug": "zhouxiaoka-autoclip",
           "displayName": "zhouxiaoka/autoclip",
-          "stars": 25804,
+          "stars": 25858,
           "category": "Community Skills",
           "description": "Cut long videos into vertical short clips locally via CLI/MCP",
           "locationSource": "virtual_market"
@@ -10637,7 +10637,7 @@
         {
           "slug": "rlaope-oh-my-hermes",
           "displayName": "rlaope/oh-my-hermes",
-          "stars": 6983,
+          "stars": 7000,
           "category": "Community Skills",
           "description": "Workflow skills, project memory, and model routing for Hermes Agent",
           "locationSource": "virtual_market"
@@ -10645,7 +10645,7 @@
         {
           "slug": "wiltodelta-remove-ai-watermarks",
           "displayName": "wiltodelta/remove-ai-watermarks",
-          "stars": 6970,
+          "stars": 6980,
           "category": "Community Skills",
           "description": "Remove AI watermarks and provenance metadata from images you own",
           "locationSource": "virtual_market"
@@ -10653,7 +10653,7 @@
         {
           "slug": "nowork-studio-seo",
           "displayName": "nowork-studio/seo",
-          "stars": 4465,
+          "stars": 4468,
           "category": "Skills by NotFair",
           "description": "SEO and GEO: site analysis, keyword research, meta tags, schema markup, and content writing",
           "locationSource": "virtual_market"
@@ -10661,7 +10661,7 @@
         {
           "slug": "aklofas-kicad-happy",
           "displayName": "aklofas/kicad-happy",
-          "stars": 2209,
+          "stars": 2216,
           "category": "Community Skills",
           "description": "AI-powered KiCad electronics design review and analysis",
           "locationSource": "virtual_market"
@@ -10677,7 +10677,7 @@
         {
           "slug": "huytieu-cog-second-brain",
           "displayName": "huytieu/COG-second-brain",
-          "stars": 1634,
+          "stars": 1635,
           "category": "Community Skills",
           "description": "Self-evolving Obsidian second brain with 49 skills and verification",
           "locationSource": "virtual_market"
@@ -10685,7 +10685,7 @@
         {
           "slug": "ganyuanran-aegis",
           "displayName": "GanyuanRan/Aegis",
-          "stars": 1481,
+          "stars": 1488,
           "category": "Community Skills",
           "description": "Evidence-driven method pack for AI coding agents",
           "locationSource": "virtual_market"
@@ -10709,7 +10709,7 @@
         {
           "slug": "ehmo-platform-design-skills",
           "displayName": "ehmo/platform-design-skills",
-          "stars": 736,
+          "stars": 738,
           "category": "Community Skills",
           "description": "300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps",
           "locationSource": "virtual_market"
@@ -10717,7 +10717,7 @@
         {
           "slug": "abubakrchan-product-launch-motion",
           "displayName": "AbubakrChan/product-launch-motion",
-          "stars": 658,
+          "stars": 663,
           "category": "Community Skills",
           "description": "Website URL to 60 fps launch video with music.",
           "locationSource": "virtual_market"
@@ -10733,7 +10733,7 @@
         {
           "slug": "onewave-ai-claude-skills",
           "displayName": "OneWave-AI/claude-skills",
-          "stars": 503,
+          "stars": 505,
           "category": "Community Skills",
           "description": "225 business, everyday-life, and coding skills, many with scripts",
           "locationSource": "virtual_market"
@@ -10757,7 +10757,7 @@
         {
           "slug": "shifulegend-claude-ready",
           "displayName": "shifulegend/claude-ready",
-          "stars": 324,
+          "stars": 326,
           "category": "Community Skills",
           "description": "Audits a repo, then writes CLAUDE.md, rules, permissions, and hooks",
           "locationSource": "virtual_market"
@@ -10781,7 +10781,7 @@
         {
           "slug": "xquik-dev-x-twitter-scraper",
           "displayName": "Xquik-dev/x-twitter-scraper",
-          "stars": 243,
+          "stars": 244,
           "category": "Community Skills",
           "description": "Tweet search, profile tweets, follower export, media, posting, replies, MCP",
           "locationSource": "virtual_market"
@@ -10797,7 +10797,7 @@
         {
           "slug": "testmu-ai-embody",
           "displayName": "testmu-ai/embody",
-          "stars": 133,
+          "stars": 134,
           "category": "Official Skills by",
           "description": "Lease real phones, Macs and Linux desktops for agents",
           "locationSource": "virtual_market"
@@ -10859,19 +10859,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "educlopez-diorama",
+          "displayName": "educlopez/diorama",
+          "stars": 83,
+          "category": "Skills by Binance",
+          "description": "Builds animated isometric illustrations in one HTML file: SVG figures, 3D worlds, pixel art",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "cap-go-capgo-skills",
           "displayName": "Cap-go/capgo-skills",
           "stars": 82,
           "category": "Community Skills",
           "description": "Capacitor app upgrades, live updates, native builds and migrations",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "educlopez-diorama",
-          "displayName": "educlopez/diorama",
-          "stars": 82,
-          "category": "Skills by Binance",
-          "description": "Builds animated isometric illustrations in one HTML file: SVG figures, 3D worlds, pixel art",
           "locationSource": "virtual_market"
         },
         {
@@ -10891,19 +10891,19 @@
           "locationSource": "virtual_market"
         },
         {
+          "slug": "verdikta-verdikta-bounties-onboarding",
+          "displayName": "verdikta/verdikta-bounties-onboarding",
+          "stars": 75,
+          "category": "Community Skills",
+          "description": "Hunt and post AI-judged escrow bounties on Base",
+          "locationSource": "virtual_market"
+        },
+        {
           "slug": "aw3703-llm-json-healer",
           "displayName": "aw3703/llm-json-healer",
           "stars": 73,
           "category": "Community Skills",
           "description": "Repair malformed JSON locally in Python or TypeScript",
-          "locationSource": "virtual_market"
-        },
-        {
-          "slug": "verdikta-verdikta-bounties-onboarding",
-          "displayName": "verdikta/verdikta-bounties-onboarding",
-          "stars": 73,
-          "category": "Community Skills",
-          "description": "Hunt and post AI-judged escrow bounties on Base",
           "locationSource": "virtual_market"
         },
         {
@@ -11262,7 +11262,7 @@
       "topSkill": {
         "slug": "zhouxiaoka-autoclip",
         "displayName": "zhouxiaoka/autoclip",
-        "stars": 25804,
+        "stars": 25858,
         "category": "Community Skills",
         "description": "Cut long videos into vertical short clips locally via CLI/MCP",
         "locationSource": "virtual_market"
@@ -11280,7 +11280,7 @@
         {
           "slug": "xberg-io-xberg",
           "displayName": "xberg-io/xberg",
-          "stars": 9758,
+          "stars": 9763,
           "category": "Community Skills",
           "description": "Extract text, tables, and metadata from 101+ document formats",
           "locationSource": "github_profile"
@@ -11288,7 +11288,7 @@
         {
           "slug": "pleaseprompto-notebooklm-skill",
           "displayName": "PleasePrompto/notebooklm-skill",
-          "stars": 7808,
+          "stars": 7810,
           "category": "Community Skills",
           "description": "Interact with NotebookLM for document-based conversations",
           "locationSource": "github_profile"
@@ -11345,7 +11345,7 @@
       "topSkill": {
         "slug": "xberg-io-xberg",
         "displayName": "xberg-io/xberg",
-        "stars": 9758,
+        "stars": 9763,
         "category": "Community Skills",
         "description": "Extract text, tables, and metadata from 101+ document formats",
         "locationSource": "github_profile"
@@ -11363,7 +11363,7 @@
         {
           "slug": "parthjadhav-app-store-screenshots",
           "displayName": "ParthJadhav/app-store-screenshots",
-          "stars": 8464,
+          "stars": 8466,
           "category": "Community Skills",
           "description": "Designs localized App Store and Google Play screenshot sets",
           "locationSource": "github_profile"
@@ -11387,7 +11387,7 @@
         {
           "slug": "kalarislabs-research-agent-skills",
           "displayName": "KalarisLabs/research-agent-skills",
-          "stars": 383,
+          "stars": 388,
           "category": "Community Skills",
           "description": "280+ skills for literature review, analysis, and paper writing",
           "locationSource": "github_profile"
@@ -11395,7 +11395,7 @@
         {
           "slug": "qualixar-superlocalmemory",
           "displayName": "qualixar/superlocalmemory",
-          "stars": 300,
+          "stars": 302,
           "category": "Skills by Binance",
           "description": "Local-first persistent memory for coding agents via MCP, with governed recall",
           "locationSource": "github_profile"
@@ -11411,7 +11411,7 @@
         {
           "slug": "vaibhavarora14-job-application-agent",
           "displayName": "vaibhavarora14/job-application-agent",
-          "stars": 194,
+          "stars": 195,
           "category": "Community Skills",
           "description": "JobAppAgent: free MIT open-source job application agent, one verified résumé",
           "locationSource": "github_profile"
@@ -11427,7 +11427,7 @@
         {
           "slug": "naheel0-dev-skills",
           "displayName": "naheel0/dev-skills",
-          "stars": 148,
+          "stars": 153,
           "category": "Community Skills",
           "description": "Plan, draft, humanize and audit dev.to posts",
           "locationSource": "github_profile"
@@ -11435,7 +11435,7 @@
         {
           "slug": "viprasol-tech-claude-video-editing-skills",
           "displayName": "viprasol-tech/claude-video-editing-skills",
-          "stars": 83,
+          "stars": 84,
           "category": "Skills by Binance",
           "description": "Cut, caption, grade and deliver reels, vlogs and podcasts locally with FFmpeg and Whisper",
           "locationSource": "github_profile"
@@ -11500,7 +11500,7 @@
       "topSkill": {
         "slug": "parthjadhav-app-store-screenshots",
         "displayName": "ParthJadhav/app-store-screenshots",
-        "stars": 8464,
+        "stars": 8466,
         "category": "Community Skills",
         "description": "Designs localized App Store and Google Play screenshot sets",
         "locationSource": "github_profile"
@@ -11518,7 +11518,7 @@
         {
           "slug": "conorbronsdon-avoid-ai-writing",
           "displayName": "conorbronsdon/avoid-ai-writing",
-          "stars": 7133,
+          "stars": 7140,
           "category": "Community Skills",
           "description": "Audits and rewrites text to remove AI writing patterns",
           "locationSource": "github_profile"
@@ -11671,7 +11671,7 @@
       "topSkill": {
         "slug": "conorbronsdon-avoid-ai-writing",
         "displayName": "conorbronsdon/avoid-ai-writing",
-        "stars": 7133,
+        "stars": 7140,
         "category": "Community Skills",
         "description": "Audits and rewrites text to remove AI writing patterns",
         "locationSource": "github_profile"
@@ -11689,7 +11689,7 @@
         {
           "slug": "jinchenma94-bazi-skill",
           "displayName": "jinchenma94/bazi-skill",
-          "stars": 4557,
+          "stars": 4566,
           "category": "EverythingSkill / Mystical",
           "description": "BaZi (Eight Characters) chart reading and destiny analysis tool.",
           "locationSource": "github_profile"
@@ -11697,7 +11697,7 @@
         {
           "slug": "op7418-nanobanana-ppt-skills",
           "displayName": "op7418/NanoBanana-PPT-Skills",
-          "stars": 3463,
+          "stars": 3465,
           "category": "Community Skills",
           "description": "AI-powered PPT generation with document analysis and styled images",
           "locationSource": "github_profile"
@@ -11705,7 +11705,7 @@
         {
           "slug": "deusyu-translate-book",
           "displayName": "deusyu/translate-book",
-          "stars": 3085,
+          "stars": 3112,
           "category": "Community Skills",
           "description": "Translate books (PDF/DOCX/EPUB) via parallel sub-agents with resume",
           "locationSource": "github_profile"
@@ -11713,7 +11713,7 @@
         {
           "slug": "op7418-youtube-clipper-skill",
           "displayName": "op7418/Youtube-clipper-skill",
-          "stars": 2468,
+          "stars": 2470,
           "category": "Community Skills",
           "description": "YouTube clip generation and editing with automated workflows",
           "locationSource": "github_profile"
@@ -11721,7 +11721,7 @@
         {
           "slug": "leezythu-maoxuan-skill",
           "displayName": "leezythu/maoxuan-skill",
-          "stars": 1337,
+          "stars": 1338,
           "category": "EverythingSkill / Celebrity",
           "description": "Distills contradiction analysis, base-area thinking, and strategy judgment frameworks from Mao's Selected Works. For organizational problems, competitive strategy, and breaking through adversity.",
           "locationSource": "github_profile"
@@ -11737,7 +11737,7 @@
         {
           "slug": "ming-h-yinyuan-skills",
           "displayName": "Ming-H/yinyuan-skills",
-          "stars": 699,
+          "stars": 700,
           "category": "EverythingSkill / Mystical",
           "description": "Cyber Matchmaker — calculate romantic compatibility using traditional Chinese numerology.",
           "locationSource": "github_profile"
@@ -11745,7 +11745,7 @@
         {
           "slug": "azhi-ss-academic-figure-skills",
           "displayName": "Azhi-ss/academic-figure-skills",
-          "stars": 278,
+          "stars": 280,
           "category": "Community Skills",
           "description": "3-skill pack for publication-ready academic figures and architecture diagrams: grounds structure in repos/papers (`fig-analyze`), renders and visually audits with 3+1 style profiles (`fig-draw`), and exports editable PowerPoint with native text boxes (`fig-pptx`)",
           "locationSource": "github_profile"
@@ -11761,7 +11761,7 @@
         {
           "slug": "hqhq1025-skill-optimizer",
           "displayName": "hqhq1025/skill-optimizer",
-          "stars": 208,
+          "stars": 209,
           "category": "Community Skills",
           "description": "Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, and any Agent Skills-compatible agent",
           "locationSource": "github_profile"
@@ -11777,7 +11777,7 @@
         {
           "slug": "yuzhang-zhong-roblox-style-video",
           "displayName": "yuzhang-zhong/roblox-style-video",
-          "stars": 75,
+          "stars": 78,
           "category": "Community Skills",
           "description": "Plan vertical Roblox shorts and preview character proportions locally",
           "locationSource": "github_profile"
@@ -11818,7 +11818,7 @@
       "topSkill": {
         "slug": "jinchenma94-bazi-skill",
         "displayName": "jinchenma94/bazi-skill",
-        "stars": 4557,
+        "stars": 4566,
         "category": "EverythingSkill / Mystical",
         "description": "BaZi (Eight Characters) chart reading and destiny analysis tool.",
         "locationSource": "github_profile"
@@ -11836,7 +11836,7 @@
         {
           "slug": "avdlee-swiftui-expert-skill",
           "displayName": "AvdLee/swiftui-expert-skill",
-          "stars": 4008,
+          "stars": 4009,
           "category": "Community Skills",
           "description": "Modern SwiftUI best practices and iOS 26+ Liquid Glass adoption",
           "locationSource": "github_profile"
@@ -11901,7 +11901,7 @@
       "topSkill": {
         "slug": "avdlee-swiftui-expert-skill",
         "displayName": "AvdLee/swiftui-expert-skill",
-        "stars": 4008,
+        "stars": 4009,
         "category": "Community Skills",
         "description": "Modern SwiftUI best practices and iOS 26+ Liquid Glass adoption",
         "locationSource": "github_profile"
@@ -11919,7 +11919,7 @@
         {
           "slug": "yushui2022-moltskin-browser",
           "displayName": "yushui2022/moltskin-browser",
-          "stars": 3180,
+          "stars": 3345,
           "category": "Skills by Binance",
           "description": "Test web flows across separate signed-in Chromium profiles with the local Moltskin CLI",
           "locationSource": "github_profile"
@@ -11927,7 +11927,7 @@
         {
           "slug": "correr-zhou-code2image-master",
           "displayName": "Correr-Zhou/code2image-master",
-          "stars": 309,
+          "stars": 316,
           "category": "Community Skills",
           "description": "Turn prompts into high-quality, editable artwork drawn with code",
           "locationSource": "github_profile"
@@ -11952,7 +11952,7 @@
       "topSkill": {
         "slug": "yushui2022-moltskin-browser",
         "displayName": "yushui2022/moltskin-browser",
-        "stars": 3180,
+        "stars": 3345,
         "category": "Skills by Binance",
         "description": "Test web flows across separate signed-in Chromium profiles with the local Moltskin CLI",
         "locationSource": "github_profile"
@@ -12045,7 +12045,7 @@
         {
           "slug": "moizibnyousaf-ai-agent-skills",
           "displayName": "moizibnyousaf/ai-agent-skills",
-          "stars": 1182,
+          "stars": 1186,
           "category": "Skills by Binance",
           "description": "SkillCreator.ai collection with CLI installer",
           "locationSource": "github_profile"
@@ -12062,7 +12062,7 @@
       "topSkill": {
         "slug": "moizibnyousaf-ai-agent-skills",
         "displayName": "moizibnyousaf/ai-agent-skills",
-        "stars": 1182,
+        "stars": 1186,
         "category": "Skills by Binance",
         "description": "SkillCreator.ai collection with CLI installer",
         "locationSource": "github_profile"
@@ -12080,7 +12080,7 @@
         {
           "slug": "athevon-genjutsu",
           "displayName": "AThevon/genjutsu",
-          "stars": 1089,
+          "stars": 1094,
           "category": "Community Skills",
           "description": "Motion, design systems and whole websites for Web, Android, SwiftUI",
           "locationSource": "github_profile"
@@ -12104,7 +12104,7 @@
         {
           "slug": "elithril-blender-kiln",
           "displayName": "elithril/blender-kiln",
-          "stars": 301,
+          "stars": 302,
           "category": "Community Skills",
           "description": "Text or photo to game-ready GLB through Blender MCP",
           "locationSource": "github_profile"
@@ -12137,7 +12137,7 @@
       "topSkill": {
         "slug": "athevon-genjutsu",
         "displayName": "AThevon/genjutsu",
-        "stars": 1089,
+        "stars": 1094,
         "category": "Community Skills",
         "description": "Motion, design systems and whole websites for Web, Android, SwiftUI",
         "locationSource": "github_profile"
@@ -12155,7 +12155,7 @@
         {
           "slug": "komal-skynet-claude-skill-homeassistant",
           "displayName": "komal-SkyNET/claude-skill-homeassistant",
-          "stars": 987,
+          "stars": 988,
           "category": "Community Skills",
           "description": "Supercharge and manage Home Assistant workflows",
           "locationSource": "github_profile"
@@ -12163,7 +12163,7 @@
         {
           "slug": "mblode-agent-skills",
           "displayName": "mblode/agent-skills",
-          "stars": 281,
+          "stars": 282,
           "category": "Skills by Binance",
           "description": "26 skills for UI audits, typography, docs, PR review, and releases",
           "locationSource": "github_profile"
@@ -12188,7 +12188,7 @@
       "topSkill": {
         "slug": "komal-skynet-claude-skill-homeassistant",
         "displayName": "komal-SkyNET/claude-skill-homeassistant",
-        "stars": 987,
+        "stars": 988,
         "category": "Community Skills",
         "description": "Supercharge and manage Home Assistant workflows",
         "locationSource": "github_profile"
@@ -12241,7 +12241,7 @@
         {
           "slug": "goul4rt-lgpd-skills",
           "displayName": "goul4rt/lgpd-skills",
-          "stars": 421,
+          "stars": 422,
           "category": "Community Skills",
           "description": "LGPD privacy audits, consent ledgers and DSAR endpoints",
           "locationSource": "github_profile"
@@ -12298,7 +12298,7 @@
       "topSkill": {
         "slug": "goul4rt-lgpd-skills",
         "displayName": "goul4rt/lgpd-skills",
-        "stars": 421,
+        "stars": 422,
         "category": "Community Skills",
         "description": "LGPD privacy audits, consent ledgers and DSAR endpoints",
         "locationSource": "github_profile"
